@@ -1,0 +1,38 @@
+{
+  "media_type": "anime",
+  "external_id": "49918",
+  "season_number": 6,
+  "status": "on_hold",
+  "episode_number": 3,
+  "last_synced_hash": "d0f5fddb7e0a1476cb3f68c04b3505eb8ad9bfceb8cddc3ad1e57198b0763d56",
+  "level": "episode",
+  "beats": {
+    "where_things_left_off": "Twice is dead. His last double saves Toga and Mr Compress, then dissolves in Toga’s arms.",
+    "key_events_and_twists": [
+      "Hawks tries to persuade Twice to surrender, but Twice blames himself for trusting a spy.",
+      "Dabi’s flames give Twice an opening. Hawks catches him before he can get away and kills him."
+    ],
+    "active_characters_threads": [
+      "Dabi is still attacking Hawks. Toga has just lost a close friend."
+    ],
+    "things_to_remember": [
+      "Twice could have made an army of copies. That was why Hawks isolated him from the others."
+    ]
+  },
+  "rolling": {
+    "where_things_left_off": "At Gunga Villa, the heroes have blocked the exits and Hawks has killed Twice. At Jaku, Mirko is fighting to reach Shigaraki.",
+    "key_events_and_twists": [
+      "Hawks spent months getting close enough to expose the Front. Twice, who trusted him, was capable of overwhelming the raid with doubles.",
+      "Even with Dabi’s help, Twice could only send one last double to rescue Toga and Mr Compress."
+    ],
+    "active_characters_threads": [
+      "Dabi’s fire has Hawks cornered. Garaki’s High-Ends are holding back the hospital team."
+    ],
+    "things_to_remember": [
+      "Toga was there when Twice’s final double fell apart."
+    ]
+  },
+  "stills": [
+    "/stills/hero/episode-3.webp"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "35760",
+  "season_number": 3,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "4ee9ac662db8ead0031f492b74ff3715f4172c4ee6fd5d0e15967298f467bb34",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Historia rules inside the walls. The Scouts can finally plan the return to Shiganshina.",
+    "key_events_and_twists": [
+      "Kenny’s squad hunts Levi through the streets. The government wants Eren and Historia, the secret heir to the Reiss throne.",
+      "Rod Reiss wants Historia to eat Eren and reclaim the Founding Titan that Eren’s father stole. She breaks Eren’s chains instead.",
+      "Rod turns himself into a gigantic Titan. Historia kills him in full view of the people of Orvud and takes the crown."
+    ],
+    "active_characters_threads": [
+      "Levi has a single dose of Titan serum to use when it matters most."
+    ],
+    "things_to_remember": [
+      "The government wanted the Founding Titan back in the Reiss family."
+    ]
+  },
+  "stills": [
+    "/stills/titan/s3p1-1.webp",
+    "/stills/titan/s3p1-2.webp",
+    "/stills/titan/s3p1-3.webp"
+  ]
+}

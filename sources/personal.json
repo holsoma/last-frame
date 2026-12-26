@@ -1,0 +1,135 @@
+{
+  "checked": "2026-12-26",
+  "anime": {
+    "source": "https://myanimelist.net/animelist/holsoma",
+    "note": "The public list supplied statuses and episode counts. An unlisted part starts at zero, without implying an intention to watch it. MyAnimeList lists Guardian Fitz separately under 55818, outside the 12 episodes under 51179.",
+    "unlisted": [
+      "59193",
+      "57907",
+      "54789",
+      "60098"
+    ],
+    "hero_season_6": [
+      {
+        "episode": 1,
+        "guide": "https://heroaca.com/episodes/6th/ep114/",
+        "page": "https://www.tvmaze.com/episodes/2367877/my-hero-academia-6x01-a-quiet-beginning",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/424/1060768.jpg"
+      },
+      {
+        "episode": 2,
+        "guide": "https://heroaca.com/episodes/6th/ep115/",
+        "page": "https://www.tvmaze.com/episodes/2405819/my-hero-academia-6x02-mirko-the-no-5-hero",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/425/1063913.jpg"
+      },
+      {
+        "episode": 3,
+        "guide": "https://heroaca.com/episodes/6th/ep116/",
+        "page": "https://www.tvmaze.com/episodes/2405820/my-hero-academia-6x03-ones-justice",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/426/1066079.jpg"
+      },
+      {
+        "episode": 4,
+        "guide": "https://heroaca.com/episodes/6th/ep117/",
+        "page": "https://www.tvmaze.com/episodes/2405821/my-hero-academia-6x04-inheritance",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/427/1068979.jpg"
+      },
+      {
+        "episode": 5,
+        "guide": "https://heroaca.com/episodes/6th/ep118/",
+        "page": "https://www.tvmaze.com/episodes/2405822/my-hero-academia-6x05-the-thrill-of-destruction",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/428/1071090.jpg"
+      },
+      {
+        "episode": 6,
+        "guide": "https://heroaca.com/episodes/6th/ep119/",
+        "page": "https://www.tvmaze.com/episodes/2405823/my-hero-academia-6x06-encounter-part-2",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099503.jpg"
+      },
+      {
+        "episode": 7,
+        "guide": "https://heroaca.com/episodes/6th/ep120/",
+        "page": "https://www.tvmaze.com/episodes/2406470/my-hero-academia-6x07-disaster-walker",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099507.jpg"
+      },
+      {
+        "episode": 8,
+        "guide": "https://heroaca.com/episodes/6th/ep121/",
+        "page": "https://www.tvmaze.com/episodes/2406471/my-hero-academia-6x08-league-of-villains-vs-ua-students",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099527.jpg"
+      },
+      {
+        "episode": 9,
+        "guide": "https://heroaca.com/episodes/6th/ep122/",
+        "page": "https://www.tvmaze.com/episodes/2406472/my-hero-academia-6x09-katsuki-bakugo-rising",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099547.jpg"
+      },
+      {
+        "episode": 10,
+        "guide": "https://heroaca.com/episodes/6th/ep123/",
+        "page": "https://www.tvmaze.com/episodes/2406473/my-hero-academia-6x10-the-ones-within-us",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099621.jpg"
+      },
+      {
+        "episode": 11,
+        "guide": "https://heroaca.com/episodes/6th/ep124/",
+        "page": "https://www.tvmaze.com/episodes/2406474/my-hero-academia-6x11-dabis-dance",
+        "still": "https://static.tvmaze.com/uploads/images/original_untouched/440/1101420.jpg"
+      }
+    ]
+  },
+  "movies": {
+    "source": "https://www.queue.co/users/holsoma",
+    "note": "Selected films from public Queue rating activity. A posted rating served as evidence of viewing, rather than a date of completion. Poster references come from Queue and film identifiers from Wikidata.",
+    "titles": [
+      {
+        "title": "Project Hail Mary",
+        "tmdb_id": "687163",
+        "queue": "https://www.queue.co/movies/project-hail-mary-2026",
+        "wikidata": "https://www.wikidata.org/wiki/Q107105860",
+        "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+        "backdrop": "https://images.metahub.space/background/medium/tt12042730/img"
+      },
+      {
+        "title": "Reservoir Dogs",
+        "tmdb_id": "500",
+        "queue": "https://www.queue.co/movies/reservoir-dogs-1992",
+        "wikidata": "https://www.wikidata.org/wiki/Q72962",
+        "poster": "https://image.tmdb.org/t/p/w500/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg",
+        "backdrop": "https://images.metahub.space/background/medium/tt0105236/img"
+      },
+      {
+        "title": "The Amateur",
+        "tmdb_id": "1087891",
+        "queue": "https://www.queue.co/movies/the-amateur-2025",
+        "wikidata": "https://www.wikidata.org/wiki/Q119206814",
+        "poster": "https://image.tmdb.org/t/p/w500/SNEoUInCa5fAgwuEBMIMBGvkkh.jpg",
+        "backdrop": "https://images.metahub.space/background/medium/tt0899043/img"
+      },
+      {
+        "title": "Ted",
+        "tmdb_id": "72105",
+        "queue": "https://www.queue.co/movies/ted-2012",
+        "wikidata": "https://www.wikidata.org/wiki/Q641760",
+        "poster": "https://image.tmdb.org/t/p/w500/1QVZXQQHCEIj8lyUhdBYd2qOYtq.jpg",
+        "backdrop": "https://images.metahub.space/background/medium/tt1637725/img"
+      },
+      {
+        "title": "Ted 2",
+        "tmdb_id": "214756",
+        "queue": "https://www.queue.co/movies/ted-2-2015",
+        "wikidata": "https://www.wikidata.org/wiki/Q17713411",
+        "poster": "https://image.tmdb.org/t/p/w500/38C91I7Xft0gyY7BITm8i4yvuRb.jpg",
+        "backdrop": "https://images.metahub.space/background/medium/tt2637276/img"
+      },
+      {
+        "title": "Booksmart",
+        "tmdb_id": "505600",
+        "queue": "https://www.queue.co/movies/booksmart-2019",
+        "wikidata": "https://www.wikidata.org/wiki/Q55605752",
+        "poster": "https://image.tmdb.org/t/p/w500/2aSxRDmisJP90H3S0aocyuQIe4z.jpg",
+        "backdrop": "https://images.metahub.space/background/medium/tt1489887/img"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "tmdb_id": 687163,
+    "title": "Project Hail Mary",
+    "year": 2026,
+    "series_id": "project-hail-mary",
+    "watched": true
+  },
+  {
+    "tmdb_id": 500,
+    "title": "Reservoir Dogs",
+    "year": 1992,
+    "series_id": "reservoir-dogs",
+    "watched": true
+  },
+  {
+    "tmdb_id": 1087891,
+    "title": "The Amateur",
+    "year": 2025,
+    "series_id": "the-amateur",
+    "watched": true
+  },
+  {
+    "tmdb_id": 72105,
+    "title": "Ted",
+    "year": 2012,
+    "series_id": "ted",
+    "watched": true
+  },
+  {
+    "tmdb_id": 214756,
+    "title": "Ted 2",
+    "year": 2015,
+    "series_id": "ted",
+    "watched": true
+  },
+  {
+    "tmdb_id": 505600,
+    "title": "Booksmart",
+    "year": 2019,
+    "series_id": "booksmart",
+    "watched": true
+  }
+]

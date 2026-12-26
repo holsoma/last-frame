@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "35790",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "2c6d8a4b3ffd3c33b8d2a1e8b71ec78e2196eaca25a7a35fd19fac4c0c3a8885",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Naofumi has a home to rebuild and a reason to stay.",
+    "key_events_and_twists": [
+      "After Princess Malty falsely accuses him of assault, Naofumi buys an enslaved girl, Raphtalia, to fight for him. Given her freedom, she chooses to stay.",
+      "Filo joins the party, and the three protect Princess Melty from her own guards. After the heroes defeat the Pope, the queen returns and exposes Malty’s lies.",
+      "At Cal Mira, new friends L’Arc and Therese turn on Naofumi to save their own world. Back home, he wins the right to rebuild Raphtalia’s village."
+    ],
+    "active_characters_threads": [
+      "Raphtalia and Filo stay with him. The next Wave still threatens them all."
+    ],
+    "things_to_remember": [
+      "Heroes from another world are fighting to keep their own people alive."
+    ]
+  },
+  "stills": [
+    "/stills/shield/s1-1.webp",
+    "/stills/shield/s1-2.webp",
+    "/stills/shield/s1-3.webp"
+  ]
+}

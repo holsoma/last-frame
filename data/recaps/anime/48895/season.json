@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "48895",
+  "season_number": 4,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "77b4f56484ccf86c8789d0790092ab49a3ed81824219dce4d48a79eae4c37c4c",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Re-Estize has fallen and Nazarick has absorbed its territory.",
+    "key_events_and_twists": [
+      "Jircniv tries to organise resistance at the arena. When Ainz turns up and beats the empire’s champion, the emperor offers to become his vassal.",
+      "Ainz wants dwarven runesmiths. In exchange for their services, he helps the dwarves reclaim their capital from the Quagoa and the frost dragons.",
+      "A raid on a grain convoy gives Nazarick an excuse to raze Re-Estize. Princess Renner has traded her kingdom for a life with Climb as demons in Nazarick."
+    ],
+    "active_characters_threads": [
+      "Renner has found a way to keep Climb beside her for eternity."
+    ],
+    "things_to_remember": [
+      "Ainz used the kingdom’s destruction as a warning to other nations."
+    ]
+  },
+  "stills": [
+    "/stills/overlord/s4-1.webp",
+    "/stills/overlord/s4-2.webp",
+    "/stills/overlord/s4-3.webp"
+  ]
+}

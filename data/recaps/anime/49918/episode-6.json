@@ -1,0 +1,38 @@
+{
+  "media_type": "anime",
+  "external_id": "49918",
+  "season_number": 6,
+  "status": "on_hold",
+  "episode_number": 6,
+  "last_synced_hash": "d0f5fddb7e0a1476cb3f68c04b3505eb8ad9bfceb8cddc3ad1e57198b0763d56",
+  "level": "episode",
+  "beats": {
+    "where_things_left_off": "Aizawa is holding back Shigaraki’s Quirks. That still leaves the heroes facing someone with terrifying physical strength.",
+    "key_events_and_twists": [
+      "Shigaraki uses Ragdoll’s stolen Search Quirk to track down One For All.",
+      "Deku and Bakugo draw Shigaraki away from the evacuees. Gran Torino snatches them out of his reach."
+    ],
+    "active_characters_threads": [
+      "More Nomu have climbed out of the ruins. Endeavor and Ryukyu are trying to restrain Shigaraki."
+    ],
+    "things_to_remember": [
+      "Erasure suppresses Quirks. It cannot reverse the physical changes Garaki made to Shigaraki’s body."
+    ]
+  },
+  "rolling": {
+    "where_things_left_off": "Deku is now Shigaraki’s target. Aizawa is keeping Decay out of the fight for as long as he can hold his gaze.",
+    "key_events_and_twists": [
+      "Shigaraki woke before Garaki finished the operation and destroyed much of Jaku.",
+      "Search lets him track Deku, who led him away from civilians with Bakugo’s help. Gran Torino saved them at the last moment."
+    ],
+    "active_characters_threads": [
+      "The hospital team faces more Nomu. At Gunga, Twice is dead and Tokoyami has carried Hawks away from Dabi."
+    ],
+    "things_to_remember": [
+      "Shigaraki’s strength survives Erasure because Garaki altered his body."
+    ]
+  },
+  "stills": [
+    "/stills/hero/episode-6.webp"
+  ]
+}

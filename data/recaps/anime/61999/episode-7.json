@@ -1,0 +1,38 @@
+{
+  "media_type": "anime",
+  "external_id": "61999",
+  "season_number": 1,
+  "status": "watching",
+  "episode_number": 7,
+  "last_synced_hash": "8a407a8e3f5959b135e6330a041e154b717c7fdf2d1084a263f9cbb0a7ee8189",
+  "level": "episode",
+  "beats": {
+    "where_things_left_off": "The stranger Peru met in a dream turns out to lead the cult devoted to Gaston.",
+    "key_events_and_twists": [
+      "Peru recognises Rinne when they meet face to face. Rinne commands the dead through the Mask of Spirits."
+    ],
+    "active_characters_threads": [
+      "Rinne and his mask want the same thing. Neither needs to overpower the other."
+    ],
+    "things_to_remember": [
+      "The Mask of Spirits is as dangerous as the War God, but its wearer is acting willingly."
+    ]
+  },
+  "rolling": {
+    "where_things_left_off": "The stranger Peru met in a dream turns out to lead the cult devoted to Gaston.",
+    "key_events_and_twists": [
+      "In Lisblanc, the preparations for a masked ball hide the fear on the streets.",
+      "The trail of disappearances leads to the Strega Museum and a girl who can hear other people’s thoughts.",
+      "Peru recognises Rinne when they meet face to face. Rinne commands the dead through the Mask of Spirits."
+    ],
+    "active_characters_threads": [
+      "Rinne and his mask want the same thing. Neither needs to overpower the other."
+    ],
+    "things_to_remember": [
+      "The Mask of Spirits is as dangerous as the War God, but its wearer is acting willingly."
+    ]
+  },
+  "stills": [
+    "/stills/vermilion/episode-7.webp"
+  ]
+}

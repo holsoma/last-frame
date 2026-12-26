@@ -1,0 +1,26 @@
+{
+  "media_type": "movie",
+  "external_id": "687163",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "196207c6b372f658aa92de6000b2d74e51d9b3df4b1360b6a2e4c103630eb08e",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "Ryland Grace teaches science again, this time to children on Rocky’s planet, Erid. Earth has received his cure and the Sun is recovering.",
+    "key_events_and_twists": [
+      "Grace learns that tiny organisms called Astrophage are draining the Sun. Rocky, an engineer from Erid, has crossed space to solve the same problem for his star.",
+      "They breed a predator called Taumoeba to survive on Venus. It gets through the walls of Rocky’s ship and eats his fuel.",
+      "Grace sends the cure home by probe and spends his remaining fuel rescuing Rocky."
+    ],
+    "active_characters_threads": [
+      "Rocky’s people build Grace a habitat where he can breathe. They offer to prepare his ship for a return to Earth."
+    ],
+    "things_to_remember": [
+      "Stratt forced Grace onto the mission. Going back for Rocky was his own choice."
+    ]
+  },
+  "stills": [
+    "/art/687163-backdrop.webp"
+  ]
+}

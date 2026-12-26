@@ -1,0 +1,53 @@
+# Connect your watch lists
+
+You can browse the published recaps without any accounts or keys. Configure only the sources you use. Before syncing a public repository, check what you want to share. Git history will include imported files, watched titles, episode counts and generated recaps.
+
+Run `npm ci` first. For local commands, copy [`.env.example`](.env.example) to `.env.local` and fill in the settings below. For scheduled runs, open **Settings → Secrets and variables → Actions** on your GitHub repository. Add each credential as a **repository secret** using the same name. Paste just the value, without surrounding quotes. Keep credentials out of Git, public build variables and watch list files.
+
+## MyAnimeList
+
+1. [Register an API client](https://myanimelist.net/apiconfig). Set its redirect URI to `http://localhost:8787/callback`. For a different loopback port, set the matching `MAL_REDIRECT_URI` in `.env.local`.
+2. Set `MAL_CLIENT_ID` and, if issued, `MAL_CLIENT_SECRET` in `.env.local`.
+3. Run `npm run mal:auth`. Open the private link on the same computer and authorise Last Frame within five minutes. The helper checks the callback, exchanges the code using [OAuth with PKCE](https://myanimelist.net/apiconfig/references/authorization) and saves `MAL_REFRESH_TOKEN` in `.env.local`.
+4. Add the client ID, client secret if issued, and refresh token to GitHub Actions. Leave all three unset if you only track films.
+
+**Token rotation.** For unattended updates, optionally create a [fine-grained GitHub token](https://github.com/settings/personal-access-tokens/new) limited to this repository with [Secrets read and write permission](https://docs.github.com/en/rest/actions/secrets#create-or-update-a-repository-secret). Store it as `MAL_SECRET_UPDATE_TOKEN`. It can replace any Actions secret in this repository. The workflow uses it to replace `MAL_REFRESH_TOKEN` when MAL issues a new one. Without it, watch for a rotation warning and repeat authorisation if the old token expires.
+
+Locally, `MAL_REFRESH_TOKEN_FILE` can point to an unused absolute filename outside the repository in an existing private directory. Copy any replacement into `.env.local` before the next run. The command will not overwrite a previous token file.
+
+MAL often assigns separate IDs to split seasons. Group new parts in [`data/series.json`](data/series.json) with a common `series_id` and distinct season and part numbers before their first sync. [Jikan](https://docs.api.jikan.moe/) supplies episode synopses. [AniList](https://anilist.gitbook.io/anilist-apiv2-docs/docs/reference/query) can supply series identity, an exact airing date where available, or a completed season’s synopsis. A missing episode synopsis stays empty. Neither service requires a key here.
+
+## Queue and TMDB
+
+Place a dated CSV or JSON export in `data/imports/`, for example `2027-01-09.csv`. The sync reads the last filename alphabetically, skipping hidden files and names beginning with `example` or `manual`. Commit only the fields you want public.
+
+```csv
+title,tmdb_id,year,watched,series_id
+Ted,72105,2012,true,ted
+Ted 2,214756,2015,false,ted
+```
+
+JSON accepts an array of the same records or an object with an `items` array. You can use `status` values such as `completed` and `planned` instead of `watched`. Entries without completion evidence default to planned. An optional HTTPS proxy at `QUEUE_PROXY_URL` can return the same format. Set `QUEUE_PROXY_TOKEN` if it requires a bearer token.
+
+[Register for a TMDB key](https://www.themoviedb.org/settings/api) and set `TMDB_API_KEY` to the API key or read access token. Include `tmdb_id` to avoid ambiguous title matches. The sync uses a watched film’s metadata and collection ID to link films. Keep the [approved logo and attribution](https://developer.themoviedb.org/docs/faq) visible in your app.
+
+> This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+## Manual progress
+
+Edit `data/imports/manual.json` to supply or override records. For matching media types and IDs, manual records take priority over the proxy, export and MAL. Remove the override to follow the tracker again.
+
+```json
+[
+  {"media_type":"anime","external_id":"16498","title":"Attack on Titan","season_number":1,"status":"watching","last_watched_episode":3,"total_episodes":25},
+  {"media_type":"movie","external_id":"72105","title":"Ted","season_number":0,"status":"completed","last_watched_episode":1}
+]
+```
+
+## Generate and publish
+
+Set [`OPENAI_API_KEY`](https://platform.openai.com/api-keys) for [Codex](https://developers.openai.com/codex/noninteractive/). The workflow installs the CLI. For local generation, install it with `npm install -g @openai/codex` and run `npm run sync`. Generation sends the relevant story context to the model and can incur API charges.
+
+Optional Actions **variables** include `CODEX_MODEL` and `SYNC_MAX_TITLES`. The default cap is ten advancing titles per run, each potentially containing multiple episodes. Locally, `CODEX_RUNNER` can point to a trusted executable or Node script that reads one JSON request from standard input and writes JSON matching its `output_schema` to standard output. See [the runner](scripts/update-recaps.mjs).
+
+Run **Actions → Sync recaps → Run workflow** on `main` or wait for the daily 02:23 UTC run. The [workflow](.github/workflows/sync-recaps.yml) compares progress against `data/state.json` before requesting new metadata. Unchanged titles skip generation. The script validates generated recaps with Zod. The workflow tests and builds changed data, pushes it to `main` and triggers **CI and Pages**. Repository rules must allow the workflow to push for automatic publishing.

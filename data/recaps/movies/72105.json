@@ -1,0 +1,26 @@
+{
+  "media_type": "movie",
+  "external_id": "72105",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "200ecebf43c8e3af17c14ce252014f334e4051ba2a0922a5aedce442ee074f80",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "John and Lori marry. Ted is alive again and building a life of his own with Tami-Lynn.",
+    "key_events_and_twists": [
+      "John leaves Lori at a party to meet his childhood idol at Ted’s flat. Lori ends their relationship.",
+      "Donny kidnaps Ted for his son. During the rescue at Fenway Park, he tears Ted in half.",
+      "John and Lori sew Ted back together, but only Lori’s wish on a shooting star brings him back."
+    ],
+    "active_characters_threads": [
+      "Ted has moved out and found both a job and a girlfriend at the supermarket."
+    ],
+    "things_to_remember": [
+      "Lori saves the friend she once thought stood in the way of her future with John."
+    ]
+  },
+  "stills": [
+    "/art/72105-backdrop.webp"
+  ]
+}

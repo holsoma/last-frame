@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "38524",
+  "season_number": 3,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "481b4e71df5b881b9506adf153447a609f5b1ac3cfb6c27b3edcd8385bdcb6c0",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "The Scouts know who lives beyond the ocean and why the Titans came.",
+    "key_events_and_twists": [
+      "Erwin leads a charge into the Beast Titan’s barrage. Armin lets the Colossal Titan burn him so Eren can pull Bertholdt from its nape.",
+      "Levi gives the last serum to Armin, who eats Bertholdt. In Grisha’s basement the survivors find proof of a civilisation across the sea and Marley’s persecution of Eldians.",
+      "The Scouts finally reach the ocean. While his friends play in the waves, Eren points across the water and wonders if killing their enemies would make them free."
+    ],
+    "active_characters_threads": [
+      "Armin inherits the Colossal Titan. Erwin dies before he can learn the truth."
+    ],
+    "things_to_remember": [
+      "Marley regards the islanders as enemies. The sea offers no protection."
+    ]
+  },
+  "stills": [
+    "/stills/titan/s3p2-1.webp",
+    "/stills/titan/s3p2-2.webp",
+    "/stills/titan/s3p2-3.webp"
+  ]
+}

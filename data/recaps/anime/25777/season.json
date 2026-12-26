@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "25777",
+  "season_number": 2,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "80570c0570e4e97e7f37cc32c36d96f70f2725c70ad4746a6c72b0bc9bef2f2d",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Eren gets home, with new evidence that his voice can command Titans.",
+    "key_events_and_twists": [
+      "Connie finds a Titan lying across his ruined home. It can barely move, yet he could swear he hears it welcome him back.",
+      "After Ymir transforms to protect her friends at Utgard Castle, Reiner quietly tells Eren who broke the walls. He and Bertholdt are the Armoured and Colossal Titans.",
+      "The Titan that killed Eren’s mother kills Hannes too. When Eren strikes its hand, the other Titans obey his scream and tear it apart."
+    ],
+    "active_characters_threads": [
+      "Ymir goes with Reiner and Bertholdt. Historia stays behind."
+    ],
+    "things_to_remember": [
+      "The enemy lived and trained alongside the Scouts."
+    ]
+  },
+  "stills": [
+    "/stills/titan/s2-1.webp",
+    "/stills/titan/s2-2.webp",
+    "/stills/titan/s2-3.webp"
+  ]
+}

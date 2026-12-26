@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "40028",
+  "season_number": 4,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "1e6996e922bcc0ad520bb38d51d52e51139ed0266a489ebe1d8b8fc259dadd5b",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Marley launches a surprise attack on Shiganshina. Eren is on the roof, looking up at the airships.",
+    "key_events_and_twists": [
+      "Four years later, Eren corners Reiner beneath a theatre in Liberio. When Marley declares war on Paradis, Eren transforms and attacks the crowd.",
+      "The Scouts extract Eren and Zeke by airship. Gabi climbs aboard and shoots Sasha, bringing the cost of Eren’s raid home to his friends.",
+      "The Yeagerists seize control on Paradis. Zeke plans to end Eldian births with the Founder, but Marley’s airships arrive before the brothers can meet."
+    ],
+    "active_characters_threads": [
+      "Zeke wants to end Eldian births. Eren has yet to show his hand."
+    ],
+    "things_to_remember": [
+      "The brothers need to touch to unlock the Founder’s power."
+    ]
+  },
+  "stills": [
+    "/stills/titan/s4p1-1.webp",
+    "/stills/titan/s4p1-2.webp",
+    "/stills/titan/s4p1-3.webp"
+  ]
+}

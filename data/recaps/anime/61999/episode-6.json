@@ -1,0 +1,38 @@
+{
+  "media_type": "anime",
+  "external_id": "61999",
+  "season_number": 1,
+  "status": "watching",
+  "episode_number": 6,
+  "last_synced_hash": "8a407a8e3f5959b135e6330a041e154b717c7fdf2d1084a263f9cbb0a7ee8189",
+  "level": "episode",
+  "beats": {
+    "where_things_left_off": "Peru returns home to Iris during the celebration of Gaston’s birthday.",
+    "key_events_and_twists": [
+      "The festival brings out memories of the workshop and the people Peru lost there."
+    ],
+    "active_characters_threads": [
+      "The War God senses danger and urges the group to leave Iris."
+    ],
+    "things_to_remember": [
+      "Peru sees the cost of Gaston’s work even as the town celebrates its creator."
+    ]
+  },
+  "rolling": {
+    "where_things_left_off": "Peru returns home to Iris during the celebration of Gaston’s birthday.",
+    "key_events_and_twists": [
+      "In Lisblanc, the preparations for a masked ball hide the fear on the streets.",
+      "Hien arrives with the power of the Flame Dragon. Moku’s smoke gives the exhausted Peru a way out.",
+      "The festival brings out memories of the workshop and the people Peru lost there."
+    ],
+    "active_characters_threads": [
+      "The War God senses danger and urges the group to leave Iris."
+    ],
+    "things_to_remember": [
+      "Peru sees the cost of Gaston’s work even as the town celebrates its creator."
+    ]
+  },
+  "stills": [
+    "/stills/vermilion/episode-6.webp"
+  ]
+}

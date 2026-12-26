@@ -1,0 +1,102 @@
+{
+  "checked": "2026-12-26",
+  "scope": "Reference links include season and release information. Only the watched parts have published recap files.",
+  "series": {
+    "titan": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_episodes",
+        "https://en.wikipedia.org/wiki/Attack_on_Titan_season_2",
+        "https://en.wikipedia.org/wiki/Attack_on_Titan_season_3",
+        "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4"
+      ],
+      "coverage": "Both 2023 specials count once each. The seven-episode recut of The Final Chapters covers the same material."
+    },
+    "mushoku": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Mushoku_Tensei_episodes",
+        "https://en.wikipedia.org/wiki/Mushoku_Tensei_season_1",
+        "https://en.wikipedia.org/wiki/Mushoku_Tensei_season_2",
+        "https://en.wikipedia.org/wiki/Mushoku_Tensei_season_3"
+      ],
+      "coverage": "MAL counts episode 0 separately. The journal starts Season 2 at episode 1 and excludes Guardian Fitz.",
+      "announcement": "https://mushokutensei.jp/news/260929_2/"
+    },
+    "overlord": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Overlord_episodes",
+        "https://en.wikipedia.org/wiki/Overlord_season_2",
+        "https://en.wikipedia.org/wiki/Overlord_season_3",
+        "https://en.wikipedia.org/wiki/Overlord_season_4"
+      ]
+    },
+    "shield": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_The_Rising_of_the_Shield_Hero_episodes",
+        "https://en.wikipedia.org/wiki/The_Rising_of_the_Shield_Hero_season_2",
+        "https://en.wikipedia.org/wiki/The_Rising_of_the_Shield_Hero_season_3",
+        "https://en.wikipedia.org/wiki/The_Rising_of_the_Shield_Hero_season_4",
+        "https://it.wikipedia.org/wiki/Episodi_di_The_Rising_of_the_Shield_Hero",
+        "https://www.animemanga.com/news/the-rising-of-the-shield-hero-s4-episode-12-return-of-the-emperor.html"
+      ],
+      "announcement": "https://shieldhero-anime.jp/en/news/"
+    },
+    "punch": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes",
+        "https://en.wikipedia.org/wiki/One-Punch_Man_season_2",
+        "https://en.wikipedia.org/wiki/One-Punch_Man_season_3"
+      ],
+      "announcement": "https://www.onepunchman-anime.net/news/topics.php?id=wp7997"
+    },
+    "hero": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_episodes",
+        "https://en.wikipedia.org/wiki/My_Hero_Academia_season_2",
+        "https://en.wikipedia.org/wiki/My_Hero_Academia_season_5",
+        "https://en.wikipedia.org/wiki/My_Hero_Academia_season_7",
+        "https://en.wikipedia.org/wiki/My_Hero_Academia_season_8"
+      ],
+      "coverage": "Season 8 ends at episode 170. The separate 2026 bonus special More is outside the season count."
+    },
+    "frieren": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Frieren_episodes"
+      ],
+      "announcement": "https://frieren-anime.jp/news/5417/"
+    },
+    "jujutsu": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Jujutsu_Kaisen_episodes",
+        "https://en.wikipedia.org/wiki/Jujutsu_Kaisen_season_3"
+      ],
+      "announcement": "https://jujutsukaisen.jp/en/news/20261219_01.php"
+    },
+    "solo": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Solo_Leveling_episodes",
+        "https://www.crunchyroll.com/id/news/features/2025/4/1/solo-leveling-episode-25-recap"
+      ]
+    },
+    "chainsaw": {
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_episodes",
+        "https://www.youtube.com/watch?v=FN42T38Ok4k"
+      ],
+      "coverage": "The Reze Arc film falls between Season 1 and the Assassins Arc TV series.",
+      "announcement": "https://www.crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer"
+    },
+    "death": {
+      "references": [
+        "https://en.wikipedia.org/wiki/Death_Note_(2006_TV_series)"
+      ]
+    },
+    "cyberpunk": {
+      "references": [
+        "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
+        "https://media.netflix.com/en/only-on-netflix/81054853",
+        "https://www.cdprojekt.com/en/media/news/cyberpunk-edgerunners-2-premieres-on-netflix-new-update-announced-for-cyberpunk-2077/"
+      ],
+      "coverage": "This entry covers the original 2022 series. Edgerunners 2 is a separate story."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "progress": "https://myanimelist.net/rss.php?type=rw&u=holsoma",
+  "episodes": [
+    {
+      "episode": 1,
+      "page": "https://www.tvmaze.com/episodes/3765668/the-vermilion-mask-1x01-peru-the-mask-maker"
+    },
+    {
+      "episode": 2,
+      "page": "https://www.tvmaze.com/episodes/3784759/the-vermilion-mask-1x02-the-mask-of-the-war-god"
+    },
+    {
+      "episode": 3,
+      "page": "https://www.tvmaze.com/episodes/3784760/the-vermilion-mask-1x03-the-mask-of-smoke"
+    },
+    {
+      "episode": 4,
+      "page": "https://www.tvmaze.com/episodes/3784761/the-vermilion-mask-1x04-truth-and-lies"
+    },
+    {
+      "episode": 5,
+      "page": "https://www.tvmaze.com/episodes/3784762/the-vermilion-mask-1x05-the-mask-of-telepathy"
+    },
+    {
+      "episode": 6,
+      "page": "https://www.tvmaze.com/episodes/3784763/the-vermilion-mask-1x06-shadows-of-snowdrop"
+    },
+    {
+      "episode": 7,
+      "page": "https://www.tvmaze.com/episodes/3784764/the-vermilion-mask-1x07-the-mask-of-spirits"
+    }
+  ],
+  "references": [
+    "https://abema.tv/video/title/19-301",
+    "https://www.indiatimes.com/trending/the-vermilion-mask-episode-4-recap-tinas-dark-secret-leaves-pell-with-one-dangerous-mission-to-destroy-the-mask-and-save-her-life/articleshow/135415623.html",
+    "https://comicbook.com/anime/feature/crunchyrolls-darkest-fall-2026-anime-has-become-the-perfect-zombie-anime/"
+  ]
+}

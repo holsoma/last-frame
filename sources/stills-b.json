@@ -1,0 +1,212 @@
+{
+  "/stills/punch/s1-1.webp": {
+    "episode": 2,
+    "page": "https://onepunchman-anime.net/story/",
+    "source": "https://img.sunrise-inc.co.jp/images/product-information/3140/2.jpg"
+  },
+  "/stills/punch/s1-2.webp": {
+    "episode": 9,
+    "page": "https://onepunchman-anime.net/story/",
+    "source": "https://img.sunrise-inc.co.jp/images/product-information/3147/6.jpg"
+  },
+  "/stills/punch/s1-3.webp": {
+    "episode": 12,
+    "page": "https://onepunchman-anime.net/story/",
+    "source": "https://img.sunrise-inc.co.jp/images/product-information/3150/6.jpg"
+  },
+  "/stills/punch/s2-1.webp": {
+    "episode": 15,
+    "page": "https://www.tvmaze.com/episodes/1626766/one-punch-man-2x03-the-hunt-begins",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/193/483947.jpg"
+  },
+  "/stills/punch/s2-2.webp": {
+    "episode": 21,
+    "page": "https://www.tvmaze.com/episodes/1626772/one-punch-man-2x09-the-troubles-of-the-strongest",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/201/504645.jpg"
+  },
+  "/stills/punch/s2-3.webp": {
+    "episode": 24,
+    "page": "https://www.tvmaze.com/episodes/1626775/one-punch-man-2x12-cleaning-up-the-disciples-mess",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/204/510086.jpg"
+  },
+  "/stills/jujutsu/s1-1.webp": {
+    "episode": 1,
+    "page": "https://www.tvmaze.com/episodes/1928857/jujutsu-kaisen-1x01-ryomen-sukuna",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/542/1355130.jpg"
+  },
+  "/stills/jujutsu/s1-2.webp": {
+    "episode": 12,
+    "page": "https://www.tvmaze.com/episodes/1942861/jujutsu-kaisen-1x12-to-you-someday",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/542/1356699.jpg"
+  },
+  "/stills/jujutsu/s1-3.webp": {
+    "episode": 24,
+    "page": "https://www.tvmaze.com/episodes/1944248/jujutsu-kaisen-1x24-accomplices",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/318/797122.jpg"
+  },
+  "/stills/frieren/s1-1.webp": {
+    "episode": 1,
+    "page": "https://www.tvmaze.com/episodes/2647250/frieren-beyond-journeys-end-1x01-the-journeys-end",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/616/1541670.jpg"
+  },
+  "/stills/frieren/s1-2.webp": {
+    "episode": 10,
+    "page": "https://www.tvmaze.com/episodes/2655229/frieren-beyond-journeys-end-1x10-a-powerful-mage",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/505/1264175.jpg"
+  },
+  "/stills/frieren/s1-3.webp": {
+    "episode": 26,
+    "page": "https://www.tvmaze.com/episodes/2780952/frieren-beyond-journeys-end-1x26-the-height-of-magic",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/507/1269164.jpg"
+  },
+  "/stills/hero/s1-1.webp": {
+    "episode": 1,
+    "page": "https://www.tvmaze.com/episodes/634175/my-hero-academia-1x01-izuku-midoriya-origin",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/97/242673.jpg"
+  },
+  "/stills/hero/s1-2.webp": {
+    "episode": 7,
+    "page": "https://www.tvmaze.com/episodes/677466/my-hero-academia-1x07-deku-vs-kacchan",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/420/1051403.jpg"
+  },
+  "/stills/hero/s1-3.webp": {
+    "episode": 13,
+    "page": "https://www.tvmaze.com/episodes/677472/my-hero-academia-1x13-in-each-of-our-hearts",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/97/242694.jpg"
+  },
+  "/stills/hero/s2-1.webp": {
+    "episode": 23,
+    "page": "https://www.tvmaze.com/episodes/1121019/my-hero-academia-2x10-shoto-todoroki-origin",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/422/1056557.jpg"
+  },
+  "/stills/hero/s2-2.webp": {
+    "episode": 30,
+    "page": "https://www.tvmaze.com/episodes/1121026/my-hero-academia-2x17-climax",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/122/306285.jpg"
+  },
+  "/stills/hero/s2-3.webp": {
+    "episode": 37,
+    "page": "https://www.tvmaze.com/episodes/1121033/my-hero-academia-2x24-katsuki-bakugo-origin",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/128/321794.jpg"
+  },
+  "/stills/hero/s3-1.webp": {
+    "episode": 42,
+    "page": "https://www.tvmaze.com/episodes/1442241/my-hero-academia-3x04-my-hero",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/193/484335.jpg"
+  },
+  "/stills/hero/s3-2.webp": {
+    "episode": 49,
+    "page": "https://www.tvmaze.com/episodes/1444309/my-hero-academia-3x11-one-for-all",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/422/1056857.jpg"
+  },
+  "/stills/hero/s3-3.webp": {
+    "episode": 61,
+    "page": "https://www.tvmaze.com/episodes/1509337/my-hero-academia-3x23-deku-vs-kacchan-part-2",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/193/484366.jpg"
+  },
+  "/stills/hero/s4-1.webp": {
+    "episode": 66,
+    "page": "https://www.tvmaze.com/episodes/1725009/my-hero-academia-4x03-boy-meets",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/218/546476.jpg"
+  },
+  "/stills/hero/s4-2.webp": {
+    "episode": 76,
+    "page": "https://www.tvmaze.com/episodes/1781996/my-hero-academia-4x13-infinite-100",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/235/589188.jpg"
+  },
+  "/stills/hero/s4-3.webp": {
+    "episode": 88,
+    "page": "https://www.tvmaze.com/episodes/1795313/my-hero-academia-4x25-his-start",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/250/625365.jpg"
+  },
+  "/stills/hero/s5-1.webp": {
+    "episode": 98,
+    "page": "https://www.tvmaze.com/episodes/2032806/my-hero-academia-5x10-that-which-is-inherited",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/323/807894.jpg"
+  },
+  "/stills/hero/s5-2.webp": {
+    "episode": 103,
+    "page": "https://www.tvmaze.com/episodes/2062324/my-hero-academia-5x15-one-thing-at-a-time",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/338/847402.jpg"
+  },
+  "/stills/hero/s5-3.webp": {
+    "episode": 112,
+    "page": "https://www.tvmaze.com/episodes/2062333/my-hero-academia-5x24-tomura-shigaraki-origin",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/358/895811.jpg"
+  },
+  "/stills/solo/s1-1.webp": {
+    "episode": 2,
+    "page": "https://www.tvmaze.com/episodes/2734514/solo-leveling-1x02-if-i-had-one-more-chance",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/554/1385066.jpg"
+  },
+  "/stills/solo/s1-2.webp": {
+    "episode": 6,
+    "page": "https://www.tvmaze.com/episodes/2734672/solo-leveling-1x06-the-real-hunt-begins",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/505/1264588.jpg"
+  },
+  "/stills/solo/s1-3.webp": {
+    "episode": 12,
+    "page": "https://www.tvmaze.com/episodes/2734678/solo-leveling-1x12-arise",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/554/1385112.jpg"
+  },
+  "/stills/solo/s2-1.webp": {
+    "episode": 16,
+    "page": "https://www.tvmaze.com/episodes/3103442/solo-leveling-2x04-i-need-to-stop-faking",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/553/1383763.jpg"
+  },
+  "/stills/solo/s2-2.webp": {
+    "episode": 20,
+    "page": "https://www.tvmaze.com/episodes/3103446/solo-leveling-2x08-looking-up-was-tiring-me-out",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393537.jpg"
+  },
+  "/stills/solo/s2-3.webp": {
+    "episode": 24,
+    "page": "https://www.tvmaze.com/episodes/3161917/solo-leveling-2x12-are-you-the-king-of-humans",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/560/1401477.jpg"
+  },
+  "/stills/chainsaw/s1-1.webp": {
+    "episode": 1,
+    "page": "https://www.tvmaze.com/episodes/2375892/chainsaw-man-1x01-dog-chainsaw",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/647/1618246.jpg"
+  },
+  "/stills/chainsaw/s1-2.webp": {
+    "episode": 8,
+    "page": "https://www.tvmaze.com/episodes/2409318/chainsaw-man-1x08-gunfire",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/647/1618253.jpg"
+  },
+  "/stills/chainsaw/s1-3.webp": {
+    "episode": 12,
+    "page": "https://www.tvmaze.com/episodes/2409322/chainsaw-man-1x12-katana-vs-chainsaw",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/647/1618257.jpg"
+  },
+  "/stills/death/s1-1.webp": {
+    "episode": 2,
+    "page": "https://www.tvmaze.com/episodes/1830/death-note-1x02-confrontation",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/535/1338373.jpg"
+  },
+  "/stills/death/s1-2.webp": {
+    "episode": 25,
+    "page": "https://www.tvmaze.com/episodes/1853/death-note-1x25-silence",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/537/1342664.jpg"
+  },
+  "/stills/death/s1-3.webp": {
+    "episode": 37,
+    "page": "https://www.tvmaze.com/episodes/1865/death-note-1x37-new-world",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/537/1343153.jpg"
+  },
+  "/stills/cyberpunk/s1-1.webp": {
+    "episode": 2,
+    "page": "https://www.tvmaze.com/episodes/2375025/cyberpunk-edgerunners-1x02-like-a-boy",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/421/1054911.jpg"
+  },
+  "/stills/cyberpunk/s1-2.webp": {
+    "episode": 6,
+    "page": "https://www.tvmaze.com/episodes/2375029/cyberpunk-edgerunners-1x06-girl-on-fire",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/421/1054915.jpg"
+  },
+  "/stills/cyberpunk/s1-3.webp": {
+    "episode": 10,
+    "page": "https://www.tvmaze.com/episodes/2375033/cyberpunk-edgerunners-1x10-my-moon-my-man",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/421/1054919.jpg"
+  }
+}

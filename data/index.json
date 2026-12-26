@@ -1,0 +1,1278 @@
+{
+  "titles": [
+    {
+      "media_type": "anime",
+      "external_id": "16498",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Attack on Titan",
+      "last_watched_episode": 25,
+      "total_episodes": 25,
+      "part_number": 1,
+      "series_id": "titan",
+      "poster": "/art/titan-poster.webp",
+      "year": 2013,
+      "episode_number": 25,
+      "last_synced_hash": "3bf45d28886d91bfc81a0b00bc73971dffef5bf331dfa4aa75d54c4c7f7c1618",
+      "recap_paths": [
+        "anime/16498/season.json"
+      ],
+      "series_title": "Attack on Titan",
+      "backdrop": "/art/titan-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Mystery"
+      ],
+      "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "25777",
+      "season_number": 2,
+      "status": "completed",
+      "title": "Attack on Titan",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "titan",
+      "poster": "/art/titan-poster.webp",
+      "year": 2017,
+      "episode_number": 12,
+      "last_synced_hash": "80570c0570e4e97e7f37cc32c36d96f70f2725c70ad4746a6c72b0bc9bef2f2d",
+      "recap_paths": [
+        "anime/25777/season.json"
+      ],
+      "series_title": "Attack on Titan",
+      "backdrop": "/art/titan-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Mystery"
+      ],
+      "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "35760",
+      "season_number": 3,
+      "status": "completed",
+      "title": "Attack on Titan",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "titan",
+      "poster": "/art/titan-poster.webp",
+      "year": 2018,
+      "episode_number": 12,
+      "last_synced_hash": "4ee9ac662db8ead0031f492b74ff3715f4172c4ee6fd5d0e15967298f467bb34",
+      "recap_paths": [
+        "anime/35760/season.json"
+      ],
+      "series_title": "Attack on Titan",
+      "backdrop": "/art/titan-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Mystery"
+      ],
+      "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it.",
+      "label": "Season 3 · Part 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "38524",
+      "season_number": 3,
+      "status": "completed",
+      "title": "Attack on Titan",
+      "last_watched_episode": 10,
+      "total_episodes": 10,
+      "part_number": 2,
+      "series_id": "titan",
+      "poster": "/art/titan-poster.webp",
+      "year": 2019,
+      "episode_number": 10,
+      "last_synced_hash": "481b4e71df5b881b9506adf153447a609f5b1ac3cfb6c27b3edcd8385bdcb6c0",
+      "recap_paths": [
+        "anime/38524/season.json"
+      ],
+      "series_title": "Attack on Titan",
+      "backdrop": "/art/titan-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Mystery"
+      ],
+      "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it.",
+      "label": "Season 3 · Part 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "40028",
+      "season_number": 4,
+      "status": "completed",
+      "title": "Attack on Titan",
+      "last_watched_episode": 16,
+      "total_episodes": 16,
+      "part_number": 1,
+      "series_id": "titan",
+      "poster": "/art/titan-poster.webp",
+      "year": 2020,
+      "episode_number": 16,
+      "last_synced_hash": "1e6996e922bcc0ad520bb38d51d52e51139ed0266a489ebe1d8b8fc259dadd5b",
+      "recap_paths": [
+        "anime/40028/season.json"
+      ],
+      "series_title": "Attack on Titan",
+      "backdrop": "/art/titan-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Mystery"
+      ],
+      "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it.",
+      "label": "Season 4 · Part 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "48583",
+      "season_number": 4,
+      "status": "planned",
+      "title": "Attack on Titan",
+      "last_watched_episode": 0,
+      "total_episodes": 12,
+      "part_number": 2,
+      "series_id": "titan",
+      "poster": "/art/titan-poster.webp",
+      "year": 2022,
+      "episode_number": 0,
+      "last_synced_hash": "01788bffd039e193e5633280b5b2dd0b20cd94eb26e200b0bb82502c9a5d6ae6",
+      "recap_paths": [],
+      "series_title": "Attack on Titan",
+      "backdrop": "/art/titan-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Mystery"
+      ],
+      "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it.",
+      "label": "Season 4 · Part 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "51535",
+      "season_number": 4,
+      "status": "planned",
+      "title": "Attack on Titan",
+      "last_watched_episode": 0,
+      "total_episodes": 2,
+      "part_number": 3,
+      "series_id": "titan",
+      "poster": "/art/titan-poster.webp",
+      "year": 2023,
+      "episode_number": 0,
+      "last_synced_hash": "7eec2c8a119e69370c943a353a2de06c1631cff548975be918cd84a7877a8b49",
+      "recap_paths": [],
+      "series_title": "Attack on Titan",
+      "backdrop": "/art/titan-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Mystery"
+      ],
+      "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it.",
+      "label": "Season 4 · The Final Chapters"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "61999",
+      "season_number": 1,
+      "status": "watching",
+      "title": "The Vermilion Mask",
+      "last_watched_episode": 7,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "vermilion",
+      "poster": "/art/vermilion-poster.webp",
+      "year": 2026,
+      "episode_number": 7,
+      "last_synced_hash": "8a407a8e3f5959b135e6330a041e154b717c7fdf2d1084a263f9cbb0a7ee8189",
+      "recap_paths": [
+        "anime/61999/episode-1.json",
+        "anime/61999/episode-2.json",
+        "anime/61999/episode-3.json",
+        "anime/61999/episode-4.json",
+        "anime/61999/episode-5.json",
+        "anime/61999/episode-6.json",
+        "anime/61999/episode-7.json"
+      ],
+      "series_title": "The Vermilion Mask",
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "premise": "A young mask maker sets out to destroy his teacher’s creations before anyone else can use them.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "39535",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "last_watched_episode": 11,
+      "total_episodes": 11,
+      "part_number": 1,
+      "series_id": "mushoku",
+      "poster": "/art/mushoku-poster.webp",
+      "year": 2021,
+      "episode_number": 11,
+      "last_synced_hash": "ba2c85fec03b18d0789be2af1e4f28d79fd6c9edf1e7db47803778704f32fbd6",
+      "recap_paths": [
+        "anime/39535/season.json"
+      ],
+      "series_title": "Mushoku Tensei: Jobless Reincarnation",
+      "backdrop": "/art/mushoku-background.webp",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Isekai"
+      ],
+      "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him.",
+      "label": "Season 1 · Part 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "45576",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 2,
+      "series_id": "mushoku",
+      "poster": "/art/mushoku-poster.webp",
+      "year": 2021,
+      "episode_number": 12,
+      "last_synced_hash": "7e6615706aea581adfce64f8292798195d05dc22872b99e7c666445175b883bf",
+      "recap_paths": [
+        "anime/45576/season.json"
+      ],
+      "series_title": "Mushoku Tensei: Jobless Reincarnation",
+      "backdrop": "/art/mushoku-background.webp",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Isekai"
+      ],
+      "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him.",
+      "label": "Season 1 · Part 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "51179",
+      "season_number": 2,
+      "status": "completed",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "mushoku",
+      "poster": "/art/mushoku-poster.webp",
+      "year": 2023,
+      "episode_number": 12,
+      "last_synced_hash": "7475ee82af26f96409483f30a148057e66de70187ab830bc3fc323fda457cea6",
+      "recap_paths": [
+        "anime/51179/season.json"
+      ],
+      "series_title": "Mushoku Tensei: Jobless Reincarnation",
+      "backdrop": "/art/mushoku-background.webp",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Isekai"
+      ],
+      "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him.",
+      "label": "Season 2 · Part 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "55888",
+      "season_number": 2,
+      "status": "completed",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 2,
+      "series_id": "mushoku",
+      "poster": "/art/mushoku-poster.webp",
+      "year": 2024,
+      "episode_number": 12,
+      "last_synced_hash": "15d92d51b25b458bde2584dd9635eff5279ea076d0f4123c65ed48f3039dd353",
+      "recap_paths": [
+        "anime/55888/season.json"
+      ],
+      "series_title": "Mushoku Tensei: Jobless Reincarnation",
+      "backdrop": "/art/mushoku-background.webp",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Isekai"
+      ],
+      "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him.",
+      "label": "Season 2 · Part 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "59193",
+      "season_number": 3,
+      "status": "planned",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "last_watched_episode": 0,
+      "total_episodes": 14,
+      "part_number": 1,
+      "series_id": "mushoku",
+      "poster": "/art/mushoku-poster.webp",
+      "year": 2026,
+      "episode_number": 0,
+      "last_synced_hash": "34b9bc0c94b6491e5cb3855e7f077337184102b0a3e25eea1333991525f9ae4b",
+      "recap_paths": [],
+      "series_title": "Mushoku Tensei: Jobless Reincarnation",
+      "backdrop": "/art/mushoku-background.webp",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Isekai"
+      ],
+      "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him.",
+      "label": "Season 3 · Part 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "31964",
+      "season_number": 1,
+      "status": "completed",
+      "title": "My Hero Academia",
+      "last_watched_episode": 13,
+      "total_episodes": 13,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2016,
+      "episode_number": 13,
+      "last_synced_hash": "afae85bca9cfb8c3067b34bcb440aa7a4f4561405a92e59354c927fd97475219",
+      "recap_paths": [
+        "anime/31964/season.json"
+      ],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "33486",
+      "season_number": 2,
+      "status": "completed",
+      "title": "My Hero Academia",
+      "last_watched_episode": 25,
+      "total_episodes": 25,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2017,
+      "episode_number": 25,
+      "last_synced_hash": "bd3ba5a01f6f60c79da6a415a5551ece5a391895afd85788d78bbe6c44534a75",
+      "recap_paths": [
+        "anime/33486/season.json"
+      ],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "36456",
+      "season_number": 3,
+      "status": "completed",
+      "title": "My Hero Academia",
+      "last_watched_episode": 25,
+      "total_episodes": 25,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2018,
+      "episode_number": 25,
+      "last_synced_hash": "bdb900aef484abefdfcc44d2e268d69ff4f008325e8ce0b13955d72b440b4ed8",
+      "recap_paths": [
+        "anime/36456/season.json"
+      ],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 3"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "38408",
+      "season_number": 4,
+      "status": "completed",
+      "title": "My Hero Academia",
+      "last_watched_episode": 25,
+      "total_episodes": 25,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2019,
+      "episode_number": 25,
+      "last_synced_hash": "b89690521f253a48edfb462d14dd8bd0108e75a34a9dad91325f31f2588e607b",
+      "recap_paths": [
+        "anime/38408/season.json"
+      ],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 4"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "41587",
+      "season_number": 5,
+      "status": "completed",
+      "title": "My Hero Academia",
+      "last_watched_episode": 25,
+      "total_episodes": 25,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2021,
+      "episode_number": 25,
+      "last_synced_hash": "9f696e879ab58d5b52f9f6b94350b11515bb4b55b8f56ce7d6d6500e39b6d6c7",
+      "recap_paths": [
+        "anime/41587/season.json"
+      ],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 5"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "49918",
+      "season_number": 6,
+      "status": "on_hold",
+      "title": "My Hero Academia",
+      "last_watched_episode": 11,
+      "total_episodes": 25,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2022,
+      "episode_number": 11,
+      "last_synced_hash": "d0f5fddb7e0a1476cb3f68c04b3505eb8ad9bfceb8cddc3ad1e57198b0763d56",
+      "recap_paths": [
+        "anime/49918/episode-1.json",
+        "anime/49918/episode-2.json",
+        "anime/49918/episode-3.json",
+        "anime/49918/episode-4.json",
+        "anime/49918/episode-5.json",
+        "anime/49918/episode-6.json",
+        "anime/49918/episode-7.json",
+        "anime/49918/episode-8.json",
+        "anime/49918/episode-9.json",
+        "anime/49918/episode-10.json",
+        "anime/49918/episode-11.json"
+      ],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 6"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "54789",
+      "season_number": 7,
+      "status": "planned",
+      "title": "My Hero Academia",
+      "last_watched_episode": 0,
+      "total_episodes": 21,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2024,
+      "episode_number": 0,
+      "last_synced_hash": "ec52f42810379eadece656ec27a8abf9eb93467c64a2359b57e1fdd6f6c6d071",
+      "recap_paths": [],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 7"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "60098",
+      "season_number": 8,
+      "status": "planned",
+      "title": "My Hero Academia",
+      "last_watched_episode": 0,
+      "total_episodes": 11,
+      "part_number": 1,
+      "series_id": "hero",
+      "poster": "/art/hero-poster.webp",
+      "year": 2025,
+      "episode_number": 0,
+      "last_synced_hash": "c8bf0047dd4a35c5c415d98f69a2000f48e461903b9dd618faf26d1c82491e7b",
+      "recap_paths": [],
+      "series_title": "My Hero Academia",
+      "backdrop": "/art/hero-background.webp",
+      "genres": [
+        "Action",
+        "Superhero",
+        "School"
+      ],
+      "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+      "label": "Season 8"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "30276",
+      "season_number": 1,
+      "status": "completed",
+      "title": "One-Punch Man",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "punch",
+      "poster": "/art/punch-poster.webp",
+      "year": 2015,
+      "episode_number": 12,
+      "last_synced_hash": "94a7c5be11d5591ad97380ab40dc188797f1462e087547df343cdb20cedfe35b",
+      "recap_paths": [
+        "anime/30276/season.json"
+      ],
+      "series_title": "One-Punch Man",
+      "backdrop": "/art/punch-background.webp",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Superhero"
+      ],
+      "premise": "Three years of training have left Saitama bald, bored and able to drop almost any opponent with a single punch. He misses a good fight.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "34134",
+      "season_number": 2,
+      "status": "completed",
+      "title": "One-Punch Man",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "punch",
+      "poster": "/art/punch-poster.webp",
+      "year": 2019,
+      "episode_number": 12,
+      "last_synced_hash": "8ef00fe266d92ba6004e13a0ecac4c017166661f30586a06350fa93bdcf4426c",
+      "recap_paths": [
+        "anime/34134/season.json"
+      ],
+      "series_title": "One-Punch Man",
+      "backdrop": "/art/punch-background.webp",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Superhero"
+      ],
+      "premise": "Three years of training have left Saitama bald, bored and able to drop almost any opponent with a single punch. He misses a good fight.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "52807",
+      "season_number": 3,
+      "status": "planned",
+      "title": "One-Punch Man",
+      "last_watched_episode": 0,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "punch",
+      "poster": "/art/punch-poster.webp",
+      "year": 2025,
+      "episode_number": 0,
+      "last_synced_hash": "08c01110d4652359821559f7d572920c1fd8e42d37c0200950b0543b19ace193",
+      "recap_paths": [],
+      "series_title": "One-Punch Man",
+      "backdrop": "/art/punch-background.webp",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Superhero"
+      ],
+      "premise": "Three years of training have left Saitama bald, bored and able to drop almost any opponent with a single punch. He misses a good fight.",
+      "label": "Season 3 · Part 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "40748",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Jujutsu Kaisen",
+      "last_watched_episode": 24,
+      "total_episodes": 24,
+      "part_number": 1,
+      "series_id": "jujutsu",
+      "poster": "/art/jujutsu-poster.webp",
+      "year": 2020,
+      "episode_number": 24,
+      "last_synced_hash": "80b9c05d6bff309b3d1a8aafbbe7bded21e73f2aae4eb62674834891c6a79978",
+      "recap_paths": [
+        "anime/40748/season.json"
+      ],
+      "series_title": "Jujutsu Kaisen",
+      "backdrop": "/art/jujutsu-background.webp",
+      "genres": [
+        "Action",
+        "Supernatural",
+        "Dark fantasy"
+      ],
+      "premise": "Yuji Itadori’s school occult club gets its hands on a sealed object. By nightfall, curses are climbing the school walls to get it back.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "51009",
+      "season_number": 2,
+      "status": "on_hold",
+      "title": "Jujutsu Kaisen",
+      "last_watched_episode": 0,
+      "total_episodes": 23,
+      "part_number": 1,
+      "series_id": "jujutsu",
+      "poster": "/art/jujutsu-poster.webp",
+      "year": 2023,
+      "episode_number": 0,
+      "last_synced_hash": "2c9c5369d763cc4ae7051fe5e8ae8050e74e8d1ae6cb5f2872a35283abbc0b19",
+      "recap_paths": [],
+      "series_title": "Jujutsu Kaisen",
+      "backdrop": "/art/jujutsu-background.webp",
+      "genres": [
+        "Action",
+        "Supernatural",
+        "Dark fantasy"
+      ],
+      "premise": "Yuji Itadori’s school occult club gets its hands on a sealed object. By nightfall, curses are climbing the school walls to get it back.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "57658",
+      "season_number": 3,
+      "status": "planned",
+      "title": "Jujutsu Kaisen",
+      "last_watched_episode": 0,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "jujutsu",
+      "poster": "/art/jujutsu-poster.webp",
+      "year": 2026,
+      "episode_number": 0,
+      "last_synced_hash": "1f33db8b4f1ff2b4adf32546fa0f4dd5059484dcb4951df1072af7e88cfaf97f",
+      "recap_paths": [],
+      "series_title": "Jujutsu Kaisen",
+      "backdrop": "/art/jujutsu-background.webp",
+      "genres": [
+        "Action",
+        "Supernatural",
+        "Dark fantasy"
+      ],
+      "premise": "Yuji Itadori’s school occult club gets its hands on a sealed object. By nightfall, curses are climbing the school walls to get it back.",
+      "label": "Season 3"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "52991",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Frieren: Beyond Journey’s End",
+      "last_watched_episode": 28,
+      "total_episodes": 28,
+      "part_number": 1,
+      "series_id": "frieren",
+      "poster": "/art/frieren-poster.webp",
+      "year": 2023,
+      "episode_number": 28,
+      "last_synced_hash": "78807cbfef0cd2c8b9d2dc7a74a63e735cc49433cbbc6cdfc88d57a1e2e6ef79",
+      "recap_paths": [
+        "anime/52991/season.json"
+      ],
+      "series_title": "Frieren: Beyond Journey’s End",
+      "backdrop": "/art/frieren-background.webp",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Drama"
+      ],
+      "premise": "For an elf like Frieren, a ten-year quest passes in a blink. Her human companions have far less time, and she has a lot left to ask them.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "59978",
+      "season_number": 2,
+      "status": "planned",
+      "title": "Frieren: Beyond Journey’s End",
+      "last_watched_episode": 0,
+      "total_episodes": 10,
+      "part_number": 1,
+      "series_id": "frieren",
+      "poster": "/art/frieren-poster.webp",
+      "year": 2026,
+      "episode_number": 0,
+      "last_synced_hash": "166d7e932f16c3e90cc75ffce9db0e18984586422aa29e70af34d8b6f039d320",
+      "recap_paths": [],
+      "series_title": "Frieren: Beyond Journey’s End",
+      "backdrop": "/art/frieren-background.webp",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Drama"
+      ],
+      "premise": "For an elf like Frieren, a ten-year quest passes in a blink. Her human companions have far less time, and she has a lot left to ask them.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "35790",
+      "season_number": 1,
+      "status": "completed",
+      "title": "The Rising of the Shield Hero",
+      "last_watched_episode": 25,
+      "total_episodes": 25,
+      "part_number": 1,
+      "series_id": "shield",
+      "poster": "/art/shield-poster.webp",
+      "year": 2019,
+      "episode_number": 25,
+      "last_synced_hash": "2c6d8a4b3ffd3c33b8d2a1e8b71ec78e2196eaca25a7a35fd19fac4c0c3a8885",
+      "recap_paths": [
+        "anime/35790/season.json"
+      ],
+      "series_title": "The Rising of the Shield Hero",
+      "backdrop": "/art/shield-background.webp",
+      "genres": [
+        "Fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "40356",
+      "season_number": 2,
+      "status": "on_hold",
+      "title": "The Rising of the Shield Hero",
+      "last_watched_episode": 0,
+      "total_episodes": 13,
+      "part_number": 1,
+      "series_id": "shield",
+      "poster": "/art/shield-poster.webp",
+      "year": 2022,
+      "episode_number": 0,
+      "last_synced_hash": "e9d699436e22977d686595e95593d99f4b67aeb868e03ed0edd3eea660e240e1",
+      "recap_paths": [],
+      "series_title": "The Rising of the Shield Hero",
+      "backdrop": "/art/shield-background.webp",
+      "genres": [
+        "Fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "40357",
+      "season_number": 3,
+      "status": "planned",
+      "title": "The Rising of the Shield Hero",
+      "last_watched_episode": 0,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "shield",
+      "poster": "/art/shield-poster.webp",
+      "year": 2023,
+      "episode_number": 0,
+      "last_synced_hash": "4751228de19071753ef8ce90afdc9de3bfe08e95526faf147bf3850df0e01232",
+      "recap_paths": [],
+      "series_title": "The Rising of the Shield Hero",
+      "backdrop": "/art/shield-background.webp",
+      "genres": [
+        "Fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack.",
+      "label": "Season 3"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "57907",
+      "season_number": 4,
+      "status": "planned",
+      "title": "The Rising of the Shield Hero",
+      "last_watched_episode": 0,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "shield",
+      "poster": "/art/shield-poster.webp",
+      "year": 2025,
+      "episode_number": 0,
+      "last_synced_hash": "08e9a1b775cf7c1df0f5c77992f1fa5ac121e657c81920b64c02fb5ae6f51347",
+      "recap_paths": [],
+      "series_title": "The Rising of the Shield Hero",
+      "backdrop": "/art/shield-background.webp",
+      "genres": [
+        "Fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack.",
+      "label": "Season 4"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "52299",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Solo Leveling",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "solo",
+      "poster": "/art/solo-poster.webp",
+      "year": 2024,
+      "episode_number": 12,
+      "last_synced_hash": "2e98914926b41a8216735a7817e7e749e502dee9719b66dd44888556f912f698",
+      "recap_paths": [
+        "anime/52299/season.json"
+      ],
+      "series_title": "Solo Leveling",
+      "backdrop": "/art/solo-background.webp",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "premise": "Even the easiest dungeon can put Sung Jinwoo in hospital. The weakest hunter in Korea keeps taking jobs to pay his mother’s hospital bills.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "58567",
+      "season_number": 2,
+      "status": "completed",
+      "title": "Solo Leveling",
+      "last_watched_episode": 13,
+      "total_episodes": 13,
+      "part_number": 1,
+      "series_id": "solo",
+      "poster": "/art/solo-poster.webp",
+      "year": 2025,
+      "episode_number": 13,
+      "last_synced_hash": "6b92bf1c0226810224bfc061d69931d13240369ab9eb98365ffd42aab382f5bb",
+      "recap_paths": [
+        "anime/58567/season.json"
+      ],
+      "series_title": "Solo Leveling",
+      "backdrop": "/art/solo-background.webp",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "premise": "Even the easiest dungeon can put Sung Jinwoo in hospital. The weakest hunter in Korea keeps taking jobs to pay his mother’s hospital bills.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "29803",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Overlord",
+      "last_watched_episode": 13,
+      "total_episodes": 13,
+      "part_number": 1,
+      "series_id": "overlord",
+      "poster": "/art/overlord-poster.webp",
+      "year": 2015,
+      "episode_number": 13,
+      "last_synced_hash": "27271f3f6032202df86474dd6cac20919f999e2269b33d5041ce51dc63eaa97a",
+      "recap_paths": [
+        "anime/29803/season.json"
+      ],
+      "series_title": "Overlord",
+      "backdrop": "/art/overlord-background.webp",
+      "genres": [
+        "Dark fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "35073",
+      "season_number": 2,
+      "status": "completed",
+      "title": "Overlord",
+      "last_watched_episode": 13,
+      "total_episodes": 13,
+      "part_number": 1,
+      "series_id": "overlord",
+      "poster": "/art/overlord-poster.webp",
+      "year": 2018,
+      "episode_number": 13,
+      "last_synced_hash": "4d4d37f2a97e1e5806b0811b0b3d527e1db46d0b1148d1f115a037ef9eaa2a7f",
+      "recap_paths": [
+        "anime/35073/season.json"
+      ],
+      "series_title": "Overlord",
+      "backdrop": "/art/overlord-background.webp",
+      "genres": [
+        "Dark fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves.",
+      "label": "Season 2"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "37675",
+      "season_number": 3,
+      "status": "completed",
+      "title": "Overlord",
+      "last_watched_episode": 13,
+      "total_episodes": 13,
+      "part_number": 1,
+      "series_id": "overlord",
+      "poster": "/art/overlord-poster.webp",
+      "year": 2018,
+      "episode_number": 13,
+      "last_synced_hash": "3c87bed41b7b31c6fc858218826b611aea9435d296aca2b543c94ca387506072",
+      "recap_paths": [
+        "anime/37675/season.json"
+      ],
+      "series_title": "Overlord",
+      "backdrop": "/art/overlord-background.webp",
+      "genres": [
+        "Dark fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves.",
+      "label": "Season 3"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "48895",
+      "season_number": 4,
+      "status": "completed",
+      "title": "Overlord",
+      "last_watched_episode": 13,
+      "total_episodes": 13,
+      "part_number": 1,
+      "series_id": "overlord",
+      "poster": "/art/overlord-poster.webp",
+      "year": 2022,
+      "episode_number": 13,
+      "last_synced_hash": "77b4f56484ccf86c8789d0790092ab49a3ed81824219dce4d48a79eae4c37c4c",
+      "recap_paths": [
+        "anime/48895/season.json"
+      ],
+      "series_title": "Overlord",
+      "backdrop": "/art/overlord-background.webp",
+      "genres": [
+        "Dark fantasy",
+        "Isekai",
+        "Adventure"
+      ],
+      "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves.",
+      "label": "Season 4"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "44511",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Chainsaw Man",
+      "last_watched_episode": 12,
+      "total_episodes": 12,
+      "part_number": 1,
+      "series_id": "chainsaw",
+      "poster": "/art/chainsaw-poster.webp",
+      "year": 2022,
+      "episode_number": 12,
+      "last_synced_hash": "fbc011a437e3767ae7466b695c89dd3908f87844c1ec1300ed7f7949f7213e50",
+      "recap_paths": [
+        "anime/44511/season.json"
+      ],
+      "series_title": "Chainsaw Man",
+      "backdrop": "/art/chainsaw-background.webp",
+      "genres": [
+        "Action",
+        "Dark fantasy",
+        "Horror"
+      ],
+      "premise": "Denji hunts devils with his chainsaw dog, Pochita, to pay off a debt. His idea of luxury is jam on toast.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "1535",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Death Note",
+      "last_watched_episode": 37,
+      "total_episodes": 37,
+      "part_number": 1,
+      "series_id": "death",
+      "poster": "/art/death-poster.webp",
+      "year": 2006,
+      "episode_number": 37,
+      "last_synced_hash": "cb9512b17228561b14a80656de338b26f2b03cb1bbf36b03e761a27e69daebce",
+      "recap_paths": [
+        "anime/1535/season.json"
+      ],
+      "series_title": "Death Note",
+      "backdrop": "/art/death-background.webp",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Supernatural"
+      ],
+      "premise": "A schoolboy finds a notebook that claims to kill anyone whose name he writes inside. He has a long list of people in mind.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "anime",
+      "external_id": "42310",
+      "season_number": 1,
+      "status": "completed",
+      "title": "Cyberpunk: Edgerunners",
+      "last_watched_episode": 10,
+      "total_episodes": 10,
+      "part_number": 1,
+      "series_id": "cyberpunk",
+      "poster": "/art/cyberpunk-poster.webp",
+      "year": 2022,
+      "episode_number": 10,
+      "last_synced_hash": "c37fd5b03202c0765bc315fe9d2618de1b93dedeb362493e4e4860fd1576c5ac",
+      "recap_paths": [
+        "anime/42310/season.json"
+      ],
+      "series_title": "Cyberpunk: Edgerunners",
+      "backdrop": "/art/cyberpunk-background.webp",
+      "genres": [
+        "Sci-fi",
+        "Action",
+        "Drama"
+      ],
+      "premise": "David Martínez lives between a corporate academy and the streets of Night City. One piece of military hardware puts him on the radar of a crew of mercenaries.",
+      "label": "Season 1"
+    },
+    {
+      "media_type": "movie",
+      "external_id": "687163",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Project Hail Mary",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "project-hail-mary",
+      "poster": "/art/687163-poster.webp",
+      "year": 2026,
+      "tmdb_id": 687163,
+      "episode_number": 1,
+      "last_synced_hash": "196207c6b372f658aa92de6000b2d74e51d9b3df4b1360b6a2e4c103630eb08e",
+      "recap_paths": [
+        "movies/687163.json"
+      ],
+      "backdrop": "/art/687163-backdrop.webp",
+      "genres": [
+        "Science fiction",
+        "Adventure"
+      ],
+      "premise": "A science teacher wakes up on a spaceship with no memory of why the world sent him there.",
+      "order": 1
+    },
+    {
+      "media_type": "movie",
+      "external_id": "500",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Reservoir Dogs",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "reservoir-dogs",
+      "poster": "/art/500-poster.webp",
+      "year": 1992,
+      "tmdb_id": 500,
+      "episode_number": 1,
+      "last_synced_hash": "79f8ba05be271838d7850c2a898060660356cecd5dbdf03306e4c9d6177e7a26",
+      "recap_paths": [
+        "movies/500.json"
+      ],
+      "backdrop": "/art/500-backdrop.webp",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "premise": "The survivors of a failed diamond robbery meet in a warehouse, each suspecting someone else tipped off the police.",
+      "order": 1
+    },
+    {
+      "media_type": "movie",
+      "external_id": "1087891",
+      "season_number": 0,
+      "status": "completed",
+      "title": "The Amateur",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "the-amateur",
+      "poster": "/art/1087891-poster.webp",
+      "year": 2025,
+      "tmdb_id": 1087891,
+      "episode_number": 1,
+      "last_synced_hash": "10dfc535de525c8f4caa9bcf801d060272f7b338e836b0b5d6d99ae27d0c1e9f",
+      "recap_paths": [
+        "movies/1087891.json"
+      ],
+      "backdrop": "/art/1087891-backdrop.webp",
+      "genres": [
+        "Thriller",
+        "Action"
+      ],
+      "premise": "When his wife dies in a London hostage crisis, a CIA analyst wants to know why his superiors refuse to pursue her killers.",
+      "order": 1
+    },
+    {
+      "media_type": "movie",
+      "external_id": "72105",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Ted",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "ted",
+      "poster": "/art/72105-poster.webp",
+      "year": 2012,
+      "tmdb_id": 72105,
+      "episode_number": 1,
+      "last_synced_hash": "200ecebf43c8e3af17c14ce252014f334e4051ba2a0922a5aedce442ee074f80",
+      "recap_paths": [
+        "movies/72105.json"
+      ],
+      "backdrop": "/art/72105-backdrop.webp",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "premise": "John Bennett’s childhood wish made his teddy bear come alive. As adults, the pair still spend most days together.",
+      "order": 1
+    },
+    {
+      "media_type": "movie",
+      "external_id": "214756",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Ted 2",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "ted",
+      "poster": "/art/214756-poster.webp",
+      "year": 2015,
+      "tmdb_id": 214756,
+      "episode_number": 1,
+      "last_synced_hash": "f946ac617296d60888a19c0bd18d64bcffe07ce59f84c68e8baa67cf51affbd2",
+      "recap_paths": [
+        "movies/214756.json"
+      ],
+      "backdrop": "/art/214756-backdrop.webp",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "premise": "When Ted and Tami-Lynn try to adopt a baby, the authorities ask whether a talking bear counts as a person.",
+      "order": 2
+    },
+    {
+      "media_type": "movie",
+      "external_id": "505600",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Booksmart",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "booksmart",
+      "poster": "/art/505600-poster.webp",
+      "year": 2019,
+      "tmdb_id": 505600,
+      "episode_number": 1,
+      "last_synced_hash": "2966bfaabe8f102c555bc89e792c5d337c588690f046ad022ee721086a72f72b",
+      "recap_paths": [
+        "movies/505600.json"
+      ],
+      "backdrop": "/art/505600-backdrop.webp",
+      "genres": [
+        "Comedy",
+        "Coming of age"
+      ],
+      "premise": "On the eve of graduation, two high achievers discover their classmates got into good universities and still found time to party.",
+      "order": 1
+    }
+  ]
+}

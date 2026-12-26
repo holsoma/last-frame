@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "31964",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "afae85bca9cfb8c3067b34bcb440aa7a4f4561405a92e59354c927fd97475219",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "The students survive the attack at USJ. Their teachers know the villains targeted All Might.",
+    "key_events_and_twists": [
+      "Izuku rushes into a sludge monster to save Bakugo. All Might sees a successor in the boy with no Quirk and passes One For All on to him.",
+      "At U.A., Izuku turns Bakugo’s old insult, Deku, into his hero name. He wins their first training match by predicting exactly how his childhood friend will attack.",
+      "Shigaraki’s League of Villains ambushes the class during rescue training. All Might punches the Nomu out of the building, almost exhausting his dwindling time in hero form."
+    ],
+    "active_characters_threads": [
+      "Shigaraki escapes with Kurogiri and can try again."
+    ],
+    "things_to_remember": [
+      "All Might can hold his hero form for less time every day."
+    ]
+  },
+  "stills": [
+    "/stills/hero/s1-1.webp",
+    "/stills/hero/s1-2.webp",
+    "/stills/hero/s1-3.webp"
+  ]
+}

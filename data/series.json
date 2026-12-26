@@ -1,0 +1,630 @@
+{
+  "anime:16498": {
+    "series_id": "titan",
+    "series_title": "Attack on Titan",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/titan-poster.webp",
+    "backdrop": "/art/titan-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Mystery"
+    ],
+    "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it."
+  },
+  "anime:25777": {
+    "series_id": "titan",
+    "series_title": "Attack on Titan",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/titan-poster.webp",
+    "backdrop": "/art/titan-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Mystery"
+    ],
+    "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it."
+  },
+  "anime:35760": {
+    "series_id": "titan",
+    "series_title": "Attack on Titan",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3 · Part 1",
+    "poster": "/art/titan-poster.webp",
+    "backdrop": "/art/titan-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Mystery"
+    ],
+    "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it."
+  },
+  "anime:38524": {
+    "series_id": "titan",
+    "series_title": "Attack on Titan",
+    "season_number": 3,
+    "part_number": 2,
+    "label": "Season 3 · Part 2",
+    "poster": "/art/titan-poster.webp",
+    "backdrop": "/art/titan-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Mystery"
+    ],
+    "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it."
+  },
+  "anime:40028": {
+    "series_id": "titan",
+    "series_title": "Attack on Titan",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4 · Part 1",
+    "poster": "/art/titan-poster.webp",
+    "backdrop": "/art/titan-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Mystery"
+    ],
+    "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it."
+  },
+  "anime:48583": {
+    "series_id": "titan",
+    "series_title": "Attack on Titan",
+    "season_number": 4,
+    "part_number": 2,
+    "label": "Season 4 · Part 2",
+    "poster": "/art/titan-poster.webp",
+    "backdrop": "/art/titan-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Mystery"
+    ],
+    "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it."
+  },
+  "anime:51535": {
+    "series_id": "titan",
+    "series_title": "Attack on Titan",
+    "season_number": 4,
+    "part_number": 3,
+    "label": "Season 4 · The Final Chapters",
+    "poster": "/art/titan-poster.webp",
+    "backdrop": "/art/titan-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Mystery"
+    ],
+    "premise": "For a century, three walls kept humanity safe from the Titans. When the outer wall falls, Eren Yeager vows to take back the world beyond it."
+  },
+  "anime:61999": {
+    "series_id": "vermilion",
+    "series_title": "The Vermilion Mask",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/vermilion-poster.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "premise": "A young mask maker sets out to destroy his teacher’s creations before anyone else can use them."
+  },
+  "anime:39535": {
+    "series_id": "mushoku",
+    "series_title": "Mushoku Tensei: Jobless Reincarnation",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1 · Part 1",
+    "poster": "/art/mushoku-poster.webp",
+    "backdrop": "/art/mushoku-background.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Isekai"
+    ],
+    "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him."
+  },
+  "anime:45576": {
+    "series_id": "mushoku",
+    "series_title": "Mushoku Tensei: Jobless Reincarnation",
+    "season_number": 1,
+    "part_number": 2,
+    "label": "Season 1 · Part 2",
+    "poster": "/art/mushoku-poster.webp",
+    "backdrop": "/art/mushoku-background.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Isekai"
+    ],
+    "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him."
+  },
+  "anime:51179": {
+    "series_id": "mushoku",
+    "series_title": "Mushoku Tensei: Jobless Reincarnation",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2 · Part 1",
+    "poster": "/art/mushoku-poster.webp",
+    "backdrop": "/art/mushoku-background.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Isekai"
+    ],
+    "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him."
+  },
+  "anime:55888": {
+    "series_id": "mushoku",
+    "series_title": "Mushoku Tensei: Jobless Reincarnation",
+    "season_number": 2,
+    "part_number": 2,
+    "label": "Season 2 · Part 2",
+    "poster": "/art/mushoku-poster.webp",
+    "backdrop": "/art/mushoku-background.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Isekai"
+    ],
+    "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him."
+  },
+  "anime:59193": {
+    "series_id": "mushoku",
+    "series_title": "Mushoku Tensei: Jobless Reincarnation",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3 · Part 1",
+    "poster": "/art/mushoku-poster.webp",
+    "backdrop": "/art/mushoku-background.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Isekai"
+    ],
+    "premise": "Reborn as Rudeus Greyrat, a recluse gets a second childhood in a world of magic. His memories of home come with him."
+  },
+  "anime:31964": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:33486": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:36456": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:38408": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:41587": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 5,
+    "part_number": 1,
+    "label": "Season 5",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:49918": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 6,
+    "part_number": 1,
+    "label": "Season 6",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:54789": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 7,
+    "part_number": 1,
+    "label": "Season 7",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:60098": {
+    "series_id": "hero",
+    "series_title": "My Hero Academia",
+    "season_number": 8,
+    "part_number": 1,
+    "label": "Season 8",
+    "poster": "/art/hero-poster.webp",
+    "backdrop": "/art/hero-background.webp",
+    "genres": [
+      "Action",
+      "Superhero",
+      "School"
+    ],
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+  },
+  "anime:30276": {
+    "series_id": "punch",
+    "series_title": "One-Punch Man",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/punch-poster.webp",
+    "backdrop": "/art/punch-background.webp",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
+    "premise": "Three years of training have left Saitama bald, bored and able to drop almost any opponent with a single punch. He misses a good fight."
+  },
+  "anime:34134": {
+    "series_id": "punch",
+    "series_title": "One-Punch Man",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/punch-poster.webp",
+    "backdrop": "/art/punch-background.webp",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
+    "premise": "Three years of training have left Saitama bald, bored and able to drop almost any opponent with a single punch. He misses a good fight."
+  },
+  "anime:52807": {
+    "series_id": "punch",
+    "series_title": "One-Punch Man",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3 · Part 1",
+    "poster": "/art/punch-poster.webp",
+    "backdrop": "/art/punch-background.webp",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
+    "premise": "Three years of training have left Saitama bald, bored and able to drop almost any opponent with a single punch. He misses a good fight."
+  },
+  "anime:40748": {
+    "series_id": "jujutsu",
+    "series_title": "Jujutsu Kaisen",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/jujutsu-poster.webp",
+    "backdrop": "/art/jujutsu-background.webp",
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Dark fantasy"
+    ],
+    "premise": "Yuji Itadori’s school occult club gets its hands on a sealed object. By nightfall, curses are climbing the school walls to get it back."
+  },
+  "anime:51009": {
+    "series_id": "jujutsu",
+    "series_title": "Jujutsu Kaisen",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/jujutsu-poster.webp",
+    "backdrop": "/art/jujutsu-background.webp",
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Dark fantasy"
+    ],
+    "premise": "Yuji Itadori’s school occult club gets its hands on a sealed object. By nightfall, curses are climbing the school walls to get it back."
+  },
+  "anime:57658": {
+    "series_id": "jujutsu",
+    "series_title": "Jujutsu Kaisen",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3",
+    "poster": "/art/jujutsu-poster.webp",
+    "backdrop": "/art/jujutsu-background.webp",
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Dark fantasy"
+    ],
+    "premise": "Yuji Itadori’s school occult club gets its hands on a sealed object. By nightfall, curses are climbing the school walls to get it back."
+  },
+  "anime:52991": {
+    "series_id": "frieren",
+    "series_title": "Frieren: Beyond Journey’s End",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/frieren-poster.webp",
+    "backdrop": "/art/frieren-background.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Drama"
+    ],
+    "premise": "For an elf like Frieren, a ten-year quest passes in a blink. Her human companions have far less time, and she has a lot left to ask them."
+  },
+  "anime:59978": {
+    "series_id": "frieren",
+    "series_title": "Frieren: Beyond Journey’s End",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/frieren-poster.webp",
+    "backdrop": "/art/frieren-background.webp",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Drama"
+    ],
+    "premise": "For an elf like Frieren, a ten-year quest passes in a blink. Her human companions have far less time, and she has a lot left to ask them."
+  },
+  "anime:35790": {
+    "series_id": "shield",
+    "series_title": "The Rising of the Shield Hero",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/shield-poster.webp",
+    "backdrop": "/art/shield-background.webp",
+    "genres": [
+      "Fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack."
+  },
+  "anime:40356": {
+    "series_id": "shield",
+    "series_title": "The Rising of the Shield Hero",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/shield-poster.webp",
+    "backdrop": "/art/shield-background.webp",
+    "genres": [
+      "Fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack."
+  },
+  "anime:40357": {
+    "series_id": "shield",
+    "series_title": "The Rising of the Shield Hero",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3",
+    "poster": "/art/shield-poster.webp",
+    "backdrop": "/art/shield-background.webp",
+    "genres": [
+      "Fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack."
+  },
+  "anime:57907": {
+    "series_id": "shield",
+    "series_title": "The Rising of the Shield Hero",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4",
+    "poster": "/art/shield-poster.webp",
+    "backdrop": "/art/shield-background.webp",
+    "genres": [
+      "Fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "Four strangers are summoned to defend a kingdom from waves of monsters. Naofumi gets the shield, a weapon that leaves him unable to attack."
+  },
+  "anime:52299": {
+    "series_id": "solo",
+    "series_title": "Solo Leveling",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/solo-poster.webp",
+    "backdrop": "/art/solo-background.webp",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Adventure"
+    ],
+    "premise": "Even the easiest dungeon can put Sung Jinwoo in hospital. The weakest hunter in Korea keeps taking jobs to pay his mother’s hospital bills."
+  },
+  "anime:58567": {
+    "series_id": "solo",
+    "series_title": "Solo Leveling",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/solo-poster.webp",
+    "backdrop": "/art/solo-background.webp",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Adventure"
+    ],
+    "premise": "Even the easiest dungeon can put Sung Jinwoo in hospital. The weakest hunter in Korea keeps taking jobs to pay his mother’s hospital bills."
+  },
+  "anime:29803": {
+    "series_id": "overlord",
+    "series_title": "Overlord",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/overlord-poster.webp",
+    "backdrop": "/art/overlord-background.webp",
+    "genres": [
+      "Dark fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves."
+  },
+  "anime:35073": {
+    "series_id": "overlord",
+    "series_title": "Overlord",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2",
+    "poster": "/art/overlord-poster.webp",
+    "backdrop": "/art/overlord-background.webp",
+    "genres": [
+      "Dark fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves."
+  },
+  "anime:37675": {
+    "series_id": "overlord",
+    "series_title": "Overlord",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3",
+    "poster": "/art/overlord-poster.webp",
+    "backdrop": "/art/overlord-background.webp",
+    "genres": [
+      "Dark fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves."
+  },
+  "anime:48895": {
+    "series_id": "overlord",
+    "series_title": "Overlord",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4",
+    "poster": "/art/overlord-poster.webp",
+    "backdrop": "/art/overlord-background.webp",
+    "genres": [
+      "Dark fantasy",
+      "Isekai",
+      "Adventure"
+    ],
+    "premise": "A player stays online for his favourite game’s final seconds. When the clock passes midnight, the servants in his tomb start speaking for themselves."
+  },
+  "anime:44511": {
+    "series_id": "chainsaw",
+    "series_title": "Chainsaw Man",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/chainsaw-poster.webp",
+    "backdrop": "/art/chainsaw-background.webp",
+    "genres": [
+      "Action",
+      "Dark fantasy",
+      "Horror"
+    ],
+    "premise": "Denji hunts devils with his chainsaw dog, Pochita, to pay off a debt. His idea of luxury is jam on toast."
+  },
+  "anime:1535": {
+    "series_id": "death",
+    "series_title": "Death Note",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/death-poster.webp",
+    "backdrop": "/art/death-background.webp",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Supernatural"
+    ],
+    "premise": "A schoolboy finds a notebook that claims to kill anyone whose name he writes inside. He has a long list of people in mind."
+  },
+  "anime:42310": {
+    "series_id": "cyberpunk",
+    "series_title": "Cyberpunk: Edgerunners",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1",
+    "poster": "/art/cyberpunk-poster.webp",
+    "backdrop": "/art/cyberpunk-background.webp",
+    "genres": [
+      "Sci-fi",
+      "Action",
+      "Drama"
+    ],
+    "premise": "David Martínez lives between a corporate academy and the streets of Night City. One piece of military hardware puts him on the radar of a crew of mercenaries."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "58567",
+  "season_number": 2,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "6b92bf1c0226810224bfc061d69931d13240369ab9eb98365ffd42aab382f5bb",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "The raid ends with Jeju Island reclaimed and Beru in Jinwoo’s service.",
+    "key_events_and_twists": [
+      "After leading survivors out of a Red Gate, Jinwoo applies for a new rank. His magic breaks the measuring scale, and Korea soon has its tenth S-rank hunter.",
+      "In the Demon Castle, Esil guides Jinwoo towards Baran. Beating the Demon King gives Jinwoo the last ingredient for the medicine that finally wakes his mother.",
+      "The Ant King tears through the Jeju Island raid. Jinwoo swaps places with a shadow, saves the surviving hunters and adds the defeated king to his army under the name Beru."
+    ],
+    "active_characters_threads": [
+      "Hunters around the world are taking an interest in Jinwoo."
+    ],
+    "things_to_remember": [
+      "Shadow Exchange lets Jinwoo trade places with one of his soldiers."
+    ]
+  },
+  "stills": [
+    "/stills/solo/s2-1.webp",
+    "/stills/solo/s2-2.webp",
+    "/stills/solo/s2-3.webp"
+  ]
+}

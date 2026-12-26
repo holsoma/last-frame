@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "29803",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "27271f3f6032202df86474dd6cac20919f999e2269b33d5041ce51dc63eaa97a",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Nazarick has its guardian back. Whoever controlled her is still out there.",
+    "key_events_and_twists": [
+      "Stranded in his skeletal avatar, Momonga saves Carne Village. He takes his guild’s name, Ainz Ooal Gown, hoping another player will recognise it.",
+      "Disguised as the adventurer Momon, Ainz finds his new travelling companions murdered. He rescues the alchemist Nfirea and crushes their killer, Clementine, in his arms.",
+      "Someone has taken control of Shalltear. Ainz burns through his friends’ old equipment to defeat her, then spends a fortune in gold to bring her back."
+    ],
+    "active_characters_threads": [
+      "Ainz watches for signs of other players in this world."
+    ],
+    "things_to_remember": [
+      "Even a guardian can be turned against Nazarick."
+    ]
+  },
+  "stills": [
+    "/stills/overlord/s1-1.webp",
+    "/stills/overlord/s1-2.webp",
+    "/stills/overlord/s1-3.webp"
+  ]
+}

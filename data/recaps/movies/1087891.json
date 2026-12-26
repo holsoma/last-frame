@@ -1,0 +1,26 @@
+{
+  "media_type": "movie",
+  "external_id": "1087891",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "10dfc535de525c8f4caa9bcf801d060272f7b338e836b0b5d6d99ae27d0c1e9f",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "Charlie Heller lets the authorities arrest Schiller, then returns home and finally flies the plane he had been restoring.",
+    "key_events_and_twists": [
+      "Charlie uses evidence of illegal CIA operations to force his bosses to train him. They send his trainer Henderson after him instead.",
+      "Davies, the woman behind his source Inquiline, helps him track the killers. She dies after the CIA gives away her location.",
+      "Schiller offers Charlie a gun on board his ship. Charlie has already redirected the vessel into Finnish waters, where police are waiting."
+    ],
+    "active_characters_threads": [
+      "The CIA arrests Moore and Caleb. Henderson survives and visits Charlie."
+    ],
+    "things_to_remember": [
+      "Charlie wanted Schiller to feel as powerless as Sarah did during the hostage crisis."
+    ]
+  },
+  "stills": [
+    "/art/1087891-backdrop.webp"
+  ]
+}

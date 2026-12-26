@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.local/
+.work/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+.vercel/
+*.sqlite*
+*.pem
+*.log
+data/imports/private/
+public/recaps/

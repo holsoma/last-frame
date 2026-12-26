@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "35073",
+  "season_number": 2,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "4d4d37f2a97e1e5806b0811b0b3d527e1db46d0b1148d1f115a037ef9eaa2a7f",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Ainz has a foothold in the capital on both sides of the law.",
+    "key_events_and_twists": [
+      "The lizard tribes unite and defeat the army sent to wipe them out. Their courage wins over Cocytus, who asks Ainz to let him govern the survivors.",
+      "In the capital, Sebas shelters Tuare after finding her in an alley. When Eight Fingers takes her back, the whole of Nazarick comes after the gang.",
+      "Demiurge attacks the capital as the demon Jaldabaoth. Momon drives him off in a staged victory, leaving Nazarick with a celebrated hero and control of Eight Fingers."
+    ],
+    "active_characters_threads": [
+      "Demiurge expands Nazarick’s influence while Momon wins the public’s trust."
+    ],
+    "things_to_remember": [
+      "Momon and the ruler of Nazarick are the same person."
+    ]
+  },
+  "stills": [
+    "/stills/overlord/s2-1.webp",
+    "/stills/overlord/s2-2.webp",
+    "/stills/overlord/s2-3.webp"
+  ]
+}

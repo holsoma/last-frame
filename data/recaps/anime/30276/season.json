@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "30276",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "94a7c5be11d5591ad97380ab40dc188797f1462e087547df343cdb20cedfe35b",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Boros is dead and the alien invasion is over.",
+    "key_events_and_twists": [
+      "Saitama swats Mosquito Girl out of the sky. Genos, the cyborg she nearly destroyed, follows him home and insists on becoming his pupil.",
+      "Mumen Rider stands up to the Deep Sea King long enough for Saitama to arrive. After one punch, Saitama plays the fraud to protect the other heroes’ reputations.",
+      "An alien called Boros blasts Saitama all the way to the moon. Saitama jumps back and ends the fight with a Serious Punch, but even Boros knows he held back."
+    ],
+    "active_characters_threads": [
+      "Genos still wants to learn the source of Saitama’s power."
+    ],
+    "things_to_remember": [
+      "Saitama won with strength to spare and still wants a real challenge."
+    ]
+  },
+  "stills": [
+    "/stills/punch/s1-1.webp",
+    "/stills/punch/s1-2.webp",
+    "/stills/punch/s1-3.webp"
+  ]
+}

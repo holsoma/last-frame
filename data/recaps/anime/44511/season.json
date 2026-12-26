@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "44511",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "fbc011a437e3767ae7466b695c89dd3908f87844c1ec1300ed7f7949f7213e50",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Katana Man is beaten, but Denji keeps having the same dream.",
+    "key_events_and_twists": [
+      "When the yakuza turn on Denji, Pochita saves him by becoming his new heart. In return, he wants to see Denji live out his dreams.",
+      "Makima puts Denji on a team with Aki and Power. Gunmen ambush Public Safety, and Himeno gives the Ghost Devil every part of herself trying to save Aki.",
+      "Denji cuts Katana Man in two with a chainsaw hidden in his leg, then joins Aki in a painful tribute to Himeno. That night, Pochita warns Denji never to open the door in his dreams."
+    ],
+    "active_characters_threads": [
+      "Aki is grieving for Himeno. Denji and Power still live with him."
+    ],
+    "things_to_remember": [
+      "Pochita is Denji’s heart and the voice on the other side of the door."
+    ]
+  },
+  "stills": [
+    "/stills/chainsaw/s1-1.webp",
+    "/stills/chainsaw/s1-2.webp",
+    "/stills/chainsaw/s1-3.webp"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "media_type": "anime",
+  "external_id": "49918",
+  "season_number": 6,
+  "status": "on_hold",
+  "episode_number": 5,
+  "last_synced_hash": "d0f5fddb7e0a1476cb3f68c04b3505eb8ad9bfceb8cddc3ad1e57198b0763d56",
+  "level": "episode",
+  "beats": {
+    "where_things_left_off": "Decay has spread from Jaku Hospital into the city. Deku and the evacuation team are running with the civilians.",
+    "key_events_and_twists": [
+      "Tokoyami carries a badly burnt Hawks away from Dabi.",
+      "Shigaraki wakes and destroys the hospital. Crust saves Aizawa but dies in the wave of Decay."
+    ],
+    "active_characters_threads": [
+      "Shigaraki can now call on Gigantomachia. Endeavor is close enough to confront him."
+    ],
+    "things_to_remember": [
+      "Decay passes between objects that touch. Even the ground is dangerous."
+    ]
+  },
+  "rolling": {
+    "where_things_left_off": "The hospital raid has turned into a rescue operation. A wave of Decay is racing across Jaku.",
+    "key_events_and_twists": [
+      "The heroes captured Garaki but woke Shigaraki early, with All For One already inside him.",
+      "Crust died saving Aizawa. At Gunga, Tokoyami got Hawks out after Hawks killed Twice."
+    ],
+    "active_characters_threads": [
+      "Deku’s team is trying to outrun the destruction with the evacuees. Shigaraki has Gigantomachia waiting for orders."
+    ],
+    "things_to_remember": [
+      "Shigaraki no longer needs to touch every person he wants to destroy."
+    ]
+  },
+  "stills": [
+    "/stills/hero/episode-5.webp"
+  ]
+}

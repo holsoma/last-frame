@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "45576",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "7e6615706aea581adfce64f8292798195d05dc22872b99e7c666445175b883bf",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Dead End has split up. Rudeus has one reason to keep travelling.",
+    "key_events_and_twists": [
+      "Rudeus finds Paul in Millishion. Their reunion turns into a fistfight when Paul realises his son has no idea how many people from Fittoa are still missing.",
+      "The Dragon God Orsted hears that Rudeus talks to the Man-God and punches through his chest. Orsted’s companion, Nanahoshi, persuades him to heal Rudeus.",
+      "Back in the ruins of Fittoa, Eris leaves to train so she can protect Rudeus. He reads her note as a rejection, and only the search for his mother gets him moving again."
+    ],
+    "active_characters_threads": [
+      "Zenith is still missing and Eris has gone to train."
+    ],
+    "things_to_remember": [
+      "Eris’s letter meant something very different to her than it did to Rudeus."
+    ]
+  },
+  "stills": [
+    "/stills/mushoku/s1p2-1.webp",
+    "/stills/mushoku/s1p2-2.webp",
+    "/stills/mushoku/s1p2-3.webp"
+  ]
+}

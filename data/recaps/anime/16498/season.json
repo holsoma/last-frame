@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "16498",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "3bf45d28886d91bfc81a0b00bc73971dffef5bf331dfa4aa75d54c4c7f7c1618",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Humanity has sealed Trost, but the walls themselves now hold a secret.",
+    "key_events_and_twists": [
+      "The Colossal and Armoured Titans breach Wall Maria. Eren watches a Titan eat his mother and swears to wipe them all out.",
+      "A Titan swallows Eren at Trost. He bursts back out as a Titan himself and uses that strength to plug the breach with a boulder.",
+      "Armin exposes Annie as the Female Titan. As she seals herself in crystal to escape Eren’s questions, the dust clears in Stohess to reveal a Titan inside the wall."
+    ],
+    "active_characters_threads": [
+      "Annie survives inside a crystal. The Scouts cannot question her."
+    ],
+    "things_to_remember": [
+      "Eren can transform without losing his human identity."
+    ]
+  },
+  "stills": [
+    "/stills/titan/s1-1.webp",
+    "/stills/titan/s1-2.webp",
+    "/stills/titan/s1-3.webp"
+  ]
+}

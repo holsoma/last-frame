@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "41587",
+  "season_number": 5,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "9f696e879ab58d5b52f9f6b94350b11515bb4b55b8f56ce7d6d6500e39b6d6c7",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Shigaraki now commands an army with the means to attack heroes across Japan.",
+    "key_events_and_twists": [
+      "During joint training, black tendrils burst from Deku’s arm. Blackwhip belongs to a previous holder of One For All, and five more Quirks are waiting inside him.",
+      "Endeavor takes Deku, Bakugo and Todoroki on patrol. A coded warning from Hawks tells him the villains are building an army.",
+      "Shigaraki remembers killing his family and unleashes Decay across Deika City. Re-Destro surrenders his army, making Shigaraki leader of the Paranormal Liberation Front."
+    ],
+    "active_characters_threads": [
+      "Hawks is working undercover. Deku is learning to use Blackwhip."
+    ],
+    "things_to_remember": [
+      "The League and the Meta Liberation Army are now one organisation."
+    ]
+  },
+  "stills": [
+    "/stills/hero/s5-1.webp",
+    "/stills/hero/s5-2.webp",
+    "/stills/hero/s5-3.webp"
+  ]
+}

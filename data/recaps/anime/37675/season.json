@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "37675",
+  "season_number": 3,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "3c87bed41b7b31c6fc858218826b611aea9435d296aca2b543c94ca387506072",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Ainz takes the throne of the Sorcerer Kingdom.",
+    "key_events_and_twists": [
+      "Enri’s goblins take in refugees from the forest. By the time trolls attack Carne Village, the villagers are looking to her to lead them.",
+      "Workers hired by an imperial noble raid Nazarick. Ainz destroys the team called Foresight and uses the intrusion to force an audience with Emperor Jircniv.",
+      "Ainz kills thousands with one spell on the Katze Plains, then duels and kills Gazef when he refuses to serve him. E-Rantel becomes the capital of Ainz’s new kingdom."
+    ],
+    "active_characters_threads": [
+      "The people of E-Rantel still look to Momon to protect them."
+    ],
+    "things_to_remember": [
+      "The battle showed neighbouring rulers how little an army can do against Ainz."
+    ]
+  },
+  "stills": [
+    "/stills/overlord/s3-1.webp",
+    "/stills/overlord/s3-2.webp",
+    "/stills/overlord/s3-3.webp"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "40748",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "80b9c05d6bff309b3d1a8aafbbe7bded21e73f2aae4eb62674834891c6a79978",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Yuji, Megumi and Nobara make it back from the bridge alive.",
+    "key_events_and_twists": [
+      "Yuji swallows a cursed finger to save his friends and becomes host to Ryomen Sukuna. Gojo wins him a stay of execution until he can swallow all twenty fingers.",
+      "Mahito twists Junpei’s body in front of Yuji. Sukuna laughs at Yuji’s plea to save his friend, and even with Nanami’s help Yuji can’t stop Mahito escaping.",
+      "At Yasohachi Bridge, Megumi opens his first domain. Yuji and Nobara kill two brothers, Eso and Kechizu, leaving a third brother, Choso, to mourn them."
+    ],
+    "active_characters_threads": [
+      "Choso can sense that his brothers have died. Sukuna has gained another finger."
+    ],
+    "things_to_remember": [
+      "The Death Paintings were brothers with a real attachment to each other."
+    ]
+  },
+  "stills": [
+    "/stills/jujutsu/s1-1.webp",
+    "/stills/jujutsu/s1-2.webp",
+    "/stills/jujutsu/s1-3.webp"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "media_type": "movie",
+  "external_id": "505600",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "2966bfaabe8f102c555bc89e792c5d337c588690f046ad022ee721086a72f72b",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "At the airport, Amy and Molly interrupt their tearful goodbye for one last stack of pancakes before Amy leaves for Botswana.",
+    "key_events_and_twists": [
+      "At Nick’s party, Amy discovers their crushes kissing each other. Molly refuses to leave, and Amy blurts out that she is taking a whole year away.",
+      "Amy distracts the police so the others can get out. Molly visits her in custody and apologises for trying to make every decision for them.",
+      "The pair recognise a wanted suspect on a poster and trade the tip for Amy’s release, just in time for graduation."
+    ],
+    "active_characters_threads": [
+      "Hope gives Amy her number before the trip. Molly kisses Jared on the graduation stage."
+    ],
+    "things_to_remember": [
+      "Amy had been afraid to tell Molly her plans. They can now spend a year apart without treating it as the end of their friendship."
+    ]
+  },
+  "stills": [
+    "/art/505600-backdrop.webp"
+  ]
+}

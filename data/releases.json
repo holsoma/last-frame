@@ -1,0 +1,129 @@
+{
+  "titan": {
+    "aliases": [
+      "AOT",
+      "Shingeki no Kyojin",
+      "SNK",
+      "進撃の巨人"
+    ]
+  },
+  "vermilion": {
+    "aliases": [
+      "Shuiro no Kamen",
+      "朱色の仮面"
+    ]
+  },
+  "mushoku": {
+    "aliases": [
+      "Mushoku Tensei",
+      "MT",
+      "Jobless Reincarnation",
+      "Isekai Ittara Honki Dasu",
+      "無職転生"
+    ],
+    "upcoming": {
+      "name": "Season 3 · Part 2",
+      "date": "2027",
+      "source": "https://mushokutensei.jp/news/260929_2/"
+    }
+  },
+  "hero": {
+    "aliases": [
+      "MHA",
+      "BNHA",
+      "Boku no Hero Academia",
+      "僕のヒーローアカデミア"
+    ]
+  },
+  "punch": {
+    "aliases": [
+      "One Punch Man",
+      "OPM",
+      "Wanpanman",
+      "ワンパンマン"
+    ],
+    "upcoming": {
+      "name": "Season 3 · Part 2",
+      "date": "9 January 2027",
+      "source": "https://www.onepunchman-anime.net/news/topics.php?id=wp7997"
+    }
+  },
+  "jujutsu": {
+    "aliases": [
+      "JJK",
+      "Sorcery Fight",
+      "呪術廻戦"
+    ],
+    "upcoming": {
+      "name": "Season 4",
+      "date": "October 2027",
+      "source": "https://jujutsukaisen.jp/en/news/20261219_01.php"
+    }
+  },
+  "frieren": {
+    "aliases": [
+      "Frieren",
+      "Sousou no Frieren",
+      "Sōsō no Furīren",
+      "葬送のフリーレン"
+    ],
+    "upcoming": {
+      "name": "Season 3",
+      "date": "October 2027",
+      "source": "https://frieren-anime.jp/news/5417/"
+    }
+  },
+  "shield": {
+    "aliases": [
+      "Shield Hero",
+      "Tate no Yuusha no Nariagari",
+      "Tate no Yūsha no Nariagari",
+      "盾の勇者の成り上がり"
+    ],
+    "upcoming": {
+      "name": "Season 5",
+      "date": "2027",
+      "source": "https://shieldhero-anime.jp/en/news/"
+    }
+  },
+  "solo": {
+    "aliases": [
+      "Ore dake Level Up na Ken",
+      "Na Honjaman Level Up",
+      "나 혼자만 레벨업",
+      "俺だけレベルアップな件"
+    ]
+  },
+  "overlord": {
+    "aliases": [
+      "Overlord IV",
+      "オーバーロード"
+    ]
+  },
+  "chainsaw": {
+    "aliases": [
+      "CSM",
+      "Chensō Man",
+      "チェンソーマン"
+    ],
+    "upcoming": {
+      "name": "Assassins Arc",
+      "date": "Summer 2027",
+      "source": "https://www.crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
+      "note": "Watch the Reze Arc film after Season 1 and before the Assassins Arc."
+    }
+  },
+  "death": {
+    "aliases": [
+      "Desu Nōto",
+      "デスノート"
+    ]
+  },
+  "cyberpunk": {
+    "aliases": [
+      "Edgerunners",
+      "Cyberpunk 2077",
+      "サイバーパンク エッジランナーズ"
+    ]
+  }
+}

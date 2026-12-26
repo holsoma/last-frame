@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "36456",
+  "season_number": 3,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "bdb900aef484abefdfcc44d2e268d69ff4f008325e8ce0b13955d72b440b4ed8",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "All Might has retired. Bakugo now knows what Deku inherited.",
+    "key_events_and_twists": [
+      "Deku wrecks his arms saving Kota from Muscular at training camp. The League escapes with Bakugo, who flatly refuses to join them.",
+      "At Kamino, Kirishima reaches out and Bakugo takes his hand. With the boys safe, All Might spends the last of his power defeating All For One on live television.",
+      "Bakugo blames himself for All Might’s retirement. After a late-night fight with Deku, he learns the secret of One For All and agrees to keep it."
+    ],
+    "active_characters_threads": [
+      "Deku has to grow into the role without ending up in hospital after every fight."
+    ],
+    "things_to_remember": [
+      "The public still expects someone to replace the Symbol of Peace."
+    ]
+  },
+  "stills": [
+    "/stills/hero/s3-1.webp",
+    "/stills/hero/s3-2.webp",
+    "/stills/hero/s3-3.webp"
+  ]
+}

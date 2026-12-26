@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "34134",
+  "season_number": 2,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "8ef00fe266d92ba6004e13a0ecac4c017166661f30586a06350fa93bdcf4426c",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "The monsters have taken the wounded Garou with them.",
+    "key_events_and_twists": [
+      "Garou, a former student of Bang, starts hunting heroes. His victory over Tanktop Master proves even the S-Class have reason to worry.",
+      "Saitama enters a tournament in a wig. When monsters crash the event and offer fighters power in exchange for their humanity, he comes back to save Suiryu.",
+      "Bang corners Garou, but the Monster Association carries him off. King lures Elder Centipede away from the city, straight into Saitama’s fist."
+    ],
+    "active_characters_threads": [
+      "Bang wants to stop his former pupil. Saitama has barely noticed the hero hunt."
+    ],
+    "things_to_remember": [
+      "King’s terrifying reputation comes from victories Saitama actually won."
+    ]
+  },
+  "stills": [
+    "/stills/punch/s2-1.webp",
+    "/stills/punch/s2-2.webp",
+    "/stills/punch/s2-3.webp"
+  ]
+}

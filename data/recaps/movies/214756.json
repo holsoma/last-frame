@@ -1,0 +1,26 @@
+{
+  "media_type": "movie",
+  "external_id": "214756",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "f946ac617296d60888a19c0bd18d64bcffe07ce59f84c68e8baa67cf51affbd2",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "Ted wins legal recognition as a person. He and Tami-Lynn remarry and adopt a boy they name Apollo Creed.",
+    "key_events_and_twists": [
+      "The state classifies Ted as property and annuls his marriage. Lawyer Samantha Jackson takes the case but loses the first trial.",
+      "Donny corners Ted at Comic-Con. John saves him from a falling display and nearly dies.",
+      "Civil rights lawyer Patrick Meighan sees Ted grieve for John. He takes the appeal and makes Ted’s ability to feel empathy central to the case."
+    ],
+    "active_characters_threads": [
+      "John survives. He and Sam start dating, and Donny is arrested."
+    ],
+    "things_to_remember": [
+      "John and Lori divorced before the case began. Ted’s earlier wedding had to be repeated because the state had voided it."
+    ]
+  },
+  "stills": [
+    "/art/214756-backdrop.webp"
+  ]
+}

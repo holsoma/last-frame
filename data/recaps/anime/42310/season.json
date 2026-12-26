@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "42310",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "c37fd5b03202c0765bc315fe9d2618de1b93dedeb362493e4e4860fd1576c5ac",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Lucy reaches the moon without David.",
+    "key_events_and_twists": [
+      "After his mother dies, David has her stolen Sandevistan fitted to his spine. Lucy spots his speed on the train and shows him a simulation of her dream destination, the moon.",
+      "Maine loses touch with reality as his implants overwhelm him, and Dorio dies trying to help. David barely escapes the blast when Maine blows himself up, leaving him to lead the crew.",
+      "Faraday uses Lucy as bait to get David into Arasaka’s experimental suit. David rescues her at the cost of his life, leaving Lucy to stand on the moon alone."
+    ],
+    "active_characters_threads": [
+      "Falco gets Lucy out of Night City. David dies fighting Adam Smasher."
+    ],
+    "things_to_remember": [
+      "David spent his last moments securing Lucy’s dream."
+    ]
+  },
+  "stills": [
+    "/stills/cyberpunk/s1-1.webp",
+    "/stills/cyberpunk/s1-2.webp",
+    "/stills/cyberpunk/s1-3.webp"
+  ]
+}

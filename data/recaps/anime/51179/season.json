@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "51179",
+  "season_number": 2,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "7475ee82af26f96409483f30a148057e66de70187ab830bc3fc323fda457cea6",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Rudeus and Sylphie are finally together at Ranoa.",
+    "key_events_and_twists": [
+      "Rudeus searches the north for Zenith. A painful parting with Sara sends him back on the road before he accepts an invitation to study magic.",
+      "At Ranoa University, Rudeus meets Nanahoshi again. She came from Japan too, and she needs his magic to find a way home.",
+      "Fitz recreates a rainy day from their childhood to help Rudeus recognise Sylphie. Once they admit how they feel, Rudeus announces his plans to marry her."
+    ],
+    "active_characters_threads": [
+      "Nanahoshi needs Rudeus’s enormous supply of mana for her experiments."
+    ],
+    "things_to_remember": [
+      "Rudeus grew up with Sylphie but knew her at university as Fitz."
+    ]
+  },
+  "stills": [
+    "/stills/mushoku/s2p1-1.webp",
+    "/stills/mushoku/s2p1-2.webp",
+    "/stills/mushoku/s2p1-3.webp"
+  ]
+}

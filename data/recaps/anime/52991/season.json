@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "52991",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "78807cbfef0cd2c8b9d2dc7a74a63e735cc49433cbbc6cdfc88d57a1e2e6ef79",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "With Fern qualified, the party can continue north towards Aureole.",
+    "key_events_and_twists": [
+      "At Himmel’s funeral, Frieren realises how little she knew him. She and her apprentice Fern head north to Aureole, where the living may speak to the dead.",
+      "Fern and their new companion Stark fight to defend a town while Frieren lets Aura weigh their souls. Frieren reveals centuries of hidden magic, forcing Aura to obey her own spell.",
+      "Fern and Frieren defeat a replica of Frieren in the mage exam. Serie fails Frieren at the interview but passes Fern, giving the party the licence it needs to travel north."
+    ],
+    "active_characters_threads": [
+      "Frieren wants another conversation with Himmel. Fern and Stark have their own lives to live."
+    ],
+    "things_to_remember": [
+      "A first-class mage must accompany travellers into the northern plateau."
+    ]
+  },
+  "stills": [
+    "/stills/frieren/s1-1.webp",
+    "/stills/frieren/s1-2.webp",
+    "/stills/frieren/s1-3.webp"
+  ]
+}

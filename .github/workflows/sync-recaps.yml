@@ -1,0 +1,79 @@
+name: Sync recaps
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: sync-recaps
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Install the Codex CLI when generation is enabled
+        env:
+          HAS_KEY: ${{ secrets.OPENAI_API_KEY != '' }}
+        shell: bash
+        run: |
+          if [[ "$HAS_KEY" == "true" ]]; then npm install -g @openai/codex@0.180.0; fi
+      - id: sync
+        name: Compare progress and update watched recaps
+        env:
+          MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
+          MAL_CLIENT_SECRET: ${{ secrets.MAL_CLIENT_SECRET }}
+          MAL_REFRESH_TOKEN: ${{ secrets.MAL_REFRESH_TOKEN }}
+          MAL_REFRESH_TOKEN_FILE: ${{ runner.temp }}/mal-new-token
+          QUEUE_PROXY_URL: ${{ secrets.QUEUE_PROXY_URL }}
+          QUEUE_PROXY_TOKEN: ${{ secrets.QUEUE_PROXY_TOKEN }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SYNC_MAX_TITLES: ${{ vars.SYNC_MAX_TITLES }}
+          CODEX_MODEL: ${{ vars.CODEX_MODEL }}
+        run: node scripts/sync-progress.mjs
+      - name: Persist a rotated MAL token when configured
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.MAL_SECRET_UPDATE_TOKEN }}
+        run: |
+          file="$RUNNER_TEMP/mal-new-token"
+          if [[ -s "$file" ]]; then
+            if [[ -n "$GH_TOKEN" ]]; then
+              gh secret set MAL_REFRESH_TOKEN < "$file"
+            else
+              echo "::warning::MAL returned a replacement token. Configure MAL_SECRET_UPDATE_TOKEN or reauthorise when the stored token expires."
+            fi
+          fi
+      - name: Validate and commit only generated files
+        id: commit
+        if: steps.sync.outputs.updated == 'true'
+        env:
+          COMMIT_MESSAGE: ${{ steps.sync.outputs.message }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          npm test
+          npm run build
+          git add -- data/index.json data/state.json data/recaps
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "$COMMIT_MESSAGE"
+          gh auth setup-git
+          git push origin HEAD:main
+          gh workflow run ci.yml --ref main
+
+

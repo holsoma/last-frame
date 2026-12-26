@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "38408",
+  "season_number": 4,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "b89690521f253a48edfb462d14dd8bd0108e75a34a9dad91325f31f2588e607b",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Eri has a safe place at U.A. and Endeavor has survived his first great test at the top.",
+    "key_events_and_twists": [
+      "Deku and Mirio let a frightened girl walk away with Overhaul to protect their investigation. Then they learn he’s using her blood to make bullets that erase Quirks.",
+      "Mirio shields Eri from a bullet and loses his Quirk. Eri’s Rewind lets Deku fight at full power without breaking his body, and together they bring Overhaul down.",
+      "Class 1-A’s school concert finally gets a smile out of Eri. Elsewhere, Endeavor stakes his claim as the new number one by burning through a High-End Nomu above the city."
+    ],
+    "active_characters_threads": [
+      "Mirio lost his Quirk protecting Eri. Her own power remains difficult to control."
+    ],
+    "things_to_remember": [
+      "The new Nomu can think and fight far more independently than its predecessors."
+    ]
+  },
+  "stills": [
+    "/stills/hero/s4-1.webp",
+    "/stills/hero/s4-2.webp",
+    "/stills/hero/s4-3.webp"
+  ]
+}

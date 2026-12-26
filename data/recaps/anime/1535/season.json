@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "1535",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "cb9512b17228561b14a80656de338b26f2b03cb1bbf36b03e761a27e69daebce",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Light dies, ending his reign as Kira.",
+    "key_events_and_twists": [
+      "Light Yagami kills criminals under the name Kira. When he kills L’s decoy live on television, he gives away his location because the broadcast only aired in one region of Japan.",
+      "Light gives up his memories to beat L’s surveillance, then recovers them by touching the notebook. He manoeuvres the death god Rem into killing L to protect Misa.",
+      "Near swaps Mikami’s notebook for a fake and exposes Light as the only person whose name Mikami left out. Matsuda shoots Light, and Ryuk writes the missing name."
+    ],
+    "active_characters_threads": [
+      "Near finishes the investigation that L started. Ryuk leaves the human world."
+    ],
+    "things_to_remember": [
+      "Mikami’s decision to act on his own exposed the real notebook."
+    ]
+  },
+  "stills": [
+    "/stills/death/s1-1.webp",
+    "/stills/death/s1-2.webp",
+    "/stills/death/s1-3.webp"
+  ]
+}

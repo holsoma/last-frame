@@ -1,0 +1,25 @@
+{
+  "media_type": "movie",
+  "external_id": "500",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "79f8ba05be271838d7850c2a898060660356cecd5dbdf03306e4c9d6177e7a26",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "Mr Orange finally tells Mr White he is an undercover police officer. The police burst in, shots ring out and White collapses.",
+    "key_events_and_twists": [
+      "Mr Blonde tortures a captured policeman. Orange shoots Blonde to save him, then tells the officer they are waiting for Joe Cabot.",
+      "Joe names Orange as the informer. White defends Orange at gunpoint, and the shootout kills Joe and his son Eddie."
+    ],
+    "active_characters_threads": [
+      "Mr Pink takes the diamonds and runs straight towards the police outside. His fate stays off screen."
+    ],
+    "things_to_remember": [
+      "White trusted Orange enough to give him his real name, breaking the rule designed to protect them."
+    ]
+  },
+  "stills": [
+    "/art/500-backdrop.webp"
+  ]
+}

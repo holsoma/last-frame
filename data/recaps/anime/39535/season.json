@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "39535",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "ba2c85fec03b18d0789be2af1e4f28d79fd6c9edf1e7db47803778704f32fbd6",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Rudeus, Eris and Ruijerd set out from the Demon Continent together.",
+    "key_events_and_twists": [
+      "Roxy teaches Rudeus to summon a storm. His real breakthrough comes on the way to the lesson, when she gets him past the garden gate for the first time.",
+      "Rudeus leaves his friend Sylphie to tutor Eris in Roa. A flash of light tears across Fittoa and drops the pair on the Demon Continent.",
+      "A Superd warrior named Ruijerd offers to take them home. Rudeus forms the party Dead End, hoping to earn passage and clear the Superds’ name."
+    ],
+    "active_characters_threads": [
+      "Rudeus still has to find out what happened to his family."
+    ],
+    "things_to_remember": [
+      "The displacement incident scattered people from Fittoa across the world."
+    ]
+  },
+  "stills": [
+    "/stills/mushoku/s1p1-1.webp",
+    "/stills/mushoku/s1p1-2.webp",
+    "/stills/mushoku/s1p1-3.webp"
+  ]
+}

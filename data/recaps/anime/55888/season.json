@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "55888",
+  "season_number": 2,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "15d92d51b25b458bde2584dd9635eff5279ea076d0f4123c65ed48f3039dd353",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "The family has returned from the labyrinth without Paul.",
+    "key_events_and_twists": [
+      "Rudeus and Sylphie marry and take in his sisters. When Norn shuts herself away at school, Rudeus recognises his old life behind her locked door.",
+      "In the Teleporter Labyrinth, Rudeus rescues Roxy and finds Zenith sealed in crystal behind a hydra. Paul dies saving his son, and Rudeus loses a hand.",
+      "With Zenith home but unable to speak, Sylphie welcomes Roxy as Rudeus’s second wife. After the birth of his daughter Lucy, Rudeus visits Paul’s grave and promises to look after the family."
+    ],
+    "active_characters_threads": [
+      "Rudeus, Sylphie and Roxy must make a home together and care for Zenith."
+    ],
+    "things_to_remember": [
+      "Paul died saving Rudeus. His son now has a child of his own."
+    ]
+  },
+  "stills": [
+    "/stills/mushoku/s2p2-1.webp",
+    "/stills/mushoku/s2p2-2.webp",
+    "/stills/mushoku/s2p2-3.webp"
+  ]
+}

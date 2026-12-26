@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "52299",
+  "season_number": 1,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "2e98914926b41a8216735a7817e7e749e502dee9719b66dd44888556f912f698",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "Jinwoo now leads an army of the dead.",
+    "key_events_and_twists": [
+      "Jinwoo deciphers the commandments in a temple full of murderous statues. He stays behind so the survivors can escape, then wakes up in hospital with a quest window only he can see.",
+      "A raiding party leaves Jinwoo and Jinho as bait for a giant spider. When the hunters return to finish the job, the System orders Jinwoo to kill them or die.",
+      "Jinwoo defeats the red knight Igris in a job-change quest and earns the title Shadow Monarch. With a single word, ‘Arise’, he calls Igris back to fight for him."
+    ],
+    "active_characters_threads": [
+      "Igris serves the hunter he nearly killed. The System keeps setting Jinwoo new challenges."
+    ],
+    "things_to_remember": [
+      "Other hunters stay at the same rank. Jinwoo gets stronger with each level."
+    ]
+  },
+  "stills": [
+    "/stills/solo/s1-1.webp",
+    "/stills/solo/s1-2.webp",
+    "/stills/solo/s1-3.webp"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "media_type": "anime",
+  "external_id": "33486",
+  "season_number": 2,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "bd3ba5a01f6f60c79da6a415a5551ece5a391895afd85788d78bbe6c44534a75",
+  "level": "season",
+  "beats": {
+    "where_things_left_off": "The class is preparing for summer training while Shigaraki gathers followers.",
+    "key_events_and_twists": [
+      "At the Sports Festival, Deku pushes Todoroki to use the fire he inherited from his father. It costs Deku the match.",
+      "Gran Torino teaches Deku to spread One For All through his whole body. He puts the technique to work alongside Todoroki in Hosu, saving Iida from the Hero Killer, Stain.",
+      "Deku and Bakugo scrape a pass in their exam against All Might by working together. Shigaraki corners Deku at a shopping centre and finally puts his hatred of All Might into words."
+    ],
+    "active_characters_threads": [
+      "Shigaraki has found a purpose in tearing down the public’s trust in All Might."
+    ],
+    "things_to_remember": [
+      "Stain’s ideas kept spreading after his arrest."
+    ]
+  },
+  "stills": [
+    "/stills/hero/s2-1.webp",
+    "/stills/hero/s2-2.webp",
+    "/stills/hero/s2-3.webp"
+  ]
+}
