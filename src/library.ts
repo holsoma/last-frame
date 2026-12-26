@@ -9,6 +9,9 @@ import { indexSchema, entryKey, type Title, type TrackedEntry } from "./lib/reca
 import { compareEntries, groupKey, isFilm } from "./lib/recap/filter.ts";
 export { default as owner } from "../data/profile.json";
 
+const slug = process.env.NEXT_PUBLIC_REPOSITORY!;
+export const repository = "https://github.com/" + slug;
+export const githubOwner = slug.split("/")[0];
 export const prefix = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const asset = (path: string) => path.startsWith("https://") ? path : prefix + "/" + path.replace(/^\//,"");
 type Release = { name: string; date: string; source: string; note?: string };

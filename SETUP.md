@@ -52,7 +52,7 @@ The importer rejects mismatched totals and preserves existing counts when new ro
 2. After a MAL import, run `node scripts/match-kitsu.mjs` to update [Kitsu IDs](https://github.com/Fribb/anime-lists). The command downloads the public identifier list and keeps unique matches only. The browser checks the exact episode on TVmaze, then Kitsu and Jikan. A verified note takes precedence over provider text. No synopsis or still appears before reveal.
 3. For a missing episode, add a short original summary in `data/episode-notes.json` under `MALID-EPISODE` with `text`, an HTTPS `source` and an optional HTTPS `image`. Check the image against that episode. The export excludes entries above the published count. There is no need to write a file for every episode.
 4. For a finished Western season, follow [this illustrated guide](data/guides/tvmaze-41632-s5.json). Name the file `data/guides/tvmaze-SHOWID-sSEASON.json`. Give each key event a matching still under `public/stills/` and record the episode, image credit and source in `sources/`. Add the season number to `guides` in its progress record. A guide is eligible only after the full episode count is recorded. The reader opens it within Last Frame.
-5. Update the announcement and featured order in `data/releases.json` when a premiere moves or airs. Review `npm run catalogue`, `npm run typecheck`, `npm run lint`, `npm test` and `npm run build`. Inspect a recent episode and a split season, then review the changed files before publishing.
+5. Update the announcement in [data/releases.json](data/releases.json) when a premiere moves or airs. Change the featured order in [src/app/featured.tsx](src/app/featured.tsx). Review `npm run catalogue`, `npm run typecheck`, `npm run lint`, `npm test` and `npm run build`. Inspect a recent episode and a split season, then review the changed files before publishing.
 
 ## MyAnimeList
 
@@ -92,7 +92,13 @@ media_type,title,tvmaze_id,season_number,last_watched_episode,total_episodes,sta
 tv,Emily in Paris,41632,5,4,10,watching
 ```
 
-For a film, use **Add to recap requests** on a watched title. Download `requests.json` from **Import & settings** and place it in `data/`. If you changed watch progress, also download `manual.json` and put it in `data/imports/`. Requests remain local until transferred. Alternatively, edit the request list directly. It is an array such as `["movie:512200", "anime:48561"]`. Keep the film’s own ID, including a `queue-` prefix where present. To generate a recap the film must be both requested and marked watched. Removing a request leaves an existing recap intact.
+Viewers can [suggest films in the repository](README.md#film-requests). To approve a request, confirm the film’s watched status and append its key to [data/requests.json](data/requests.json). Keep the surrounding JSON array and the other requests.
+
+- A film with a TMDB ID uses a key such as `movie:512200`.
+- A Queue film without a verified TMDB ID retains the `queue-` prefix from its `id` in [the archive](data/archive-queue.json).
+- An anime film uses its MAL ID, for example `anime:48561`.
+
+Run `npm run sync` with generation configured. A film must be both requested and marked watched. Removing a request leaves any existing recap intact. For records missing from the catalogue, add the watched film to a dated export or to `data/imports/manual.json` first.
 
 ## Manual progress
 

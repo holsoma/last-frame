@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowUpRight, CaretDown, Check, Eye, EyeSlash, Minus, Plus } from "@phosphor-icons/react/ssr";
-import { asset, describe, type Work } from "@/library";
+import { asset, describe, repository, type Work } from "@/library";
 import { entryKey, type Beats, type Title } from "@/lib/recap/schema";
 import { accessibleCount, compareEntries, groupKey, finished, isFilm } from "@/lib/recap/filter";
 import { planRecap, readSection, type Section } from "@/lib/recap/assembler";
@@ -147,10 +147,8 @@ function EpisodeCard({active}:{active:Title}){
 }
 function Reader({active,journal,startOpen,work}:{active:Title;journal:Journal;startOpen:boolean;work:Work}){
   const movie=isFilm(active);
-  const key=entryKey(active);
   const plan=planRecap(journal.titles,active,accessibleCount(active),true);
   const unknown=work.seen && !work.watched && !work.parts.some(p=>journal.affected.some(i=>entryKey(i)===entryKey(p)));
-  const request=journal.changes.requests.includes(key);
   const noRecap=!active.recap_paths.length;
   return <>
     {!movie&&!active.last_watched_episode&&<p className="note">{unknown?
@@ -159,16 +157,9 @@ function Reader({active,journal,startOpen,work}:{active:Title;journal:Journal;st
     {!movie && <EpisodeCard active={active}/>}
     {!!plan.length&&<p className="warning"><EyeSlash/> Recaps include the ending. Reveal only the parts you’ve finished.</p>}
     {plan.toReversed().map((section,i)=><Panel key={entryKey(section.title)} section={section} defaultOpen={startOpen&&i===0}/>)}
-    {movie&&noRecap&&<div className="note">
-      {finished(active)?<>
-        <p>{request?"Saved in your local request list. Download requests.json from Import & settings.":"Film recaps are available on request."}</p>
-        <div className="flex flex-wrap gap-3 mt-4">
-          <button className="button secondary" aria-pressed={request} onClick={()=>journal.requestFilm(key)}>
-            {request?<Check/>:<Plus/>}{request?"Remove request":"Add to recap requests"}
-          </button>
-          {request&&<a className="button secondary" href="#settings">Import &amp; settings</a>}
-        </div></>:<p>Mark this film as watched to request its recap.</p>}
-    </div>}
+    {movie&&noRecap&&<p className="note">There’s no recap for this film yet.{" "}
+      <a className="underline" href={repository+"#film-requests"}>How to request a recap</a>
+    </p>}
     {work.url && <a href={work.url} className="source journal-link" rel="noreferrer" target="_blank">View on Queue <ArrowUpRight/></a>}
   </>;
 }

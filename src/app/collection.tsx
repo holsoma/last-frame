@@ -1,6 +1,6 @@
 import { ArrowUpRight, BookmarkSimple, CheckCircle, FilmSlate, MagnifyingGlass, SlidersHorizontal, SortAscending } from "@phosphor-icons/react/ssr";
 import { useState } from "react";
-import { asset, status, type Work } from "@/library";
+import { asset, repository, status, type Work } from "@/library";
 import { Bookmark, Picker } from "./controls";
 import type { Journal } from "./use-library";
 
@@ -80,8 +80,8 @@ export function Collection({journal,query,saved,clear,category,setCategory,older
     </div>}</>:<div className="empty">
       {noSaved?<BookmarkSimple/>:<MagnifyingGlass/>}
       <h3>{noData?"Start your journal":noSaved?"No bookmarks yet":"No matching titles"}</h3>
-      <p>{noData?"Add a list or record a film or series by hand.":noSaved?"Use the bookmark on any poster to keep it here.":"Try a different title or filter."}</p>
-      {noData||noSaved?<a href={noData?"#settings":"#home"} className="button primary">{noData?"Import a list":"Open library"}</a>:
+      <p>{noData?"The README explains how to add your first titles.":noSaved?"Use the bookmark on any poster to keep it here.":"Try a different title or filter."}</p>
+      {noData||noSaved?<a href={noData?repository+"#start-your-own-journal":"#home"} className="button primary">{noData?"Read the setup guide":"Open library"}</a>:
         <button className="button secondary" onClick={()=>{setScope(null);setFilter("All statuses");if(!multi)setOlder(true);clear();}}>{!multi&&!older?"Show older titles":"Reset filters"}</button>}
     </div>}
   </section>;

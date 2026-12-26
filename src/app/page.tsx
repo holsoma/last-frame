@@ -1,14 +1,13 @@
 "use client";
 
-import { MagnifyingGlass, X, GearSix } from "@phosphor-icons/react/ssr";
+import { MagnifyingGlass, X } from "@phosphor-icons/react/ssr";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { owner } from "@/library";
+import { asset, githubOwner, owner, repository } from "@/library";
 import { useLibrary } from "./use-library";
 import { Brand } from "./controls";
 import { Featured } from "./featured";
 import { Collection, Upcoming } from "./collection";
 import { Details } from "./details";
-import { Settings } from "./settings";
 
 function onRoute(callback:()=>void) {
   window.addEventListener("hashchange",callback);
@@ -22,8 +21,10 @@ export default function Home(){
   const [older,setOlder]=useState(false);
   const [query,setQuery]=useState("");
   const [searching,setSearching]=useState(false);
+  const [avatarFailed,setAvatarFailed]=useState(false);
   const input=useRef<HTMLInputElement>(null);
-  const [path,id]=route.split("/");
+  const [segment,id]=route.split("/");
+  const path=["home","bookmarks","upcoming","title","recap"].includes(segment)?segment:"home";
   const work=path==="title"||path==="recap"?journal.works.find(w=>w.id===id):undefined;
   const term=query.trim();
   function closeSearch(){
@@ -44,7 +45,7 @@ export default function Home(){
     return ()=>{unsubscribe();window.removeEventListener("keydown",key);};
   },[]);
   useEffect(()=>{
-    document.title=(work?.name || (path==="settings"?"Import & settings":routes.find(([r])=>r===path)?.[1]??"Journal"))+" | "+owner.site;
+    document.title=(work?.name || routes.find(([r])=>r===path)?.[1] || "Journal")+" | "+owner.site;
   },[work?.name,path]);
 
   return <>
@@ -63,8 +64,12 @@ export default function Home(){
               onChange={e=>{setQuery(e.target.value);window.scrollTo(0,0);}}/>
             {query||searching?<button aria-label="Clear search" onClick={closeSearch}><X weight="bold"/></button>:<kbd>/</kbd>}
           </div>
-          <a href="#settings" onClick={closeSearch} aria-label="Import and settings" title="Import and settings" className="user-link">
-            <span>{owner.name.slice(0,1)}</span><b>{owner.name}</b><GearSix size={19} weight="bold"/>
+          <a href={repository} className="user-link" title={"View "+owner.site+" on GitHub"}
+            aria-label={"@"+githubOwner+" · Open the "+owner.site+" repository on GitHub"}>
+            {avatarFailed?<span aria-hidden="true">{githubOwner[0].toUpperCase()}</span>:
+              <img src={"https://github.com/"+githubOwner+".png?size=96"} alt="" width={34} height={34}
+                referrerPolicy="no-referrer" onError={()=>setAvatarFailed(true)}/>}
+            <b>@{githubOwner}</b>
           </a>
         </div>
       </div>
@@ -74,7 +79,6 @@ export default function Home(){
       {term ? <Collection category={category} setCategory={setCategory} older={older} setOlder={setOlder} key="find" journal={journal} saved={false} query={term} clear={closeSearch}/>:
        work ? <Details key={route} journal={journal} work={work} startOpen={path==="recap"}/>:
        path==="upcoming" ? <Upcoming journal={journal}/>:
-       path==="settings" ? <Settings journal={journal}/>:
        <>
          {path!=="bookmarks" && <Featured journal={journal}/>}
          <Collection category={category} setCategory={setCategory} older={older} setOlder={setOlder} key={path} journal={journal} saved={path==="bookmarks"} query="" clear={closeSearch}/>
@@ -83,8 +87,10 @@ export default function Home(){
     <footer className="wrap">
       <Brand/>
       <div>
-        <p>{owner.name}’s journal · <a href="#settings" onClick={closeSearch}>Import &amp; settings</a> · <a href="https://github.com/holsoma/last-frame" target="_blank" rel="noreferrer">GitHub template</a></p>
-        <p>Stills and episode details from <a href="https://www.tvmaze.com/" target="_blank" rel="noreferrer">TVmaze</a> and official series sites. Artwork belongs to its respective owners.</p>
+        <p>{owner.name}’s journal · <a href={repository+"#readme"}>About Last Frame</a> · <a href={repository+"/generate"}>Use this template</a></p>
+        <p>Stills and episode details from <a href="https://www.tvmaze.com/api#licensing">TVmaze</a>, Kitsu, MyAnimeList and official series sites.</p>
+        <p className="attribution"><a href="https://www.themoviedb.org/"><img src={asset("tmdb.svg")} width={76} height={10} alt="TMDB"/></a>
+          This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
       </div>
     </footer>
   </>;

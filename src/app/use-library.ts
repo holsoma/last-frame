@@ -1,9 +1,10 @@
 import { useSyncExternalStore, useState } from "react";
 import { z } from "zod";
-import { trackedEntrySchema, entryKey, type TrackedEntry, type Title } from "@/lib/recap/schema";
+import { trackedEntrySchema, entryKey, type Title } from "@/lib/recap/schema";
 import { asTitle, collect, originals, withProgress } from "@/library";
 
 const localSchema = z.object({
+  // Preserve previous browser imports and requests when saving a bookmark or progress.
   requests:z.array(z.string()).default([]),
   saved:z.array(z.string()),
   imports:z.array(trackedEntrySchema),
@@ -47,23 +48,12 @@ export function useLibrary(){
   function setCount(item:Title, count:number) {
     update({...changes,counts:{...changes.counts,[entryKey(item)]:count}});
   }
-  function importList(rows:TrackedEntry[]){
-    const result = new Map(changes.imports.map(i=>[entryKey(i),i]));
-    const counts = {...changes.counts};
-    for(const row of rows){result.set(entryKey(row),row);delete counts[entryKey(row)];}
-    update({...changes,imports:[...result.values()],counts});
-  }
-  function requestFilm(id:string) {
-    const list=changes.requests;
-    update({...changes,requests:list.includes(id)?list.filter(k=>k!==id):[...list,id]});
-  }
   function bookmark(id:string) {
     const list = changes.saved;
     update({...changes,saved:list.includes(id)?list.filter(k=>k!==id):[...list,id]});
   }
   const imported = new Set(changes.imports.map(entryKey));
   const affected = titles.filter(t=>imported.has(entryKey(t)) || Object.hasOwn(changes.counts,entryKey(t)));
-  return {titles,works:collect(titles),changes,affected,bookmark,requestFilm,setCount,importList,
-    localOnly:!!inMemory,reset:()=>update(initial)};
+  return {titles,works:collect(titles),changes,affected,bookmark,setCount,localOnly:!!inMemory};
 }
 export type Journal = ReturnType<typeof useLibrary>;
