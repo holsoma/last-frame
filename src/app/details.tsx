@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, CaretDown, Check, Eye, EyeSlash, Minus, Plus } from "@phosphor-icons/react/ssr";
 import { asset, describe, type Work } from "@/library";
 import { entryKey, type Beats, type Title } from "@/lib/recap/schema";
@@ -78,10 +78,19 @@ function Story({section}:{section:Section}){
 }
 function Panel({section,defaultOpen}:{section:Section;defaultOpen:boolean}){
   const [open,setOpen]=useState(defaultOpen);
+  const panel=useRef<HTMLElement>(null);
+  useEffect(()=>{
+    if (!defaultOpen) return;
+    const frame=requestAnimationFrame(()=>{
+      panel.current?.scrollIntoView({block:"start"});
+      panel.current?.querySelector("button")?.focus({preventScroll:true});
+    });
+    return ()=>cancelAnimationFrame(frame);
+  },[defaultOpen]);
   const {title,paths}=section;
   const last=episodeOf(paths.at(-1)!);
   const name=describe(title);
-  return <article className={"part "+(open?"revealed":"")} aria-label={name}>
+  return <article ref={panel} className={"part "+(open?"revealed":"")} aria-label={name}>
     <button className="part-head" onClick={()=>setOpen(!open)} aria-expanded={open}
       aria-label={(open?"Hide":"Reveal")+" recap for "+name}>
       <span className="preview" aria-hidden="true">
