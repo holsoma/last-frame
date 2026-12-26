@@ -1,0 +1,27 @@
+{
+  "media_type": "movie",
+  "external_id": "512200",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "5e1b3325bfe5f4d62fcbaaee01fd6b256bfc5bf05b981161c69baa4e20d75dab",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "The friends make it home. Then a repairman finds the broken console in Spencer’s basement. Outside the diner, a flock of Jumanji ostriches charges down the street.",
+    "key_events_and_twists": [
+      "Spencer misses the confidence he had as Dr Bravestone. He repairs the game, goes back alone and lands in the body of a thief.",
+      "Martha and Fridge go after him. So do Spencer’s grandfather Eddie and his old business partner Milo. A pool of glowing water lets the players swap avatars.",
+      "Spencer defeats Jurgen with a Jumanji berry. Eddie rides Milo, now a winged horse, into the sunlight with the Falcon’s Heart to lift the drought."
+    ],
+    "active_characters_threads": [
+      "Eddie and Milo settle their feud. Milo is terminally ill outside the game and chooses to stay in Jumanji.",
+      "Spencer finally tells Martha why he pulled away. They decide to try again."
+    ],
+    "things_to_remember": [
+      "The ostriches appear in the real world after the credits start. Winning the game did not keep its creatures inside."
+    ]
+  },
+  "stills": [
+    "/art/nextlevel-background.webp"
+  ]
+}

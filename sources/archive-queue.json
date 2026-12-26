@@ -1,0 +1,13 @@
+{
+  "source": "https://www.queue.co/users/holsoma",
+  "checked": "2026-12-27",
+  "shows": 65,
+  "films": 415,
+  "watched": 233,
+  "queued": 247,
+  "art": "Posters linked to TMDB. Emily in Paris, Ginny & Georgia and The Rookie use MetaHub poster/medium, background/medium and logo/large for tt8962124, tt10813940 and tt7587890.",
+  "seasons": "TVmaze original broadcast order. https://api.tvmaze.com/shows/{tvmaze}/seasons",
+  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "note": "Queue provides title-level activity only. Episode numbers are never inferred from activity dates. The public feed gave seven more queued titles than the profile counter.",
+  "hereditary": "https://nerdist.com/article/ari-aster-wrote-hereditary-prequel-film/"
+}

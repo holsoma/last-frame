@@ -18,6 +18,8 @@ const routes = [["home","Library"],["bookmarks","Bookmarks"],["upcoming","Upcomi
 export default function Home(){
   const journal=useLibrary();
   const route=useSyncExternalStore(onRoute,()=>location.hash.slice(1)||"home",()=>"home");
+  const [category,setCategory]=useState<"Anime"|"Western">("Western");
+  const [older,setOlder]=useState(false);
   const [query,setQuery]=useState("");
   const [searching,setSearching]=useState(false);
   const input=useRef<HTMLInputElement>(null);
@@ -69,20 +71,20 @@ export default function Home(){
     </header>
     <main>
       {journal.localOnly && <div className="notice">Browser storage is unavailable. Changes will last until you reload.</div>}
-      {term ? <Collection key="find" journal={journal} saved={false} query={term} clear={closeSearch}/>:
+      {term ? <Collection category={category} setCategory={setCategory} older={older} setOlder={setOlder} key="find" journal={journal} saved={false} query={term} clear={closeSearch}/>:
        work ? <Details key={route} journal={journal} work={work} startOpen={path==="recap"}/>:
        path==="upcoming" ? <Upcoming journal={journal}/>:
        path==="settings" ? <Settings journal={journal}/>:
        <>
          {path!=="bookmarks" && <Featured journal={journal}/>}
-         <Collection key={path} journal={journal} saved={path==="bookmarks"} query="" clear={closeSearch}/>
+         <Collection category={category} setCategory={setCategory} older={older} setOlder={setOlder} key={path} journal={journal} saved={path==="bookmarks"} query="" clear={closeSearch}/>
        </>}
     </main>
     <footer className="wrap">
       <Brand/>
       <div>
         <p>{owner.name}’s journal · <a href="#settings" onClick={closeSearch}>Import &amp; settings</a> · <a href="https://github.com/holsoma/last-frame" target="_blank" rel="noreferrer">GitHub template</a></p>
-        <p>Stills from <a href="https://www.tvmaze.com/" target="_blank" rel="noreferrer">TVmaze</a> and official series sites. Artwork belongs to its respective owners.</p>
+        <p>Stills and episode details from <a href="https://www.tvmaze.com/" target="_blank" rel="noreferrer">TVmaze</a> and official series sites. Artwork belongs to its respective owners.</p>
       </div>
     </footer>
   </>;

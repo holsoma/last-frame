@@ -60,9 +60,9 @@ export async function runCodex(prompt, env = process.env) {
 
 export async function generateRecap(request, runner = runCodex) {
   const prompt = promptFor(request);
-  const result = resultSchema(request.level).parse(await runner(prompt));
-  if (!result.beats || (request.level === "episode" && !result.rolling)) {
-    throw new Error("Insufficient information for " + request.entry.title + " at " + request.level + " " + request.episode);
+  const result = resultSchema.parse(await runner(prompt));
+  if (!result.beats) {
+    throw new Error("Insufficient information for " + request.entry.title);
   }
   return result;
 }

@@ -7,7 +7,7 @@ import { indexSchema, recapSchema, stateSchema, titleSchema } from "../src/lib/r
 // A shared catalogue can label and illustrate new imports but cannot set a watch boundary.
 const seriesSchema = z.record(z.string(), titleSchema.pick({
   series_id: true, season_number: true, part_number: true, series_title: true, label: true,
-  order: true, poster: true, backdrop: true, genres: true, premise: true
+  order: true, tvmaze_id: true, poster: true, backdrop: true, genres: true, premise: true
 }).partial());
 
 async function readJson(path, fallback) {

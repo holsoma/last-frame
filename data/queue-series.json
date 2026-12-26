@@ -1,0 +1,860 @@
+{
+  "https://www.queue.co/tv/rick-and-morty-2013": {
+    "series": "tvmaze-216",
+    "tvmaze": 216,
+    "seasons": [
+      11,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Science-Fiction"
+    ]
+  },
+  "https://www.queue.co/tv/get-schooled": {
+    "series": "tvmaze-83378",
+    "tvmaze": 83378,
+    "seasons": [
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Action"
+    ]
+  },
+  "https://www.queue.co/tv/the-rookie-2018": {
+    "series": "rookie",
+    "tvmaze": 32938,
+    "seasons": [
+      20,
+      20,
+      14,
+      22,
+      22,
+      10,
+      18,
+      18
+    ],
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Crime"
+    ],
+    "art": "rookie",
+    "premise": "John Nolan leaves his small town to join the LAPD. As the oldest recruit in his class, he has to prove he can keep up on patrol."
+  },
+  "https://www.queue.co/tv/it-welcome-to-derry": {
+    "series": "tvmaze-61324",
+    "tvmaze": 61324,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Horror"
+    ]
+  },
+  "https://www.queue.co/tv/sirens-2026": {
+    "series": "tvmaze-78184",
+    "tvmaze": 78184,
+    "seasons": [
+      5
+    ],
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/all-of-us-are-dead-2022": {
+    "series": "tvmaze-47199",
+    "tvmaze": 47199,
+    "seasons": [
+      12
+    ],
+    "genres": [
+      "Drama",
+      "Horror"
+    ]
+  },
+  "https://www.queue.co/tv/lupin-2021": {
+    "series": "tvmaze-50701",
+    "tvmaze": 50701,
+    "seasons": [
+      5,
+      5,
+      7,
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Adventure",
+      "Crime"
+    ]
+  },
+  "https://www.queue.co/tv/squid-game-2021": {
+    "series": "tvmaze-43687",
+    "tvmaze": 43687,
+    "seasons": [
+      9,
+      7,
+      6
+    ],
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/emily-in-paris-2020": {
+    "series": "emily",
+    "tvmaze": 41632,
+    "seasons": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ],
+    "art": "emily",
+    "premise": "Chicago marketer Emily Cooper moves to Paris for work. Between demanding clients and dinner with the chef downstairs, her plans rarely last the day."
+  },
+  "https://www.queue.co/tv/the-queen-s-gambit-2020": {
+    "series": "tvmaze-41428",
+    "tvmaze": 41428,
+    "seasons": [
+      7
+    ],
+    "genres": [
+      "Drama"
+    ]
+  },
+  "https://www.queue.co/tv/wednesday-2022": {
+    "series": "tvmaze-53647",
+    "tvmaze": 53647,
+    "seasons": [
+      8,
+      8
+    ],
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Supernatural"
+    ]
+  },
+  "https://www.queue.co/tv/a-good-girl-s-guide-to-murder-2024-1": {
+    "series": "tvmaze-63949",
+    "tvmaze": 63949,
+    "seasons": [
+      6,
+      6
+    ],
+    "genres": [
+      "Crime",
+      "Thriller"
+    ]
+  },
+  "https://www.queue.co/tv/physical-100-2023": {
+    "series": "tvmaze-66547",
+    "tvmaze": 66547,
+    "seasons": [
+      9,
+      9
+    ],
+    "genres": [
+      "Sports"
+    ]
+  },
+  "https://www.queue.co/tv/alice-in-borderland-2020": {
+    "series": "tvmaze-50036",
+    "tvmaze": 50036,
+    "seasons": [
+      8,
+      8,
+      6
+    ],
+    "genres": [
+      "Science-Fiction",
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/ginny-georgia-2021": {
+    "series": "ginny",
+    "tvmaze": 47549,
+    "seasons": [
+      10,
+      10,
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Crime"
+    ],
+    "art": "ginny",
+    "premise": "Georgia moves her children to a quiet New England town. Her teenage daughter Ginny soon starts asking what they left behind."
+  },
+  "https://www.queue.co/tv/suits-2011": {
+    "series": "tvmaze-172",
+    "tvmaze": 172,
+    "seasons": [
+      12,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Legal"
+    ]
+  },
+  "https://www.queue.co/tv/lucifer-2016": {
+    "series": "tvmaze-1859",
+    "tvmaze": 1859,
+    "seasons": [
+      13,
+      18,
+      26,
+      10,
+      16,
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Crime",
+      "Supernatural"
+    ]
+  },
+  "https://www.queue.co/tv/money-heist-2017-1": {
+    "series": "tvmaze-27436",
+    "tvmaze": 27436,
+    "seasons": [
+      15,
+      8,
+      8,
+      10
+    ],
+    "genres": []
+  },
+  "https://www.queue.co/tv/the-mysterious-benedict-society-2021": {
+    "series": "tvmaze-43820",
+    "tvmaze": 43820,
+    "seasons": [
+      8,
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Family",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/manifest-2018": {
+    "series": "tvmaze-31365",
+    "tvmaze": 31365,
+    "seasons": [
+      16,
+      13,
+      13,
+      20
+    ],
+    "genres": [
+      "Drama",
+      "Science-Fiction",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/locke-key-2020": {
+    "series": "tvmaze-37883",
+    "tvmaze": 37883,
+    "seasons": [
+      10,
+      10,
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/shooter-2016": {
+    "series": "tvmaze-2745",
+    "tvmaze": 2745,
+    "seasons": [
+      10,
+      8,
+      13
+    ],
+    "genres": [
+      "Drama",
+      "Action",
+      "Thriller"
+    ]
+  },
+  "https://www.queue.co/tv/mr-robot-2015": {
+    "series": "tvmaze-1871",
+    "tvmaze": 1871,
+    "seasons": [
+      10,
+      12,
+      10,
+      13
+    ],
+    "genres": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ]
+  },
+  "https://www.queue.co/tv/president-curtis": {
+    "series": "tvmaze-86177",
+    "tvmaze": 86177,
+    "seasons": [
+      10
+    ],
+    "genres": [
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/smiling-friends-2020": {
+    "series": "tvmaze-47182",
+    "tvmaze": 47182,
+    "seasons": [
+      9,
+      8,
+      10
+    ],
+    "genres": [
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/man-vs-baby": {
+    "series": "tvmaze-82740",
+    "tvmaze": 82740,
+    "seasons": [
+      4
+    ],
+    "genres": [
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/malcolm-in-the-middle-2000": {
+    "series": "tvmaze-568",
+    "tvmaze": 568,
+    "seasons": [
+      16,
+      25,
+      22,
+      22,
+      22,
+      22,
+      22
+    ],
+    "genres": [
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/how-i-met-your-mother-2005": {
+    "series": "tvmaze-171",
+    "tvmaze": 171,
+    "seasons": [
+      22,
+      22,
+      20,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ]
+  },
+  "https://www.queue.co/tv/tulsa-king-2022": {
+    "series": "tvmaze-59344",
+    "tvmaze": 59344,
+    "seasons": [
+      9,
+      10,
+      10,
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Crime"
+    ]
+  },
+  "https://www.queue.co/tv/49-2026": {
+    "series": "tvmaze-90255",
+    "tvmaze": 90255,
+    "seasons": [
+      0
+    ],
+    "genres": [
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/the-body-2020": {
+    "series": "tvmaze-87480",
+    "tvmaze": 87480,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/pit-babe-2023": {
+    "series": "tvmaze-69493",
+    "tvmaze": 69493,
+    "seasons": [
+      13,
+      0
+    ],
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
+  },
+  "https://www.queue.co/tv/arcane-2021": {
+    "series": "tvmaze-55138",
+    "tvmaze": 55138,
+    "seasons": [
+      9,
+      9
+    ],
+    "genres": []
+  },
+  "https://www.queue.co/tv/carrie-3": {
+    "series": "tvmaze-45562",
+    "tvmaze": 45562,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Horror",
+      "Supernatural"
+    ]
+  },
+  "https://www.queue.co/tv/wycaro-339": {
+    "series": "tvmaze-86175",
+    "tvmaze": 86175,
+    "seasons": [
+      9
+    ],
+    "genres": [
+      "Drama",
+      "Science-Fiction",
+      "Thriller"
+    ]
+  },
+  "https://www.queue.co/tv/widow-s-bay": {
+    "series": "tvmaze-79390",
+    "tvmaze": 79390,
+    "seasons": [
+      10
+    ],
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Supernatural"
+    ]
+  },
+  "https://www.queue.co/tv/boarders-2024": {
+    "series": "tvmaze-72981",
+    "tvmaze": 72981,
+    "seasons": [
+      6,
+      6,
+      6
+    ],
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/the-mentalist-2008": {
+    "series": "tvmaze-116",
+    "tvmaze": 116,
+    "seasons": [
+      23,
+      23,
+      24,
+      24,
+      22,
+      22,
+      13
+    ],
+    "genres": [
+      "Drama",
+      "Crime",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/lucky-2023": {
+    "series": "tvmaze-81228",
+    "tvmaze": 81228,
+    "seasons": [
+      7
+    ],
+    "genres": [
+      "Action",
+      "Thriller"
+    ]
+  },
+  "https://www.queue.co/tv/VE1EQi9TaG93LzI5NjIwNg": {
+    "series": "tvmaze-89784",
+    "tvmaze": 89784,
+    "seasons": [
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Action"
+    ]
+  },
+  "https://www.queue.co/tv/sf8-2020": {
+    "series": "tvmaze-49098",
+    "tvmaze": 49098,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Action",
+      "Science-Fiction"
+    ]
+  },
+  "https://www.queue.co/tv/lady-doir": {
+    "series": "tvmaze-89805",
+    "tvmaze": 89805,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/ponies": {
+    "series": "tvmaze-79185",
+    "tvmaze": 79185,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Thriller",
+      "Espionage"
+    ]
+  },
+  "https://www.queue.co/tv/sweetpea-2024": {
+    "series": "tvmaze-46251",
+    "tvmaze": 46251,
+    "seasons": [
+      6,
+      6
+    ],
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Thriller"
+    ]
+  },
+  "https://www.queue.co/tv/young-sherlock": {
+    "series": "tvmaze-77427",
+    "tvmaze": 77427,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/untitled-malcolm-in-the-middle-miniseries-revival-2025": {
+    "series": "tvmaze-90782",
+    "tvmaze": 90782,
+    "seasons": [
+      4
+    ],
+    "genres": [
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/the-middle-2009": {
+    "series": "tvmaze-77",
+    "tvmaze": 77,
+    "seasons": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      23,
+      24
+    ],
+    "genres": [
+      "Comedy",
+      "Family"
+    ]
+  },
+  "https://www.queue.co/tv/imposters-2017": {
+    "series": "tvmaze-4144",
+    "tvmaze": 4144,
+    "seasons": [
+      10,
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Crime"
+    ]
+  },
+  "https://www.queue.co/tv/the-chair-company-1": {
+    "series": "tvmaze-75852",
+    "tvmaze": 75852,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Comedy"
+    ]
+  },
+  "https://www.queue.co/tv/the-summer-i-turned-pretty-2022": {
+    "series": "tvmaze-53443",
+    "tvmaze": 53443,
+    "seasons": [
+      7,
+      8,
+      11
+    ],
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
+  },
+  "https://www.queue.co/tv/the-expanse-2015": {
+    "series": "tvmaze-1825",
+    "tvmaze": 1825,
+    "seasons": [
+      10,
+      13,
+      13,
+      10,
+      10,
+      6
+    ],
+    "genres": [
+      "Science-Fiction",
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/we-were-liars": {
+    "series": "tvmaze-67627",
+    "tvmaze": 67627,
+    "seasons": [
+      8
+    ],
+    "genres": [
+      "Thriller"
+    ]
+  },
+  "https://www.queue.co/tv/poker-face-2023": {
+    "series": "tvmaze-54128",
+    "tvmaze": 54128,
+    "seasons": [
+      10,
+      12
+    ],
+    "genres": [
+      "Drama",
+      "Crime",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/severance-2022": {
+    "series": "tvmaze-44933",
+    "tvmaze": 44933,
+    "seasons": [
+      9,
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Science-Fiction",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/limitless-2015": {
+    "series": "tvmaze-2473",
+    "tvmaze": 2473,
+    "seasons": [
+      22
+    ],
+    "genres": [
+      "Drama",
+      "Crime",
+      "Science-Fiction"
+    ]
+  },
+  "https://www.queue.co/tv/agatha-all-along-2024": {
+    "series": "tvmaze-58948",
+    "tvmaze": 58948,
+    "seasons": [
+      9
+    ],
+    "genres": [
+      "Drama",
+      "Action",
+      "Fantasy"
+    ]
+  },
+  "https://www.queue.co/tv/nobody-wants-this-2024": {
+    "series": "tvmaze-77060",
+    "tvmaze": 77060,
+    "seasons": [
+      10,
+      10,
+      10
+    ],
+    "genres": [
+      "Comedy",
+      "Romance"
+    ]
+  },
+  "https://www.queue.co/tv/uzumaki-2024": {
+    "series": "tvmaze-46565",
+    "tvmaze": 46565,
+    "seasons": [
+      4
+    ],
+    "genres": [
+      "Anime",
+      "Horror"
+    ]
+  },
+  "https://www.queue.co/tv/the-perfect-couple-2024": {
+    "series": "tvmaze-63754",
+    "tvmaze": 63754,
+    "seasons": [
+      6
+    ],
+    "genres": [
+      "Drama",
+      "Crime",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/worst-ex-ever-2024": {
+    "series": "tvmaze-78480",
+    "tvmaze": 78480,
+    "seasons": [
+      4,
+      4
+    ],
+    "genres": [
+      "Crime"
+    ]
+  },
+  "https://www.queue.co/tv/the-good-place-2016": {
+    "series": "tvmaze-2790",
+    "tvmaze": 2790,
+    "seasons": [
+      13,
+      13,
+      13,
+      14
+    ],
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Supernatural"
+    ]
+  },
+  "https://www.queue.co/tv/one-of-us-is-lying-2021": {
+    "series": "tvmaze-43878",
+    "tvmaze": 43878,
+    "seasons": [
+      8,
+      8
+    ],
+    "genres": [
+      "Drama",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/the-society-2019": {
+    "series": "tvmaze-38533",
+    "tvmaze": 38533,
+    "seasons": [
+      10
+    ],
+    "genres": [
+      "Drama",
+      "Science-Fiction",
+      "Mystery"
+    ]
+  },
+  "https://www.queue.co/tv/moving-2023": {
+    "series": "tvmaze-64111",
+    "tvmaze": 64111,
+    "seasons": [
+      20
+    ],
+    "genres": [
+      "Drama",
+      "Action",
+      "Fantasy"
+    ]
+  },
+  "https://www.queue.co/tv/the-boys-2019": {
+    "series": "tvmaze-15299",
+    "tvmaze": 15299,
+    "seasons": [
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Adult"
+    ]
+  }
+}

@@ -115,7 +115,8 @@
       "Fantasy",
       "Adventure"
     ],
-    "premise": "A young mask maker sets out to destroy his teacher’s creations before anyone else can use them."
+    "premise": "A young mask maker sets out to destroy his teacher’s creations before anyone else can use them.",
+    "tvmaze_id": 94500
   },
   "anime:39535": {
     "series_id": "mushoku",
@@ -280,7 +281,8 @@
       "Superhero",
       "School"
     ],
-    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all."
+    "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
+    "tvmaze_id": 13615
   },
   "anime:54789": {
     "series_id": "hero",
@@ -626,5 +628,775 @@
       "Drama"
     ],
     "premise": "David Martínez lives between a corporate academy and the streets of Night City. One piece of military hardware puts him on the radar of a crew of mercenaries."
+  },
+  "anime:1698": {
+    "series_id": "mal-1698",
+    "series_title": "Nodame Cantabile",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:4477": {
+    "series_id": "mal-1698",
+    "series_title": "Nodame Cantabile",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:5690": {
+    "series_id": "mal-1698",
+    "series_title": "Nodame Cantabile",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3"
+  },
+  "anime:3002": {
+    "series_id": "mal-3002",
+    "series_title": "Kaiji",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:10271": {
+    "series_id": "mal-3002",
+    "series_title": "Kaiji",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:11771": {
+    "series_id": "mal-11771",
+    "series_title": "Kuroko's Basketball",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:16894": {
+    "series_id": "mal-11771",
+    "series_title": "Kuroko's Basketball",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:24415": {
+    "series_id": "mal-11771",
+    "series_title": "Kuroko's Basketball",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3"
+  },
+  "anime:11757": {
+    "series_id": "mal-11757",
+    "series_title": "Sword Art Online",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:21881": {
+    "series_id": "mal-11757",
+    "series_title": "Sword Art Online",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:36474": {
+    "series_id": "mal-11757",
+    "series_title": "Sword Art Online",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3"
+  },
+  "anime:39597": {
+    "series_id": "mal-11757",
+    "series_title": "Sword Art Online",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4 · Part 1"
+  },
+  "anime:40540": {
+    "series_id": "mal-11757",
+    "series_title": "Sword Art Online",
+    "season_number": 4,
+    "part_number": 2,
+    "label": "Season 4 · Part 2"
+  },
+  "anime:18897": {
+    "series_id": "mal-18897",
+    "series_title": "Nisekoi: False Love",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:27787": {
+    "series_id": "mal-18897",
+    "series_title": "Nisekoi: False Love",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:20507": {
+    "series_id": "mal-20507",
+    "series_title": "Noragami",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:30503": {
+    "series_id": "mal-20507",
+    "series_title": "Noragami",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:20583": {
+    "series_id": "mal-20583",
+    "series_title": "Haikyu!!",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:28891": {
+    "series_id": "mal-20583",
+    "series_title": "Haikyu!!",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:32935": {
+    "series_id": "mal-20583",
+    "series_title": "Haikyu!!",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3"
+  },
+  "anime:38883": {
+    "series_id": "mal-20583",
+    "series_title": "Haikyu!!",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4 · Part 1"
+  },
+  "anime:40776": {
+    "series_id": "mal-20583",
+    "series_title": "Haikyu!!",
+    "season_number": 4,
+    "part_number": 2,
+    "label": "Season 4 · Part 2"
+  },
+  "anime:21877": {
+    "series_id": "mal-21877",
+    "series_title": "Hi Score Girl",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:39570": {
+    "series_id": "mal-21877",
+    "series_title": "Hi Score Girl",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:22319": {
+    "series_id": "mal-22319",
+    "series_title": "Tokyo Ghoul",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:27899": {
+    "series_id": "mal-22319",
+    "series_title": "Tokyo Ghoul",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:36511": {
+    "series_id": "mal-22319",
+    "series_title": "Tokyo Ghoul",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3"
+  },
+  "anime:37799": {
+    "series_id": "mal-22319",
+    "series_title": "Tokyo Ghoul",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4"
+  },
+  "anime:23277": {
+    "series_id": "mal-23277",
+    "series_title": "Saekano: How to Raise a Boring Girlfriend",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:30727": {
+    "series_id": "mal-23277",
+    "series_title": "Saekano: How to Raise a Boring Girlfriend",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:24833": {
+    "series_id": "mal-24833",
+    "series_title": "Assassination Classroom",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:30654": {
+    "series_id": "mal-24833",
+    "series_title": "Assassination Classroom",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:28171": {
+    "series_id": "mal-28171",
+    "series_title": "Food Wars! Shokugeki no Soma",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:35788": {
+    "series_id": "mal-28171",
+    "series_title": "Food Wars! Shokugeki no Soma",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3 · Part 1"
+  },
+  "anime:36949": {
+    "series_id": "mal-28171",
+    "series_title": "Food Wars! Shokugeki no Soma",
+    "season_number": 3,
+    "part_number": 2,
+    "label": "Season 3 · Part 2"
+  },
+  "anime:39940": {
+    "series_id": "mal-28171",
+    "series_title": "Food Wars! Shokugeki no Soma",
+    "season_number": 4,
+    "part_number": 1,
+    "label": "Season 4"
+  },
+  "anime:40902": {
+    "series_id": "mal-28171",
+    "series_title": "Food Wars! Shokugeki no Soma",
+    "season_number": 5,
+    "part_number": 1,
+    "label": "Season 5"
+  },
+  "anime:30544": {
+    "series_id": "mal-30544",
+    "series_title": "The Asterisk War",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:31737": {
+    "series_id": "mal-30544",
+    "series_title": "The Asterisk War",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:30831": {
+    "series_id": "mal-30831",
+    "series_title": "KonoSuba: God's Blessing on This Wonderful World!",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:32937": {
+    "series_id": "mal-30831",
+    "series_title": "KonoSuba: God's Blessing on This Wonderful World!",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:31240": {
+    "series_id": "mal-31240",
+    "series_title": "Re:ZERO -Starting Life in Another World-",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:39587": {
+    "series_id": "mal-31240",
+    "series_title": "Re:ZERO -Starting Life in Another World-",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:32182": {
+    "series_id": "mal-32182",
+    "series_title": "Mob Psycho 100",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:37510": {
+    "series_id": "mal-32182",
+    "series_title": "Mob Psycho 100",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:50172": {
+    "series_id": "mal-32182",
+    "series_title": "Mob Psycho 100",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3"
+  },
+  "anime:34933": {
+    "series_id": "mal-34933",
+    "series_title": "Kakegurui",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:37086": {
+    "series_id": "mal-34933",
+    "series_title": "Kakegurui",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:35507": {
+    "series_id": "mal-35507",
+    "series_title": "Classroom of the Elite",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:51096": {
+    "series_id": "mal-35507",
+    "series_title": "Classroom of the Elite",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:36882": {
+    "series_id": "mal-36882",
+    "series_title": "Arifureta: From Commonplace to World's Strongest",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:40507": {
+    "series_id": "mal-36882",
+    "series_title": "Arifureta: From Commonplace to World's Strongest",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:37105": {
+    "series_id": "mal-37105",
+    "series_title": "Grand Blue Dreaming",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:59986": {
+    "series_id": "mal-37105",
+    "series_title": "Grand Blue Dreaming",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:37430": {
+    "series_id": "mal-37430",
+    "series_title": "That Time I Got Reincarnated as a Slime",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:39551": {
+    "series_id": "mal-37430",
+    "series_title": "That Time I Got Reincarnated as a Slime",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2 · Part 1"
+  },
+  "anime:41487": {
+    "series_id": "mal-37430",
+    "series_title": "That Time I Got Reincarnated as a Slime",
+    "season_number": 2,
+    "part_number": 2,
+    "label": "Season 2 · Part 2"
+  },
+  "anime:37779": {
+    "series_id": "mal-37779",
+    "series_title": "The Promised Neverland",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:39617": {
+    "series_id": "mal-37779",
+    "series_title": "The Promised Neverland",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:37999": {
+    "series_id": "mal-37999",
+    "series_title": "Kaguya-sama: Love is War",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:40591": {
+    "series_id": "mal-37999",
+    "series_title": "Kaguya-sama: Love is War",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:43608": {
+    "series_id": "mal-37999",
+    "series_title": "Kaguya-sama: Love is War",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Season 3"
+  },
+  "anime:38000": {
+    "series_id": "mal-38000",
+    "series_title": "Demon Slayer: Kimetsu no Yaiba",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:47790": {
+    "series_id": "mal-38000",
+    "series_title": "Demon Slayer: Kimetsu no Yaiba",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Entertainment District Arc"
+  },
+  "anime:51019": {
+    "series_id": "mal-38000",
+    "series_title": "Demon Slayer: Kimetsu no Yaiba",
+    "season_number": 3,
+    "part_number": 1,
+    "label": "Swordsmith Village Arc"
+  },
+  "anime:38080": {
+    "series_id": "mal-38080",
+    "series_title": "Kono Oto Tomare!: Sounds of Life",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:38889": {
+    "series_id": "mal-38080",
+    "series_title": "Kono Oto Tomare!: Sounds of Life",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:38101": {
+    "series_id": "mal-38101",
+    "series_title": "The Quintessential Quintuplets",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:39783": {
+    "series_id": "mal-38101",
+    "series_title": "The Quintessential Quintuplets",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:38472": {
+    "series_id": "mal-38472",
+    "series_title": "Isekai Quartet",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:39988": {
+    "series_id": "mal-38472",
+    "series_title": "Isekai Quartet",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:38680": {
+    "series_id": "mal-38680",
+    "series_title": "Fruits Basket",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:40417": {
+    "series_id": "mal-38680",
+    "series_title": "Fruits Basket",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:38691": {
+    "series_id": "mal-38691",
+    "series_title": "Dr. Stone",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:40852": {
+    "series_id": "mal-38691",
+    "series_title": "Dr. Stone",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:40221": {
+    "series_id": "mal-40221",
+    "series_title": "Tower of God",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:52635": {
+    "series_id": "mal-40221",
+    "series_title": "Tower of God",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2 · Part 1"
+  },
+  "anime:59989": {
+    "series_id": "mal-40221",
+    "series_title": "Tower of God",
+    "season_number": 2,
+    "part_number": 2,
+    "label": "Season 2 · Part 2"
+  },
+  "anime:43439": {
+    "series_id": "mal-43439",
+    "series_title": "Shadows House",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:49782": {
+    "series_id": "mal-43439",
+    "series_title": "Shadows House",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:48316": {
+    "series_id": "mal-48316",
+    "series_title": "The Eminence in Shadow",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:54595": {
+    "series_id": "mal-48316",
+    "series_title": "The Eminence in Shadow",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:48736": {
+    "series_id": "mal-48736",
+    "series_title": "My Dress-Up Darling",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:53065": {
+    "series_id": "mal-48736",
+    "series_title": "My Dress-Up Darling",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:48926": {
+    "series_id": "mal-48926",
+    "series_title": "Komi Can't Communicate",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:50631": {
+    "series_id": "mal-48926",
+    "series_title": "Komi Can't Communicate",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:52034": {
+    "series_id": "mal-52034",
+    "series_title": "[Oshi No Ko]",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:55791": {
+    "series_id": "mal-52034",
+    "series_title": "[Oshi No Ko]",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:52347": {
+    "series_id": "mal-52347",
+    "series_title": "Shangri-La Frontier",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:58572": {
+    "series_id": "mal-52347",
+    "series_title": "Shangri-La Frontier",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:52588": {
+    "series_id": "mal-52588",
+    "series_title": "Kaiju No. 8",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:59177": {
+    "series_id": "mal-52588",
+    "series_title": "Kaiju No. 8",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:57334": {
+    "series_id": "mal-57334",
+    "series_title": "Dan Da Dan",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:60543": {
+    "series_id": "mal-57334",
+    "series_title": "Dan Da Dan",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:58939": {
+    "series_id": "mal-58939",
+    "series_title": "Sakamoto Days",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1 · Part 1"
+  },
+  "anime:60285": {
+    "series_id": "mal-58939",
+    "series_title": "Sakamoto Days",
+    "season_number": 1,
+    "part_number": 2,
+    "label": "Season 1 · Part 2"
+  },
+  "anime:32827": {
+    "series_id": "mal-32827",
+    "series_title": "B: The Beginning",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:37994": {
+    "series_id": "mal-32827",
+    "series_title": "B: The Beginning",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:34443": {
+    "series_id": "mal-34443",
+    "series_title": "Baki",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:39555": {
+    "series_id": "mal-34443",
+    "series_title": "Baki",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:42940": {
+    "series_id": "mal-42940",
+    "series_title": "Baki Hanma",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:51318": {
+    "series_id": "mal-42940",
+    "series_title": "Baki Hanma",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:36903": {
+    "series_id": "mal-36903",
+    "series_title": "Kengan Ashura",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1 · Part 1"
+  },
+  "anime:40269": {
+    "series_id": "mal-36903",
+    "series_title": "Kengan Ashura",
+    "season_number": 1,
+    "part_number": 2,
+    "label": "Season 1 · Part 2"
+  },
+  "anime:51369": {
+    "series_id": "mal-36903",
+    "series_title": "Kengan Ashura",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:43692": {
+    "series_id": "mal-43692",
+    "series_title": "The Way of the Househusband",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1 · Part 1"
+  },
+  "anime:48707": {
+    "series_id": "mal-43692",
+    "series_title": "The Way of the Househusband",
+    "season_number": 1,
+    "part_number": 2,
+    "label": "Season 1 · Part 2"
+  },
+  "anime:53148": {
+    "series_id": "mal-43692",
+    "series_title": "The Way of the Househusband",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
+  },
+  "anime:44942": {
+    "series_id": "mal-44942",
+    "series_title": "Record of Ragnarok",
+    "season_number": 1,
+    "part_number": 1,
+    "label": "Season 1"
+  },
+  "anime:49618": {
+    "series_id": "mal-44942",
+    "series_title": "Record of Ragnarok",
+    "season_number": 2,
+    "part_number": 1,
+    "label": "Season 2"
   }
 }

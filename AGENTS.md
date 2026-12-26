@@ -13,6 +13,7 @@ Use UK English and avoid em dashes. The public site is a static Next.js export. 
 ## Spoiler boundaries and checks
 
 - Inspect progress before reading story material. Use eligiblePaths and planRecap to filter before fetching, including for older cutoffs. Never use an unfinished season’s full synopsis or an unwatched sequel as model input.
+- Keep episode synopses external. Store season endings only at completion. Film recaps require an explicit key in data/requests.json. Queue’s watched flag cannot establish an episode number.
 - Pair original prose with relevant stills. Keep image sources and credits. Season endings are for completed seasons only.
 - Keep data/index.json free of plot summaries and keep individual recap files under data/recaps. Do not edit generated files in out or public/recaps.
 - Verify npm run typecheck, npm run lint, npm test and npm run build. Test both a project subpath and root hosting when changing URL handling. A no-change sync should leave the Git tree unchanged.

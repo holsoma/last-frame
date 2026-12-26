@@ -199,22 +199,15 @@
       "year": 2026,
       "episode_number": 7,
       "last_synced_hash": "8a407a8e3f5959b135e6330a041e154b717c7fdf2d1084a263f9cbb0a7ee8189",
-      "recap_paths": [
-        "anime/61999/episode-1.json",
-        "anime/61999/episode-2.json",
-        "anime/61999/episode-3.json",
-        "anime/61999/episode-4.json",
-        "anime/61999/episode-5.json",
-        "anime/61999/episode-6.json",
-        "anime/61999/episode-7.json"
-      ],
+      "recap_paths": [],
       "series_title": "The Vermilion Mask",
       "genres": [
         "Fantasy",
         "Adventure"
       ],
       "premise": "A young mask maker sets out to destroy his teacher’s creations before anyone else can use them.",
-      "label": "Season 1"
+      "label": "Season 1",
+      "tvmaze_id": 94500
     },
     {
       "media_type": "anime",
@@ -498,19 +491,7 @@
       "year": 2022,
       "episode_number": 11,
       "last_synced_hash": "d0f5fddb7e0a1476cb3f68c04b3505eb8ad9bfceb8cddc3ad1e57198b0763d56",
-      "recap_paths": [
-        "anime/49918/episode-1.json",
-        "anime/49918/episode-2.json",
-        "anime/49918/episode-3.json",
-        "anime/49918/episode-4.json",
-        "anime/49918/episode-5.json",
-        "anime/49918/episode-6.json",
-        "anime/49918/episode-7.json",
-        "anime/49918/episode-8.json",
-        "anime/49918/episode-9.json",
-        "anime/49918/episode-10.json",
-        "anime/49918/episode-11.json"
-      ],
+      "recap_paths": [],
       "series_title": "My Hero Academia",
       "backdrop": "/art/hero-background.webp",
       "genres": [
@@ -519,7 +500,8 @@
         "School"
       ],
       "premise": "Most children grow up with a superpower called a Quirk. Izuku Midoriya has a notebook full of hero tactics, a dream of joining U.A. High and no Quirk at all.",
-      "label": "Season 6"
+      "label": "Season 6",
+      "tvmaze_id": 13615
     },
     {
       "media_type": "anime",
@@ -1273,6 +1255,54 @@
       ],
       "premise": "On the eve of graduation, two high achievers discover their classmates got into good universities and still found time to party.",
       "order": 1
+    },
+    {
+      "media_type": "movie",
+      "external_id": "512200",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Jumanji: The Next Level",
+      "series_id": "jumanji",
+      "tmdb_id": 512200,
+      "year": 2019,
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "premise": "Spencer returns to the game his friends thought they had destroyed. This time, two unexpected players join the rescue party.",
+      "poster": "/art/nextlevel-poster.webp",
+      "backdrop": "/art/nextlevel-background.webp",
+      "total_episodes": 1,
+      "last_watched_episode": 1,
+      "episode_number": 1,
+      "last_synced_hash": "5e1b3325bfe5f4d62fcbaaee01fd6b256bfc5bf05b981161c69baa4e20d75dab",
+      "recap_paths": [
+        "movies/512200.json"
+      ]
+    },
+    {
+      "media_type": "movie",
+      "external_id": "493922",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Hereditary",
+      "series_id": "hereditary",
+      "tmdb_id": 493922,
+      "year": 2018,
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "premise": "After the death of her mother, miniature artist Annie Graham starts to uncover what her mother left behind.",
+      "poster": "/art/hereditary-poster.webp",
+      "backdrop": "/art/hereditary-background.webp",
+      "total_episodes": 1,
+      "last_watched_episode": 1,
+      "episode_number": 1,
+      "last_synced_hash": "afdabada19fa9a6403e5f97e9c65e658291b34bf7af497e1931200ced5c02c61",
+      "recap_paths": [
+        "movies/493922.json"
+      ]
     }
   ]
 }

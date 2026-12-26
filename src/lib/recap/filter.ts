@@ -19,23 +19,15 @@ export function accessibleCount(item: Title) {
   return Math.min(item.episode_number, item.last_watched_episode);
 }
 
-export function episodeOf(path: string) {
-  return Number(/\/episode-([1-9]\d*)\.json$/.exec(path)?.[1]) || 0;
+// A MAL film retains its MAL ID and anime category.
+export function isFilm(item: Pick<Title,"media_type"|"format">) {
+  return item.media_type === "movie" || item.format?.toLowerCase() === "movie";
 }
 
-// Only inspect the spoiler-free index here. Never fetch a file and redact it later.
 export function eligiblePaths(item: Title, requested = accessibleCount(item)) {
-  if (!Number.isInteger(requested) || requested < 1) return [];
-  const limit = Math.min(requested, accessibleCount(item));
-  if (!limit) return [];
-  const complete = finished(item) && limit >= item.last_watched_episode;
-  if (item.media_type === "movie") {
-    return item.recap_paths.filter(path => complete && path === "movies/" + item.external_id + ".json");
-  }
-  const dir = "anime/" + item.external_id + "/";
-  return item.recap_paths.filter(path => {
-    if (path === dir + "season.json") return complete;
-    const n = episodeOf(path);
-    return n > 0 && n <= limit && path === dir + "episode-" + n + ".json";
-  });
+  if (!Number.isInteger(requested) || !finished(item) ||
+      Math.min(requested, accessibleCount(item)) < item.last_watched_episode) return [];
+  const path = item.media_type === "movie" ? "movies/" + item.external_id + ".json" :
+    item.media_type + "/" + item.external_id + "/season.json";
+  return item.recap_paths.includes(path) ? [path] : [];
 }

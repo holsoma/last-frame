@@ -4,12 +4,13 @@ import { trackedEntrySchema, entryKey, type TrackedEntry, type Title } from "@/l
 import { asTitle, collect, originals, withProgress } from "@/library";
 
 const localSchema = z.object({
+  requests:z.array(z.string()).default([]),
   saved:z.array(z.string()),
   imports:z.array(trackedEntrySchema),
   counts:z.record(z.string(),z.number().int().nonnegative())
 });
 type Changes = z.infer<typeof localSchema>;
-const initial:Changes = {saved:[], imports:[], counts:{}};
+const initial:Changes = {requests:[],saved:[], imports:[], counts:{}};
 const key = "last-frame:" + (process.env.NEXT_PUBLIC_BASE_PATH || "/");
 function listen(callback:()=>void) {
   window.addEventListener("storage",callback);
@@ -52,12 +53,17 @@ export function useLibrary(){
     for(const row of rows){result.set(entryKey(row),row);delete counts[entryKey(row)];}
     update({...changes,imports:[...result.values()],counts});
   }
+  function requestFilm(id:string) {
+    const list=changes.requests;
+    update({...changes,requests:list.includes(id)?list.filter(k=>k!==id):[...list,id]});
+  }
   function bookmark(id:string) {
     const list = changes.saved;
     update({...changes,saved:list.includes(id)?list.filter(k=>k!==id):[...list,id]});
   }
-  const affected = titles.filter(t=>changes.imports.some(i=>entryKey(i)===entryKey(t)) || Object.hasOwn(changes.counts,entryKey(t)));
-  return {titles,works:collect(titles),changes,affected,bookmark,setCount,importList,
+  const imported = new Set(changes.imports.map(entryKey));
+  const affected = titles.filter(t=>imported.has(entryKey(t)) || Object.hasOwn(changes.counts,entryKey(t)));
+  return {titles,works:collect(titles),changes,affected,bookmark,requestFilm,setCount,importList,
     localOnly:!!inMemory,reset:()=>update(initial)};
 }
 export type Journal = ReturnType<typeof useLibrary>;

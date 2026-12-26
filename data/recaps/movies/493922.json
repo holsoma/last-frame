@@ -1,0 +1,26 @@
+{
+  "media_type": "movie",
+  "external_id": "493922",
+  "season_number": 0,
+  "status": "completed",
+  "episode_number": 0,
+  "last_synced_hash": "afdabada19fa9a6403e5f97e9c65e658291b34bf7af497e1931200ced5c02c61",
+  "level": "movie",
+  "beats": {
+    "where_things_left_off": "In Charlie’s tree house, Joan crowns Peter’s body and addresses him as Paimon. The mourners from Ellen’s funeral have been waiting for this moment.",
+    "key_events_and_twists": [
+      "Charlie has an allergic reaction at a party. As Peter races her to hospital, she leans out of the car window and hits a telegraph pole.",
+      "Joan teaches a grieving Annie how to hold a séance. Annie later finds photographs of Joan with her mother, Ellen, among the members of a cult.",
+      "Annie burns Charlie’s sketchbook. Steve bursts into flames. Possessed, Annie chases Peter into the attic, where he jumps from the window."
+    ],
+    "active_characters_threads": [
+      "The cult wants a male host for Paimon. Charlie was the first vessel. Peter was the intended destination."
+    ],
+    "things_to_remember": [
+      "The symbol on Ellen’s necklace was carved into the pole that killed Charlie. Joan’s offer of help was part of the plan."
+    ]
+  },
+  "stills": [
+    "/art/hereditary-background.webp"
+  ]
+}

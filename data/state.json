@@ -110,7 +110,8 @@
       "series_id": "vermilion",
       "poster": "/art/vermilion-poster.webp",
       "year": 2026,
-      "content_hash": "8a407a8e3f5959b135e6330a041e154b717c7fdf2d1084a263f9cbb0a7ee8189"
+      "content_hash": "8a407a8e3f5959b135e6330a041e154b717c7fdf2d1084a263f9cbb0a7ee8189",
+      "tvmaze_id": 94500
     },
     "anime:39535": {
       "media_type": "anime",
@@ -264,7 +265,8 @@
       "series_id": "hero",
       "poster": "/art/hero-poster.webp",
       "year": 2022,
-      "content_hash": "d0f5fddb7e0a1476cb3f68c04b3505eb8ad9bfceb8cddc3ad1e57198b0763d56"
+      "content_hash": "d0f5fddb7e0a1476cb3f68c04b3505eb8ad9bfceb8cddc3ad1e57198b0763d56",
+      "tvmaze_id": 13615
     },
     "anime:54789": {
       "media_type": "anime",
@@ -671,6 +673,34 @@
       "year": 2019,
       "tmdb_id": 505600,
       "content_hash": "2966bfaabe8f102c555bc89e792c5d337c588690f046ad022ee721086a72f72b"
+    },
+    "movie:512200": {
+      "media_type": "movie",
+      "external_id": "512200",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Jumanji: The Next Level",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "jumanji",
+      "poster": "/art/nextlevel-poster.webp",
+      "year": 2019,
+      "tmdb_id": 512200,
+      "content_hash": "5e1b3325bfe5f4d62fcbaaee01fd6b256bfc5bf05b981161c69baa4e20d75dab"
+    },
+    "movie:493922": {
+      "media_type": "movie",
+      "external_id": "493922",
+      "season_number": 0,
+      "status": "completed",
+      "title": "Hereditary",
+      "last_watched_episode": 1,
+      "total_episodes": 1,
+      "series_id": "hereditary",
+      "poster": "/art/hereditary-poster.webp",
+      "year": 2018,
+      "tmdb_id": 493922,
+      "content_hash": "afdabada19fa9a6403e5f97e9c65e658291b34bf7af497e1931200ced5c02c61"
     }
   }
 }

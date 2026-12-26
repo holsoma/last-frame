@@ -1,4 +1,44 @@
 {
+  "52211": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 3",
+      "date": "January 2027",
+      "source": "https://mashle.pw/?v=onair"
+    }
+  },
+  "54744": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 2",
+      "date": "2027",
+      "source": "https://roshidere.com/onair/"
+    }
+  },
+  "55911": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 2",
+      "date": "January 2027",
+      "source": "https://www.vap.co.jp/the-fable-anime/"
+    }
+  },
+  "58811": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 2 · Part 2",
+      "date": "April 2027",
+      "source": "https://tougenanki-anime.com/news/archives/1040"
+    }
+  },
+  "59062": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 2",
+      "date": "2027",
+      "source": "https://www.gachiakuta-anime.com/news/detail/?id=1137687"
+    }
+  },
   "titan": {
     "aliases": [
       "AOT",
@@ -125,5 +165,230 @@
       "Cyberpunk 2077",
       "サイバーパンク エッジランナーズ"
     ]
+  },
+  "tvmaze-216": {
+    "aliases": [],
+    "priority": 6,
+    "upcoming": {
+      "name": "Season 10",
+      "date": "Date to be announced",
+      "source": "https://press.wbd.com/us/media-release/adult-swim-0/adult-swim-announces-two-season-pickup-hit-adult-animated-series-rick-and-morty"
+    }
+  },
+  "rookie": {
+    "aliases": [],
+    "priority": 3,
+    "upcoming": {
+      "name": "Season 9",
+      "date": "6 January 2027",
+      "source": "https://abc.com/video/82b63784-023d-4e21-9e41-06759fb957ae/playlist/pl557769560"
+    },
+    "guide": {
+      "season": 8,
+      "provider": "Hidden Remote",
+      "url": "https://hiddenremote.com/the-rookie-season-8-episode-18-recap"
+    }
+  },
+  "tvmaze-61324": {
+    "aliases": [],
+    "priority": 7,
+    "upcoming": {
+      "name": "Season 2",
+      "date": "Date to be announced",
+      "source": "https://au.variety.com/2026/tv/news/it-welcome-to-derry-renewed-season-2-hbo-39473/"
+    }
+  },
+  "emily": {
+    "aliases": [],
+    "priority": 1,
+    "recent": {
+      "name": "Season 6",
+      "date": "24 December 2026",
+      "source": "https://media.netflix.com/en/only-on-netflix/81037371"
+    },
+    "guide": {
+      "season": 5,
+      "provider": "Netflix",
+      "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-5-ending-explained-recap"
+    },
+    "guides": [
+      {
+        "season": 3,
+        "provider": "Netflix",
+        "url": "https://www.netflix.com/tudum/articles/lucas-bravo-emily-in-paris-season-3-finale"
+      },
+      {
+        "season": 4,
+        "provider": "Netflix",
+        "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-4-ending-explained"
+      },
+      {
+        "season": 6,
+        "provider": "Netflix",
+        "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-ending-explained"
+      }
+    ]
+  },
+  "tvmaze-53647": {
+    "aliases": [],
+    "priority": 4,
+    "upcoming": {
+      "name": "Season 3",
+      "date": "Date to be announced",
+      "source": "https://www.netflix.com/tudum/articles/wednesday-season-3-release-date"
+    },
+    "guide": {
+      "season": 2,
+      "provider": "Netflix",
+      "url": "https://www.netflix.com/tudum/articles/wednesday-season-2-episode-8-ending-explained"
+    }
+  },
+  "tvmaze-63949": {
+    "aliases": [],
+    "priority": 5,
+    "upcoming": {
+      "name": "Season 3",
+      "date": "2027",
+      "source": "https://www.netflix.com/tudum/articles/a-good-girls-guide-to-murder-season-3-cast-release-date-news"
+    },
+    "guides": [
+      {
+        "season": 1,
+        "provider": "Netflix",
+        "url": "https://www.netflix.com/tudum/articles/a-good-girls-guide-to-murder-ending-explained"
+      }
+    ]
+  },
+  "ginny": {
+    "aliases": [
+      "Ginny and Georgia"
+    ],
+    "priority": 2,
+    "upcoming": {
+      "name": "Season 4",
+      "date": "21 January 2027",
+      "source": "https://media.netflix.com/en/only-on-netflix/81025696"
+    },
+    "guide": {
+      "season": 3,
+      "provider": "Netflix",
+      "url": "https://www.netflix.com/tudum/articles/ginny-and-georgia-season-3-ending-explained"
+    },
+    "guides": [
+      {
+        "season": 2,
+        "provider": "Netflix",
+        "url": "https://www.netflix.com/tudum/articles/ginny-and-georgia-season-2-ending-explained"
+      }
+    ]
+  },
+  "tvmaze-79390": {
+    "aliases": [],
+    "priority": 9,
+    "upcoming": {
+      "name": "Season 2",
+      "date": "Date to be announced",
+      "source": "https://www.apple.com/tv-pr/news/2026/06/apples-global-hit-and-broadly-acclaimed-genre-bending-series-widows-bay-lands-season-two-renewal/"
+    }
+  },
+  "tvmaze-77427": {
+    "aliases": [],
+    "priority": 10,
+    "upcoming": {
+      "name": "Season 2",
+      "date": "Date to be announced",
+      "source": "https://www.aboutamazon.com/news/entertainment/guy-ritchie-sherlock-holmes-young-sherlock-prime-video"
+    }
+  },
+  "tvmaze-44933": {
+    "aliases": [],
+    "priority": 8,
+    "upcoming": {
+      "name": "Season 3",
+      "date": "Date to be announced",
+      "source": "https://www.apple.com/tv-pr/news/2025/03/praise-kier-apples-global-hit-emmy-and-peabody-award-winning-workplace-thriller-severance-lands-season-three-renewal/"
+    }
+  },
+  "tvmaze-77060": {
+    "aliases": [],
+    "priority": 11,
+    "upcoming": {
+      "name": "Season 4",
+      "date": "Date to be announced",
+      "source": "https://www.netflix.com/tudum/articles/nobody-wants-this-season-4-release-date-plot-news"
+    },
+    "guides": [
+      {
+        "season": 3,
+        "provider": "Netflix",
+        "url": "https://www.netflix.com/tudum/articles/nobody-wants-this-season-3-ending-noah-joanne-married"
+      }
+    ]
+  },
+  "jumanji": {
+    "aliases": [
+      "Jumanji 3",
+      "Jumanji Open World"
+    ],
+    "priority": 71,
+    "recent": {
+      "name": "Jumanji: Open World",
+      "date": "December 2026",
+      "source": "https://www.sonypictures.com/movies/jumanjiopenworld",
+      "note": "Read The Next Level before starting Open World."
+    }
+  },
+  "hereditary": {
+    "aliases": [],
+    "priority": 72,
+    "note": "Ari Aster has written a prequel. No sequel release date has been confirmed."
+  },
+  "mal-30831": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 4",
+      "date": "2027",
+      "source": "https://konosuba.com/news/?id=20260726&mode=detail"
+    }
+  },
+  "mal-37430": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 4 · Part 3",
+      "date": "July 2027",
+      "source": "https://www.ten-sura.com/news/anime/tensura/news/post/12167"
+    }
+  },
+  "mal-38000": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 2",
+      "date": "January 2027",
+      "source": "https://ansatsu-kizoku.jp/"
+    }
+  },
+  "mal-52347": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 3",
+      "date": "January 2027",
+      "source": "https://anime.shangrilafrontier.com/onair/"
+    }
+  },
+  "mal-57334": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 3",
+      "date": "July 2027",
+      "source": "https://anime-dandadan.com/news/3022/"
+    }
+  },
+  "mal-58939": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 2",
+      "date": "January 2027",
+      "source": "https://www.sakamotodays.jp/onair/"
+    }
   }
 }

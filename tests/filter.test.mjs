@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
+import { lastEpisode, synopsis } from "../src/lib/recap/episode.ts";
 import { titleSchema } from "../src/lib/recap/schema.ts";
 import { accessibleCount, eligiblePaths, finished } from "../src/lib/recap/filter.ts";
 import { planRecap, readSection, verifyRecap } from "../src/lib/recap/assembler.ts";
@@ -32,14 +33,10 @@ function beats(summary) {
   };
 }
 
-function record(title, episode = 0) {
+function record(title) {
   const { media_type, external_id, season_number, status, last_synced_hash } = title;
-  return {
-    media_type, external_id, season_number, status, last_synced_hash, episode_number: episode,
-    level: episode ? "episode" : media_type === "movie" ? "movie" : "season",
-    beats: beats(episode ? "Episode " + episode : "Ending"),
-    ...(episode ? { rolling: beats("Through " + episode) } : {})
-  };
+  return { media_type, external_id, season_number, status, last_synced_hash, episode_number: 0,
+    level: media_type === "movie" ? "movie" : "season", beats: beats("Ending") };
 }
 
 // Deliberately include stale endings and episodes beyond the viewer's last watch.
@@ -52,40 +49,33 @@ const partOne = anime("first", 2, { part_number: 1 });
 const seasons = [anime("future", 3), active, anime("other", 1, { series_id: "another" }),
   anime("later", 2, { part_number: 3 }), partOne, previous, movie("adaptation", 1)];
 
-test("the earlier of the viewer progress, requested cutoff and available episodes wins", () => {
+test("a partial season never loads an episode file or the season ending", async () => {
   assert.equal(accessibleCount(active), 3);
-  assert.equal(accessibleCount({ ...active, episode_number: 1 }), 1);
-  for (const n of [-1, 0, NaN, 1.5, Infinity]) assert.deepEqual(eligiblePaths(active, n), []);
-  for (const status of ["watching", "on_hold", "dropped"]) {
-    assert.deepEqual(eligiblePaths({ ...active, status }, 1), ["anime/story/episode-1.json"]);
+  for (const status of ["watching","on_hold","dropped","planned"]) {
+    for (const n of [-1,0,1,3,Infinity,999]) assert.deepEqual(eligiblePaths({...active,status}, n), []);
   }
-  assert.deepEqual(eligiblePaths({ ...active, status: "planned" }), []);
-  assert.deepEqual(eligiblePaths({ ...active, last_watched_episode: 0 }), []);
-  assert.deepEqual(eligiblePaths(active, 999).sort(), [
-    "anime/story/episode-1.json", "anime/story/episode-2.json", "anime/story/episode-3.json"
-  ]);
+  const calls = [];
+  for (const section of planRecap(seasons,active,3,true)) {
+    await readSection(section, async path => {
+      calls.push(path);
+      return record(section.title);
+    });
+  }
+  assert.deepEqual(calls, ["anime/before/season.json", "anime/first/season.json"]);
 });
 
-test("the reader only receives approved paths, and returns the rolling recap at the chosen cutoff", async () => {
-  const available = new Map([
-    ["anime/before/season.json", record(previous)],
-    ["anime/first/season.json", record(partOne)],
-    ["anime/story/episode-1.json", record(active, 1)],
-    ["anime/story/episode-2.json", record(active, 2)]
-  ]);
-  const calls = [];
-  const sections = planRecap(seasons, active, 2, true);
-  const results = [];
-  for (const section of sections) {
-    results.push(await readSection(section, async path => {
-      calls.push(path);
-      assert.ok(available.has(path), "Unexpected read: " + path);
-      return available.get(path);
-    }));
+test("only the last watched episode can be looked up, with no blind substitution", () => {
+  const anime = {...active,external_id:"49918"};
+  const ep = lastEpisode(anime);
+  assert.equal(ep.fallback,"https://myanimelist.net/anime/49918/_/episode/3");
+  assert.equal(ep.url,undefined);
+  for (const i of [{...anime,last_watched_episode:0}, {...anime,status:"planned"}, {...anime,format:"movie"},movie("film",1)]) {
+    assert.equal(lastEpisode(i), undefined);
   }
-  assert.deepEqual(calls, [...available.keys()]);
-  assert.deepEqual(results.map(result => result.beats.where_things_left_off), ["Ending", "Ending", "Through 2"]);
-  assert.deepEqual(results.at(-1).records.map(item => item.episode_number), [1, 2]);
+  const tv = lastEpisode({...active,media_type:"tv",tvmaze_id:41632});
+  assert.equal(tv.url,"https://api.tvmaze.com/shows/41632/episodebynumber?season=2&number=3");
+  assert.equal(synopsis(tv,{season:3,number:3,summary:"later"}),undefined);
+  assert.deepEqual(synopsis(tv,{season:2,number:3,summary:"<p>OK</p>",url:"javascript:void(0)"}), {text:"OK",url:tv.fallback});
 });
 
 test("starting or hiding a part includes only finished earlier seasons and parts", () => {
@@ -103,7 +93,7 @@ test("starting or hiding a part includes only finished earlier seasons and parts
 test("an ending is available at completion, but not when revisiting an earlier episode", () => {
   const done = { ...active, status: "completed", last_watched_episode: 4 };
   assert.deepEqual(planRecap([done], done, 4, true)[0].paths, ["anime/story/season.json"]);
-  assert.deepEqual(planRecap([done], done, 1, true)[0].paths, ["anime/story/episode-1.json"]);
+  assert.deepEqual(planRecap([done], done, 1, true), []);
   assert.deepEqual(planRecap([previous], previous, 2, true), []);
 });
 
@@ -134,12 +124,12 @@ test("the reader rejects forged paths before retrieval and mismatched contents a
     const title = { ...active, recap_paths: [path] };
     await assert.rejects(readSection({ title, paths: [path] }, async name => {
       calls.push(name);
-      return record(active, 1);
+      return record(previous);
     }), /Outside the watched range/);
   }
   assert.deepEqual(calls, []);
-  const actual = record(active, 1);
+  const actual = record(previous);
   for (const mutation of [{ external_id: "other" }, { season_number: 3 }, { episode_number: 2 }, { beats: {} }]) {
-    assert.throws(() => verifyRecap(active, "anime/story/episode-1.json", { ...actual, ...mutation }));
+    assert.throws(() => verifyRecap(previous, "anime/before/season.json", { ...actual, ...mutation }));
   }
 });

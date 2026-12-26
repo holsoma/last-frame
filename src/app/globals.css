@@ -455,3 +455,50 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
  .progress-tools .muted {max-width:42%}
 }
 .part {scroll-margin-top:16px} .part.revealed {min-height:220px}
+/* Featured series, catalogue and last episode */
+.backdrop img.emily {object-position:65% 12%}
+.series-logo.emily {height:clamp(88px,7.5vw,126px);margin:8px 0 10px}
+.series-logo.emily img {width:min(100%, 32vw);max-height:175%}
+.series-logo.rookie img,.series-logo.ginny img {max-height:100%}
+.series-logo.ginny img {filter:brightness(2)}
+.archive-toggle {display:inline-flex;gap:10px;align-items:center;white-space:nowrap;font-weight:550;font-size:14px;color:#c8c8d0}
+.archive-toggle span {position:relative;display:block;width:33px;height:19px;border:1px solid #55555b;background:#323238;border-radius:12px}
+.archive-toggle span:after {content:"";position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;background:#dbdbdf;transition:transform .18s}
+.archive-toggle[aria-checked=true] span {background:#e9333e;border-color:#ff5b64}
+.archive-toggle[aria-checked=true] span:after {transform:translateX(14px);background:white}
+.archive-toggle:hover,.archive-toggle[aria-checked=true] {color:var(--ink)}
+.load-next {display:grid;justify-items:center;gap:12px;margin-top:34px}
+.episode-card,.episode-guide {margin-top:18px}
+.episode-card .part-head,.episode-guide.part-head {grid-template-columns:1fr auto;padding:18px 22px}
+.episode-guide.part-head {background:#21191e;border:1px solid #513137}
+.episode-guide.part-head:hover {border-color:#ff656c}
+.synopsis {padding:0 22px 20px;line-height:1.75;color:#dddde3}
+.synopsis p {max-width:84ch;white-space:pre-line;margin-bottom:12px}
+.synopsis small {display:block;color:var(--sub);margin-top:7px}
+.journal-link,.synopsis a {display:inline-flex;align-items:center;gap:4px;color:#ff878b;font-weight:550}
+.journal-link {margin:16px 0}
+.finish.button {font-size:14px;min-height:40px;padding-inline:13px}
+@media(max-width:1060px) {
+  .section-head {column-gap:13px}
+  .section-head .filters .select {font-size:0;padding:0;gap:0;height:37px;width:37px}
+  .section-head .filters .select svg:first-child {display:block;width:18px;height:18px}
+  .section-head .filters .select svg:last-of-type {display:none}
+  .series-logo.emily img {width:40vw}
+}
+@media(max-width:700px) {
+  .series-logo.emily {height:clamp(54px,14vw,85px);margin:8px 0}
+  .series-logo.emily img {width: min(86vw,430px);max-height:215%}
+  .collection:not(.separate) .section-head h2 {width:auto}
+  .archive-toggle {margin-left:auto;font-size:13px;gap:6px}
+  .collection:not(.separate) .section-head .media-tabs {margin-right:30%}
+  .collection:not(.separate) .section-head {display:grid;grid-template-columns:1fr auto}
+  .episode-guide.part-head,.episode-card .part-head {padding:14px}
+  .synopsis {padding:0 14px 16px}
+  .progress-tools .muted {display:none}
+  .finish.button {font-size:13px;padding-inline:10px}
+}
+@media(max-width:365px){
+  .archive-toggle {font-size:12px}
+  .section-head h2 {font-size:20px}
+  .episode-guide.part-head,.episode-card .part-head {grid-template-columns:1fr}
+}

@@ -3,7 +3,7 @@ import { readFileSync, statSync } from "node:fs";
 import test from "node:test";
 
 import { entryKey, indexSchema, stateSchema } from "../src/lib/recap/schema.ts";
-import { accessibleCount, eligiblePaths, finished } from "../src/lib/recap/filter.ts";
+import { eligiblePaths, finished } from "../src/lib/recap/filter.ts";
 import { verifyRecap } from "../src/lib/recap/assembler.ts";
 
 function json(path) {
@@ -60,29 +60,17 @@ test("each published recap matches its title, episode and path, with usable artw
       const record = verifyRecap(title, path, json("recaps/" + path));
       const expected = record.level === "movie"
         ? "movies/" + record.external_id + ".json"
-        : "anime/" + record.external_id + "/" + (record.level === "season"
-          ? "season.json" : "episode-" + record.episode_number + ".json");
+        : record.media_type + "/" + record.external_id + "/season.json";
       assert.equal(path, expected);
       record.stills?.forEach(checkPicture);
     }
   }
 });
 
-test("completed entries have endings and active seasons cover each published episode", () => {
+test("the published index contains completed seasons and films only as recap files", () => {
   for (const title of titles) {
-    const paths = new Set(title.recap_paths);
-    if (finished(title)) {
-      const ending = title.media_type === "movie"
-        ? "movies/" + title.external_id + ".json"
-        : "anime/" + title.external_id + "/season.json";
-      assert.ok(paths.has(ending), ending);
-    } else {
-      const count = accessibleCount(title);
-      assert.equal(paths.size, count, entryKey(title));
-      for (let episode = 1; episode <= count; episode++) {
-        const path = "anime/" + title.external_id + "/episode-" + episode + ".json";
-        assert.ok(paths.has(path), path);
-      }
-    }
+    if (!finished(title)) assert.deepEqual(title.recap_paths, []);
+    assert.ok(title.recap_paths.length <= 1);
+    assert.ok(title.recap_paths.every(path => !path.includes("/episode-")));
   }
 });

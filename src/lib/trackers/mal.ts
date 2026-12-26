@@ -38,6 +38,7 @@ const listSchema = z.object({
   data: z.array(z.object({
     node: z.object({
       id: z.number().int().positive(), title: z.string(),
+      media_type: z.string().nullish(),
       num_episodes: z.number().int().nonnegative().nullish(),
       start_date: z.string().nullish(),
       main_picture: z.object({ large: z.string().optional(), medium: z.string().optional() }).nullish()
@@ -63,6 +64,7 @@ function normalise({ node, list_status: list }: z.infer<typeof listSchema>["data
     media_type: "anime",
     external_id: String(node.id),
     title: node.title,
+    ...(node.media_type && { format: node.media_type.toLowerCase() }),
     season_number: 1,
     status: partial ? "watching" : statuses[list.status],
     last_watched_episode: watched,
@@ -93,7 +95,7 @@ export class MalAdapter implements TrackerAdapter {
     }
     const entries: TrackedEntry[] = [];
     const url = new URL("https://api.myanimelist.net/v2/users/@me/animelist");
-    url.searchParams.set("fields", "list_status,num_episodes,main_picture,start_date");
+    url.searchParams.set("fields", "list_status,num_episodes,main_picture,start_date,media_type");
     url.searchParams.set("limit", "1000");
     let offset = 0;
     while (true) {

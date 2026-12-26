@@ -1,0 +1,13 @@
+{
+  "profile": "https://myanimelist.net/animelist/holsoma",
+  "source": "https://myanimelist.net/animelist/holsoma/load.json?status=7&offset=0",
+  "scope": "Public entries with watched episodes, including films. Excludes plans, unstarted entries, Rx or Hentai titles and MAL IDs already in data/index.json.",
+  "entries": 596,
+  "excluded": {
+    "plannedOrUnstarted": 269,
+    "adult": 5,
+    "alreadyInIndex": 30
+  },
+  "archived": 292,
+  "movies": 36
+}

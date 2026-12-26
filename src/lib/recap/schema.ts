@@ -7,7 +7,7 @@ const picture = z.string().max(1024).refine(value =>
   /^https:\/\/[^\s]+$/.test(value) ||
   (/^\/?[\w.\/-]+$/.test(value) && !value.includes("..") && !value.startsWith("//")));
 const fields = {
-  media_type: z.enum(["anime", "movie"]),
+  media_type: z.enum(["anime", "tv", "movie"]),
   external_id: id,
   season_number: count,
   status: z.enum(["watching", "completed", "planned", "on_hold", "dropped"])
@@ -21,6 +21,10 @@ export const trackedEntrySchema = z.object({
   series_id: id.optional(),
   poster: picture.optional(),
   year: count.optional(),
+  format: text.optional(),
+  episode_url: z.url({ protocol: /^https$/ }).optional(),
+  tvmaze_id: z.number().int().positive().optional(),
+  imdb_id: z.string().regex(/^tt\d+$/).optional(),
   tmdb_id: z.number().int().positive().optional()
 });
 export type TrackedEntry = z.infer<typeof trackedEntrySchema>;
@@ -30,7 +34,7 @@ export const entryKey = (item: Pick<TrackedEntry, "media_type" | "external_id">)
 export const titleSchema = trackedEntrySchema.extend({
   episode_number: count,
   last_synced_hash: text,
-  recap_paths: z.array(z.string().regex(/^(anime|movies)\/(?:[\w-]+\/)*[\w-]+\.json$/)),
+  recap_paths: z.array(z.string().regex(/^(anime|tv|movies)\/(?:[\w-]+\/)*[\w-]+\.json$/)),
   series_title: text.optional(),
   backdrop: picture.optional(),
   genres: z.array(text).optional(),
@@ -54,12 +58,9 @@ export const recapSchema = z.strictObject({
   ...fields,
   episode_number: count,
   last_synced_hash: text,
-  level: z.enum(["episode", "season", "movie"]),
+  level: z.enum(["season", "movie"]),
   beats: beatsSchema,
-  rolling: beatsSchema.optional(),
   stills: z.array(picture).max(8).optional()
-}).refine(r => r.level === "episode"
-  ? r.media_type === "anime" && r.episode_number > 0 && r.status !== "planned"
-  : r.status === "completed" && r.episode_number === 0 && (r.level === "movie") === (r.media_type === "movie"),
+}).refine(r => r.status === "completed" && r.episode_number === 0 && (r.level === "movie") === (r.media_type === "movie"),
   "Recap type, progress or completion status is inconsistent");
 export type Recap = z.infer<typeof recapSchema>;

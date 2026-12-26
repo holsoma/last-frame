@@ -4,6 +4,20 @@ You can browse the published recaps without any accounts or keys. Configure only
 
 Run `npm ci` first. For local commands, copy [`.env.example`](.env.example) to `.env.local` and fill in the settings below. For scheduled runs, open **Settings → Secrets and variables → Actions** on your GitHub repository. Add each credential as a **repository secret** using the same name. Paste just the value, without surrounding quotes. Keep credentials out of Git, public build variables and watch list files.
 
+## Refresh a public catalogue
+
+Run only the steps for the services you use. Use your profile handle in place of `HANDLE`. Each import replaces that service’s archive, so review the changes before committing.
+
+```sh
+node scripts/archive-anime.mjs HANDLE
+node scripts/archive-queue.mjs HANDLE
+node scripts/catalogue-queue.mjs
+```
+
+The first command writes the MAL archive and source notes. The second fetches the public watched and queued pages into the ignored `.work/queue.json`. The third creates a smaller title index locally, removing action dates and merging duplicate anime films. No profile passwords are needed. Public endpoints can change. A CSV or JSON export is another way to add progress.
+
+Review [the show mappings](data/queue-series.json) for new shows. Each Queue URL can have a TVmaze ID, a stable series ID and the number of episodes in each broadcast season. Zero means the total is unknown. Netflix sometimes numbers seasons differently from the broadcaster. The imported Queue watch flag never completes a season. Use TVmaze season numbers to match the episode guide. Add dates and links to [the release list](data/releases.json) only when announced. Check the [source notes](sources/) before publishing a refreshed snapshot.
+
 ## MyAnimeList
 
 1. [Register an API client](https://myanimelist.net/apiconfig). Set its redirect URI to `http://localhost:8787/callback`. For a different loopback port, set the matching `MAL_REDIRECT_URI` in `.env.local`.
@@ -15,7 +29,7 @@ Run `npm ci` first. For local commands, copy [`.env.example`](.env.example) to `
 
 Locally, `MAL_REFRESH_TOKEN_FILE` can point to an unused absolute filename outside the repository in an existing private directory. Copy any replacement into `.env.local` before the next run. The command will not overwrite a previous token file.
 
-MAL often assigns separate IDs to split seasons. Group new parts in [`data/series.json`](data/series.json) with a common `series_id` and distinct season and part numbers before their first sync. [Jikan](https://docs.api.jikan.moe/) supplies episode synopses. [AniList](https://anilist.gitbook.io/anilist-apiv2-docs/docs/reference/query) can supply series identity, an exact airing date where available, or a completed season’s synopsis. A missing episode synopsis stays empty. Neither service requires a key here.
+MAL often assigns separate IDs to split seasons. Group new parts in [`data/series.json`](data/series.json) with a common `series_id` and distinct season and part numbers before their first sync. The reader links to the matching MAL episode. For completed seasons the sync can use [Jikan](https://docs.api.jikan.moe/) and [AniList](https://anilist.gitbook.io/anilist-apiv2-docs/docs/reference/query).
 
 ## Queue and TMDB
 
@@ -33,6 +47,17 @@ JSON accepts an array of the same records or an object with an `items` array. Yo
 
 > This product uses the TMDB API but is not endorsed or certified by TMDB.
 
+## TV seasons and film requests
+
+For a TV import include `media_type`, a TVmaze show ID, the season number and progress. A TMDB show ID is optional and allows the sync to prepare a full recap at completion.
+
+```csv
+media_type,title,tvmaze_id,season_number,last_watched_episode,total_episodes,status
+tv,Emily in Paris,41632,5,4,10,watching
+```
+
+For a film, use **Add to recap requests** on a watched title. Download `requests.json` from **Import & settings** and place it in `data/`. If you changed watch progress, also download `manual.json` and put it in `data/imports/`. Requests remain local until transferred. Alternatively, edit the request list directly. It is an array such as `["movie:512200", "anime:48561"]`. Keep the film’s own ID, including a `queue-` prefix where present. To generate a recap the film must be both requested and marked watched. Removing a request leaves an existing recap intact.
+
 ## Manual progress
 
 Edit `data/imports/manual.json` to supply or override records. For matching media types and IDs, manual records take priority over the proxy, export and MAL. Remove the override to follow the tracker again.
@@ -48,6 +73,6 @@ Edit `data/imports/manual.json` to supply or override records. For matching medi
 
 Set [`OPENAI_API_KEY`](https://platform.openai.com/api-keys) for [Codex](https://developers.openai.com/codex/noninteractive/). The workflow installs the CLI. For local generation, install it with `npm install -g @openai/codex` and run `npm run sync`. Generation sends the relevant story context to the model and can incur API charges.
 
-Optional Actions **variables** include `CODEX_MODEL` and `SYNC_MAX_TITLES`. The default cap is ten advancing titles per run, each potentially containing multiple episodes. Locally, `CODEX_RUNNER` can point to a trusted executable or Node script that reads one JSON request from standard input and writes JSON matching its `output_schema` to standard output. See [the runner](scripts/update-recaps.mjs).
+Optional Actions **variables** include `CODEX_MODEL` and `SYNC_MAX_TITLES`. The default cap is ten new ending recaps per run. Updating episode counts does not use the generation budget. Locally, `CODEX_RUNNER` can point to a trusted executable or Node script that reads one JSON request from standard input and writes JSON matching its `output_schema` to standard output. See [the runner](scripts/update-recaps.mjs).
 
 Run **Actions → Sync recaps → Run workflow** on `main` or wait for the daily 02:23 UTC run. The [workflow](.github/workflows/sync-recaps.yml) compares progress against `data/state.json` before requesting new metadata. Unchanged titles skip generation. The script validates generated recaps with Zod. The workflow tests and builds changed data, pushes it to `main` and triggers **CI and Pages**. Repository rules must allow the workflow to push for automatic publishing.
