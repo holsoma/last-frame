@@ -67,15 +67,17 @@ test("a partial season never loads an episode file or the season ending", async 
 test("only the last watched episode can be looked up, with no blind substitution", () => {
   const anime = {...active,external_id:"49918"};
   const ep = lastEpisode(anime);
-  assert.equal(ep.fallback,"https://myanimelist.net/anime/49918/_/episode/3");
-  assert.equal(ep.url,undefined);
+  assert.equal(ep.url,"https://api.tvmaze.com/shows/13615/episodebynumber?season=6&number=3");
+  assert.equal(ep.key,"49918-3");
   for (const i of [{...anime,last_watched_episode:0}, {...anime,status:"planned"}, {...anime,format:"movie"},movie("film",1)]) {
     assert.equal(lastEpisode(i), undefined);
   }
   const tv = lastEpisode({...active,media_type:"tv",tvmaze_id:41632});
   assert.equal(tv.url,"https://api.tvmaze.com/shows/41632/episodebynumber?season=2&number=3");
   assert.equal(synopsis(tv,{season:3,number:3,summary:"later"}),undefined);
-  assert.deepEqual(synopsis(tv,{season:2,number:3,summary:"<p>OK</p>",url:"javascript:void(0)"}), {text:"OK",url:tv.fallback});
+  const result=synopsis(tv,{season:2,number:3,summary:"<p>OK</p>",url:"javascript:void(0)"});
+  assert.equal(result.text,"OK");
+  assert.equal(result.source,undefined);
 });
 
 test("starting or hiding a part includes only finished earlier seasons and parts", () => {

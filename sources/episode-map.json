@@ -1,0 +1,19 @@
+{
+  "broadcast": {
+    "40": "https://www.tvmaze.com/shows/40/death-note",
+    "919": "https://www.tvmaze.com/shows/919/attack-on-titan",
+    "4201": "https://www.tvmaze.com/shows/4201/one-punch-man",
+    "4270": "https://www.tvmaze.com/shows/4270/overlord",
+    "13615": "https://www.tvmaze.com/shows/13615/my-hero-academia",
+    "40140": "https://www.tvmaze.com/shows/40140/the-rising-of-the-shield-hero",
+    "48450": "https://www.tvmaze.com/shows/48450/jujutsu-kaisen",
+    "48945": "https://www.tvmaze.com/shows/48945/cyberpunk-edgerunners",
+    "52279": "https://www.tvmaze.com/shows/52279/mushoku-tensei-jobless-reincarnation",
+    "63451": "https://www.tvmaze.com/shows/63451/chainsaw-man",
+    "64632": "https://www.tvmaze.com/shows/64632/solo-leveling",
+    "69956": "https://www.tvmaze.com/shows/69956/frieren-beyond-journeys-end",
+    "94500": "https://www.tvmaze.com/shows/94500/the-vermilion-mask"
+  },
+  "kitsu": "https://github.com/Fribb/anime-lists",
+  "method": "TVmaze broadcast numbers verified against the original part lengths. The 2023 Mushoku Tensei special has no regular episode number."
+}

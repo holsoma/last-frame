@@ -1,0 +1,1161 @@
+{
+  "30": {
+    "show": 1925,
+    "season": 1,
+    "offset": 0
+  },
+  "226": {
+    "show": 2061,
+    "season": 1,
+    "offset": 0
+  },
+  "245": {
+    "show": 12309,
+    "season": 1,
+    "offset": 0
+  },
+  "287": {
+    "show": 4318,
+    "season": 1,
+    "offset": 0
+  },
+  "339": {
+    "show": 1938,
+    "season": 1,
+    "offset": 0
+  },
+  "1210": {
+    "show": 6580,
+    "season": 1,
+    "offset": 0
+  },
+  "1698": {
+    "show": 6940,
+    "season": 1,
+    "offset": 0
+  },
+  "3002": {
+    "show": 12713,
+    "season": 1,
+    "offset": 0
+  },
+  "3455": {
+    "show": 5196,
+    "season": 1,
+    "offset": 0
+  },
+  "4224": {
+    "show": 7557,
+    "season": 1,
+    "offset": 0
+  },
+  "4477": {
+    "show": 6940,
+    "season": 2,
+    "offset": 0
+  },
+  "5114": {
+    "show": 2071,
+    "season": 1,
+    "offset": 0
+  },
+  "5690": {
+    "show": 6940,
+    "season": 3,
+    "offset": 0
+  },
+  "6547": {
+    "show": 4928,
+    "season": 1,
+    "offset": 0
+  },
+  "6880": {
+    "show": 8254,
+    "season": 1,
+    "offset": 0
+  },
+  "9253": {
+    "show": 2051,
+    "season": 1,
+    "offset": 0
+  },
+  "10271": {
+    "show": 12713,
+    "season": 2,
+    "offset": 0
+  },
+  "10278": {
+    "show": 26137,
+    "season": 1,
+    "offset": 0
+  },
+  "10620": {
+    "show": 14054,
+    "season": 1,
+    "offset": 0
+  },
+  "11061": {
+    "show": 1536,
+    "season": 1,
+    "offset": 0
+  },
+  "11757": {
+    "show": 2059,
+    "season": 1,
+    "offset": 0
+  },
+  "11771": {
+    "show": 6873,
+    "season": 1,
+    "offset": 0
+  },
+  "13663": {
+    "show": 5196,
+    "season": 3,
+    "offset": 0
+  },
+  "14227": {
+    "show": 5464,
+    "season": 1,
+    "offset": 0
+  },
+  "14355": {
+    "show": 16598,
+    "season": 1,
+    "offset": 0
+  },
+  "14719": {
+    "show": 8287,
+    "season": 1,
+    "offset": 0
+  },
+  "16592": {
+    "show": 5279,
+    "season": 1,
+    "offset": 0
+  },
+  "16894": {
+    "show": 6873,
+    "season": 2,
+    "offset": 0
+  },
+  "18897": {
+    "show": 13992,
+    "season": 1,
+    "offset": 0
+  },
+  "19815": {
+    "show": 5470,
+    "season": 1,
+    "offset": 0
+  },
+  "20507": {
+    "show": 4218,
+    "season": 1,
+    "offset": 0
+  },
+  "20583": {
+    "show": 5193,
+    "season": 1,
+    "offset": 0
+  },
+  "21877": {
+    "show": 37240,
+    "season": 1,
+    "offset": 0
+  },
+  "21881": {
+    "show": 2059,
+    "season": 2,
+    "offset": 0
+  },
+  "22199": {
+    "show": 2037,
+    "season": 1,
+    "offset": 0
+  },
+  "22297": {
+    "show": 1946,
+    "season": 1,
+    "offset": 0
+  },
+  "22319": {
+    "show": 1440,
+    "season": 1,
+    "offset": 0
+  },
+  "23273": {
+    "show": 6605,
+    "season": 1,
+    "offset": 0
+  },
+  "23277": {
+    "show": 1943,
+    "season": 1,
+    "offset": 0
+  },
+  "23755": {
+    "show": 8524,
+    "season": 1,
+    "offset": 0
+  },
+  "24415": {
+    "show": 6873,
+    "season": 3,
+    "offset": 0
+  },
+  "24833": {
+    "show": 4907,
+    "season": 1,
+    "offset": 0
+  },
+  "27787": {
+    "show": 13992,
+    "season": 2,
+    "offset": 0
+  },
+  "27899": {
+    "show": 1440,
+    "season": 2,
+    "offset": 0
+  },
+  "28171": {
+    "show": 5027,
+    "season": 1,
+    "offset": 0
+  },
+  "28223": {
+    "show": 1915,
+    "season": 1,
+    "offset": 0
+  },
+  "28891": {
+    "show": 5193,
+    "season": 2,
+    "offset": 0
+  },
+  "28979": {
+    "show": 5196,
+    "season": 4,
+    "offset": 0
+  },
+  "29786": {
+    "show": 5111,
+    "season": 1,
+    "offset": 0
+  },
+  "30503": {
+    "show": 4218,
+    "season": 2,
+    "offset": 0
+  },
+  "30544": {
+    "show": 5137,
+    "season": 1,
+    "offset": 0
+  },
+  "30654": {
+    "show": 4907,
+    "season": 2,
+    "offset": 0
+  },
+  "30727": {
+    "show": 1943,
+    "season": 2,
+    "offset": 0
+  },
+  "30831": {
+    "show": 10772,
+    "season": 1,
+    "offset": 0
+  },
+  "31240": {
+    "show": 14459,
+    "season": 1,
+    "offset": 0
+  },
+  "31737": {
+    "show": 5137,
+    "season": 2,
+    "offset": 0
+  },
+  "32182": {
+    "show": 18260,
+    "season": 1,
+    "offset": 0
+  },
+  "32615": {
+    "show": 22852,
+    "season": 1,
+    "offset": 0
+  },
+  "32686": {
+    "show": 20280,
+    "season": 1,
+    "offset": 0
+  },
+  "32827": {
+    "show": 13431,
+    "season": 1,
+    "offset": 0
+  },
+  "32901": {
+    "show": 25979,
+    "season": 1,
+    "offset": 0
+  },
+  "32935": {
+    "show": 5193,
+    "season": 3,
+    "offset": 0
+  },
+  "32937": {
+    "show": 10772,
+    "season": 2,
+    "offset": 0
+  },
+  "33255": {
+    "show": 18019,
+    "season": 1,
+    "offset": 0
+  },
+  "33352": {
+    "show": 34013,
+    "season": 1,
+    "offset": 0
+  },
+  "34262": {
+    "show": 26034,
+    "season": 1,
+    "offset": 0
+  },
+  "34443": [
+    {
+      "from": 1,
+      "show": 37673,
+      "season": 1,
+      "offset": 0
+    },
+    {
+      "from": 14,
+      "show": 37673,
+      "season": 2,
+      "offset": -13
+    }
+  ],
+  "34572": {
+    "show": 31396,
+    "season": 1,
+    "offset": 0
+  },
+  "34577": {
+    "show": 8524,
+    "season": 2,
+    "offset": 0
+  },
+  "34636": {
+    "show": 28710,
+    "season": 1,
+    "offset": 0
+  },
+  "34798": {
+    "show": 33900,
+    "season": 1,
+    "offset": 0
+  },
+  "34902": {
+    "show": 27601,
+    "season": 1,
+    "offset": 0
+  },
+  "34933": {
+    "show": 29096,
+    "season": 1,
+    "offset": 0
+  },
+  "35203": {
+    "show": 28512,
+    "season": 1,
+    "offset": 0
+  },
+  "35507": {
+    "show": 29180,
+    "season": 1,
+    "offset": 0
+  },
+  "35788": {
+    "show": 5027,
+    "season": 3,
+    "offset": 0
+  },
+  "35849": {
+    "show": 33921,
+    "season": 1,
+    "offset": 0
+  },
+  "36296": {
+    "show": 35216,
+    "season": 1,
+    "offset": 0
+  },
+  "36474": {
+    "show": 2059,
+    "season": 3,
+    "offset": 0
+  },
+  "36475": {
+    "show": 34886,
+    "season": 1,
+    "offset": 0
+  },
+  "36511": {
+    "show": 1440,
+    "season": 3,
+    "offset": 0
+  },
+  "36882": {
+    "show": 42647,
+    "season": 1,
+    "offset": 0
+  },
+  "36903": {
+    "show": 41533,
+    "season": 1,
+    "offset": 0
+  },
+  "36943": {
+    "show": 35311,
+    "season": 1,
+    "offset": 0
+  },
+  "36949": {
+    "show": 5027,
+    "season": 3,
+    "offset": 12
+  },
+  "37086": {
+    "show": 29096,
+    "season": 2,
+    "offset": 0
+  },
+  "37105": {
+    "show": 37215,
+    "season": 1,
+    "offset": 0
+  },
+  "37141": {
+    "show": 36915,
+    "season": 1,
+    "offset": 0
+  },
+  "37430": {
+    "show": 38390,
+    "season": 1,
+    "offset": 0
+  },
+  "37435": {
+    "show": 39824,
+    "season": 1,
+    "offset": 0
+  },
+  "37450": {
+    "show": 38180,
+    "season": 1,
+    "offset": 0
+  },
+  "37510": {
+    "show": 18260,
+    "season": 2,
+    "offset": 0
+  },
+  "37517": {
+    "show": 36827,
+    "season": 1,
+    "offset": 0
+  },
+  "37779": {
+    "show": 40147,
+    "season": 1,
+    "offset": 0
+  },
+  "37799": {
+    "show": 1440,
+    "season": 4,
+    "offset": 0
+  },
+  "37994": {
+    "show": 13431,
+    "season": 2,
+    "offset": 0
+  },
+  "37999": {
+    "show": 40143,
+    "season": 1,
+    "offset": 0
+  },
+  "38000": {
+    "show": 41469,
+    "season": 1,
+    "offset": 0
+  },
+  "38080": {
+    "show": 41463,
+    "season": 1,
+    "offset": 0
+  },
+  "38101": {
+    "show": 39717,
+    "season": 1,
+    "offset": 0
+  },
+  "38397": {
+    "show": 41466,
+    "season": 1,
+    "offset": 0
+  },
+  "38422": {
+    "show": 37240,
+    "season": 1,
+    "offset": 12
+  },
+  "38472": {
+    "show": 41447,
+    "season": 1,
+    "offset": 0
+  },
+  "38659": {
+    "show": 43934,
+    "season": 1,
+    "offset": 0
+  },
+  "38680": {
+    "show": 41472,
+    "season": 1,
+    "offset": 0
+  },
+  "38691": {
+    "show": 42372,
+    "season": 1,
+    "offset": 0
+  },
+  "38790": {
+    "show": 45557,
+    "season": 1,
+    "offset": 0
+  },
+  "38883": {
+    "show": 5193,
+    "season": 4,
+    "offset": 0
+  },
+  "38889": {
+    "show": 41463,
+    "season": 2,
+    "offset": 0
+  },
+  "39026": {
+    "show": 42420,
+    "season": 1,
+    "offset": 0
+  },
+  "39195": {
+    "show": 43426,
+    "season": 1,
+    "offset": 0
+  },
+  "39551": {
+    "show": 38390,
+    "season": 2,
+    "offset": 0
+  },
+  "39555": {
+    "show": 37673,
+    "season": 3,
+    "offset": 0
+  },
+  "39570": {
+    "show": 37240,
+    "season": 2,
+    "offset": 0
+  },
+  "39587": {
+    "show": 14459,
+    "season": 2,
+    "offset": 0
+  },
+  "39597": {
+    "show": 2059,
+    "season": 4,
+    "offset": 0
+  },
+  "39617": {
+    "show": 40147,
+    "season": 2,
+    "offset": 0
+  },
+  "39701": {
+    "show": 8524,
+    "season": 3,
+    "offset": 0
+  },
+  "39783": {
+    "show": 39717,
+    "season": 2,
+    "offset": 0
+  },
+  "39940": {
+    "show": 5027,
+    "season": 4,
+    "offset": 0
+  },
+  "39988": {
+    "show": 41447,
+    "season": 2,
+    "offset": 0
+  },
+  "40010": {
+    "show": 45787,
+    "season": 1,
+    "offset": 0
+  },
+  "40046": {
+    "show": 45399,
+    "season": 1,
+    "offset": 0
+  },
+  "40052": {
+    "show": 47736,
+    "season": 1,
+    "offset": 0
+  },
+  "40221": {
+    "show": 46815,
+    "season": 1,
+    "offset": 0
+  },
+  "40269": {
+    "show": 41533,
+    "season": 1,
+    "offset": 12
+  },
+  "40295": {
+    "show": 46092,
+    "season": 1,
+    "offset": 0
+  },
+  "40392": {
+    "show": 45591,
+    "season": 1,
+    "offset": 0
+  },
+  "40417": {
+    "show": 41472,
+    "season": 2,
+    "offset": 0
+  },
+  "40496": {
+    "show": 48859,
+    "season": 1,
+    "offset": 0
+  },
+  "40507": {
+    "show": 42647,
+    "season": 2,
+    "offset": 0
+  },
+  "40540": {
+    "show": 2059,
+    "season": 4,
+    "offset": 12
+  },
+  "40586": {
+    "show": 54310,
+    "season": 1,
+    "offset": 0
+  },
+  "40591": {
+    "show": 40143,
+    "season": 2,
+    "offset": 0
+  },
+  "40594": {
+    "show": 52811,
+    "season": 1,
+    "offset": 0
+  },
+  "40623": {
+    "show": 48870,
+    "season": 1,
+    "offset": 0
+  },
+  "40750": {
+    "show": 52532,
+    "season": 1,
+    "offset": 0
+  },
+  "40776": {
+    "show": 5193,
+    "season": 4,
+    "offset": 13
+  },
+  "40834": {
+    "show": 56084,
+    "season": 1,
+    "offset": 0
+  },
+  "40839": {
+    "show": 47470,
+    "season": 1,
+    "offset": 0
+  },
+  "40852": {
+    "show": 42372,
+    "season": 2,
+    "offset": 0
+  },
+  "40902": {
+    "show": 5027,
+    "season": 5,
+    "offset": 0
+  },
+  "41120": {
+    "show": 46859,
+    "season": 1,
+    "offset": 0
+  },
+  "41353": {
+    "show": 48474,
+    "season": 1,
+    "offset": 0
+  },
+  "41487": {
+    "show": 38390,
+    "season": 2,
+    "offset": 12
+  },
+  "41488": {
+    "show": 54338,
+    "season": 1,
+    "offset": 0
+  },
+  "41946": {
+    "show": 57060,
+    "season": 1,
+    "offset": 0
+  },
+  "42897": {
+    "show": 52001,
+    "season": 1,
+    "offset": 0
+  },
+  "42940": {
+    "show": 57991,
+    "season": 1,
+    "offset": 0
+  },
+  "43299": {
+    "show": 52491,
+    "season": 1,
+    "offset": 0
+  },
+  "43439": {
+    "show": 53998,
+    "season": 1,
+    "offset": 0
+  },
+  "43608": {
+    "show": 40143,
+    "season": 3,
+    "offset": 0
+  },
+  "43690": {
+    "show": 51543,
+    "season": 1,
+    "offset": 0
+  },
+  "43692": {
+    "show": 53872,
+    "season": 1,
+    "offset": 0
+  },
+  "43969": {
+    "show": 54901,
+    "season": 1,
+    "offset": 0
+  },
+  "44942": {
+    "show": 54353,
+    "season": 1,
+    "offset": 0
+  },
+  "46095": {
+    "show": 53853,
+    "season": 1,
+    "offset": 0
+  },
+  "46102": {
+    "show": 53962,
+    "season": 1,
+    "offset": 0
+  },
+  "46352": {
+    "show": 57760,
+    "season": 1,
+    "offset": 0
+  },
+  "47778": {
+    "show": 41469,
+    "season": 2,
+    "offset": 7
+  },
+  "47790": {
+    "show": 57759,
+    "season": 1,
+    "offset": 0
+  },
+  "48316": {
+    "show": 63236,
+    "season": 1,
+    "offset": 0
+  },
+  "48633": {
+    "show": 69083,
+    "season": 1,
+    "offset": 0
+  },
+  "48707": {
+    "show": 53872,
+    "season": 1,
+    "offset": 5
+  },
+  "48736": {
+    "show": 59412,
+    "season": 1,
+    "offset": 0
+  },
+  "48849": {
+    "show": 55347,
+    "season": 1,
+    "offset": 0
+  },
+  "48926": {
+    "show": 56939,
+    "season": 1,
+    "offset": 0
+  },
+  "49220": {
+    "show": 62482,
+    "season": 1,
+    "offset": 0
+  },
+  "49438": {
+    "show": 62784,
+    "season": 1,
+    "offset": 0
+  },
+  "49470": {
+    "show": 62749,
+    "season": 1,
+    "offset": 0
+  },
+  "49596": {
+    "show": 60383,
+    "season": 1,
+    "offset": 0
+  },
+  "49618": {
+    "show": 54353,
+    "season": 2,
+    "offset": 0
+  },
+  "49782": {
+    "show": 53998,
+    "season": 2,
+    "offset": 0
+  },
+  "49818": {
+    "show": 70766,
+    "season": 1,
+    "offset": 0
+  },
+  "50172": {
+    "show": 18260,
+    "season": 3,
+    "offset": 0
+  },
+  "50339": {
+    "show": 63383,
+    "season": 1,
+    "offset": 0
+  },
+  "50631": {
+    "show": 56939,
+    "season": 2,
+    "offset": 0
+  },
+  "50709": {
+    "show": 62715,
+    "season": 1,
+    "offset": 0
+  },
+  "51019": {
+    "show": 41469,
+    "season": 3,
+    "offset": 0
+  },
+  "51096": {
+    "show": 29180,
+    "season": 2,
+    "offset": 0
+  },
+  "51318": {
+    "show": 57991,
+    "season": 2,
+    "offset": 0
+  },
+  "51369": {
+    "show": 41533,
+    "season": 2,
+    "offset": 0
+  },
+  "51764": {
+    "show": 68712,
+    "season": 1,
+    "offset": 0
+  },
+  "52034": {
+    "show": 67635,
+    "season": 1,
+    "offset": 0
+  },
+  "52211": {
+    "show": 67396,
+    "season": 1,
+    "offset": 0
+  },
+  "52215": {
+    "show": 79152,
+    "season": 1,
+    "offset": 0
+  },
+  "52347": {
+    "show": 69007,
+    "season": 1,
+    "offset": 0
+  },
+  "52481": {
+    "show": 77834,
+    "season": 1,
+    "offset": 0
+  },
+  "52588": {
+    "show": 73362,
+    "season": 1,
+    "offset": 0
+  },
+  "52635": {
+    "show": 46815,
+    "season": 2,
+    "offset": 0
+  },
+  "52741": {
+    "show": 66130,
+    "season": 1,
+    "offset": 0
+  },
+  "52830": {
+    "show": 67155,
+    "season": 1,
+    "offset": 0
+  },
+  "53065": {
+    "show": 59412,
+    "season": 2,
+    "offset": 0
+  },
+  "53148": {
+    "show": 53872,
+    "season": 2,
+    "offset": 0
+  },
+  "53407": {
+    "show": 74914,
+    "season": 1,
+    "offset": 0
+  },
+  "53411": {
+    "show": 65719,
+    "season": 1,
+    "offset": 0
+  },
+  "53446": {
+    "show": 65895,
+    "season": 1,
+    "offset": 0
+  },
+  "54112": {
+    "show": 69000,
+    "season": 1,
+    "offset": 0
+  },
+  "54595": {
+    "show": 63236,
+    "season": 2,
+    "offset": 0
+  },
+  "54744": {
+    "show": 77537,
+    "season": 1,
+    "offset": 0
+  },
+  "54790": {
+    "show": 67638,
+    "season": 1,
+    "offset": 0
+  },
+  "54856": {
+    "show": 69609,
+    "season": 1,
+    "offset": 0
+  },
+  "55791": {
+    "show": 67635,
+    "season": 2,
+    "offset": 0
+  },
+  "55911": {
+    "show": 74620,
+    "season": 1,
+    "offset": 0
+  },
+  "56038": {
+    "show": 70005,
+    "season": 1,
+    "offset": 0
+  },
+  "57181": {
+    "show": 75572,
+    "season": 1,
+    "offset": 0
+  },
+  "57334": {
+    "show": 73023,
+    "season": 1,
+    "offset": 0
+  },
+  "57524": {
+    "show": 77850,
+    "season": 1,
+    "offset": 0
+  },
+  "57796": {
+    "show": 79305,
+    "season": 1,
+    "offset": 0
+  },
+  "58080": {
+    "show": 75288,
+    "season": 1,
+    "offset": 0
+  },
+  "58502": {
+    "show": 81297,
+    "season": 1,
+    "offset": 0
+  },
+  "58572": {
+    "show": 69007,
+    "season": 2,
+    "offset": 0
+  },
+  "58600": {
+    "show": 81214,
+    "season": 1,
+    "offset": 0
+  },
+  "58811": {
+    "show": 77259,
+    "season": 1,
+    "offset": 0
+  },
+  "58833": {
+    "show": 83459,
+    "season": 1,
+    "offset": 0
+  },
+  "58913": {
+    "show": 81130,
+    "season": 1,
+    "offset": 0
+  },
+  "58939": {
+    "show": 77383,
+    "season": 1,
+    "offset": 0
+  },
+  "59047": {
+    "show": 89110,
+    "season": 1,
+    "offset": 0
+  },
+  "59062": {
+    "show": 81834,
+    "season": 1,
+    "offset": 0
+  },
+  "59177": {
+    "show": 73362,
+    "season": 2,
+    "offset": 0
+  },
+  "59361": {
+    "show": 80619,
+    "season": 1,
+    "offset": 0
+  },
+  "59457": {
+    "show": 82764,
+    "season": 1,
+    "offset": 0
+  },
+  "59711": {
+    "show": 82637,
+    "season": 1,
+    "offset": 0
+  },
+  "59986": {
+    "show": 37215,
+    "season": 2,
+    "offset": 0
+  },
+  "59989": {
+    "show": 46815,
+    "season": 2,
+    "offset": 13
+  },
+  "60146": {
+    "show": 80303,
+    "season": 1,
+    "offset": 0
+  },
+  "60285": {
+    "show": 77383,
+    "season": 1,
+    "offset": 11
+  },
+  "60489": {
+    "show": 81377,
+    "season": 1,
+    "offset": 0
+  },
+  "60543": {
+    "show": 73023,
+    "season": 2,
+    "offset": 0
+  },
+  "62927": {
+    "show": 90648,
+    "season": 1,
+    "offset": 0
+  }
+}

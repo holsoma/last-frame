@@ -110,7 +110,7 @@ export function Settings({journal}:{journal:Journal}){
         <a href="https://github.com/holsoma/last-frame/generate" target="_blank" rel="noreferrer">Use this template <ArrowUpRight/></a>
         <a href="https://github.com/holsoma/last-frame/blob/main/SETUP.md" rel="noreferrer" target="_blank">Sync setup <ArrowUpRight/></a>
       </div>
-      <p>Anime episode details from MyAnimeList. Episode stills and data from <a href="https://www.tvmaze.com/api#licensing">TVmaze</a> and official series sites. Artwork via MetaHub and TMDB.</p>
+      <p>Anime episode details from Kitsu and MyAnimeList via Jikan. Episode stills and data from <a href="https://www.tvmaze.com/api#licensing">TVmaze</a> and official series sites. Artwork via MetaHub and TMDB.</p>
       <a href="https://www.themoviedb.org/" className="mt-6"><img alt="TMDB" width="108" height="14" src={asset("tmdb.svg")}/></a>
       <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
     </div>

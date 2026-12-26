@@ -69,7 +69,7 @@ async function reset() {
   const paths = [
     "data/profile.json", "data/index.json", "data/state.json", "data/recaps",
     "sources/personal.json", "sources/vermilion.json", "sources/archive-anime.json", "sources/archive-queue.json",
-    "sources/films.json", "data/archive-anime.json", "data/archive-queue.json", "data/requests.json",
+    "sources/films.json", "data/queue-progress.json", "data/archive-anime.json", "data/archive-queue.json", "data/requests.json",
     ...imports.filter(item => !item.isDirectory() && /\.(json|csv)$/i.test(item.name) &&
       !/^example\./i.test(item.name)).map(item => "data/imports/" + item.name)
   ];
@@ -87,6 +87,7 @@ async function reset() {
     "data/index.json": { titles: [] },
     "data/state.json": { entries: {} },
     "data/imports/manual.json": [],
+    "data/queue-progress.json": {},
     "data/archive-anime.json": [],
     "data/archive-queue.json": [],
     "data/requests.json": [],

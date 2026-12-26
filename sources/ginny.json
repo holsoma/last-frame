@@ -1,0 +1,87 @@
+{
+  "show": "https://www.tvmaze.com/shows/47549/ginny-georgia",
+  "credit": "Ginny & Georgia, Netflix. Episode stills via TVmaze. Artwork belongs to its respective rights holders.",
+  "attribution": "https://www.tvmaze.com/api#licensing",
+  "seasons": {
+    "1": {
+      "guides": [
+        "https://www.netflix.com/tudum/articles/ginny-%26-georgia-season-1-ending-explained"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/2009210/ginny-georgia-1x01-pilot",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/297/744580.jpg",
+          "path": "/stills/ginny/s1-1.webp"
+        },
+        {
+          "episode": 6,
+          "page": "https://www.tvmaze.com/episodes/2033357/ginny-georgia-1x06-im-triggered",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/297/744585.jpg",
+          "path": "/stills/ginny/s1-2.webp"
+        },
+        {
+          "episode": 10,
+          "page": "https://www.tvmaze.com/episodes/2033361/ginny-georgia-1x10-the-worst-betrayal-since-jordyn-and-kylie",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/297/744589.jpg",
+          "path": "/stills/ginny/s1-3.webp"
+        }
+      ]
+    },
+    "2": {
+      "guides": [
+        "https://www.netflix.com/tudum/articles/ginny-and-georgia-season-2-ending-explained",
+        "https://readysteadycut.com/2023/01/05/ginny-and-georgia-season-2-episode-3-recap/",
+        "https://www.thereviewgeek.com/ginnygeorgia-s2e9review/"
+      ],
+      "images": [
+        {
+          "episode": 3,
+          "page": "https://www.tvmaze.com/episodes/2427179/ginny-georgia-2x03-what-are-you-playing-at-little-girl",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099017.jpg",
+          "path": "/stills/ginny/s2-1.webp"
+        },
+        {
+          "episode": 8,
+          "page": "https://www.tvmaze.com/episodes/2427184/ginny-georgia-2x08-hark-darkness-descends",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099022.jpg",
+          "path": "/stills/ginny/s2-2.webp"
+        },
+        {
+          "episode": 10,
+          "page": "https://www.tvmaze.com/episodes/2427186/ginny-georgia-2x10-im-no-cinderella",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099024.jpg",
+          "path": "/stills/ginny/s2-3.webp"
+        }
+      ]
+    },
+    "3": {
+      "guides": [
+        "https://www.netflix.com/tudum/articles/ginny-and-georgia-season-3-ending-explained",
+        "https://www.netflix.com/tudum/articles/ginny-and-georgia-season-3-mental-health",
+        "https://www.usmagazine.com/entertainment/news/ginny-and-georgia-recap-ginny-gets-abortion-georgia-lies-about-pregnancy/",
+        "https://time.com/7291122/ginny-and-georgia-season-3-ending-explained/"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/3128979/ginny-georgia-3x01-this-wouldnt-even-be-a-podcast",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/572/1430793.jpg",
+          "path": "/stills/ginny/s3-1.webp"
+        },
+        {
+          "episode": 7,
+          "page": "https://www.tvmaze.com/episodes/3128985/ginny-georgia-3x07-thats-wild",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/572/1430799.jpg",
+          "path": "/stills/ginny/s3-2.webp"
+        },
+        {
+          "episode": 10,
+          "page": "https://www.tvmaze.com/episodes/3128988/ginny-georgia-3x10-monsters",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/572/1430802.jpg",
+          "path": "/stills/ginny/s3-3.webp"
+        }
+      ]
+    }
+  }
+}

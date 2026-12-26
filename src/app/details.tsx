@@ -5,7 +5,7 @@ import { entryKey, type Beats, type Title } from "@/lib/recap/schema";
 import { accessibleCount, compareEntries, groupKey, finished, isFilm } from "@/lib/recap/filter";
 import { planRecap, readSection, type Section } from "@/lib/recap/assembler";
 import type { Journal } from "./use-library";
-import { lastEpisode, synopsis } from "@/lib/recap/episode";
+import { lastEpisode, resolveEpisode, type Summary } from "@/lib/recap/episode";
 import { Bookmark } from "./controls";
 
 function WatchCount({entry,journal}:{entry:Title;journal:Journal}){
@@ -29,9 +29,9 @@ function WatchCount({entry,journal}:{entry:Title;journal:Journal}){
 
 function BeatList({beats,images}:{beats:Beats;images:string[]}){
   return <div className="story">
-    <h4>Where Things Left Off</h4>
+    <h4>Where things left off</h4>
     <p>{beats.where_things_left_off}</p>
-    <h4>Key Events &amp; Twists</h4>
+    <h4>Key moments</h4>
     <div className={"events "+(images.length===1?"single":"")}>
       {images.length===1 && <img src={asset(images[0])} alt=""/>}
       {beats.key_events_and_twists.map((line,i)=><figure key={i}>
@@ -40,8 +40,8 @@ function BeatList({beats,images}:{beats:Beats;images:string[]}){
       </figure>)}
     </div>
     <div className="grid gap-5 md:grid-cols-2">
-      <div><h4>Active Characters/Threads</h4>{beats.active_characters_threads.map((line,i)=><p key={i}>{line}</p>)}</div>
-      <div><h4>Things to Remember</h4>{beats.things_to_remember.map((line,i)=><p key={i}>{line}</p>)}</div>
+      <div><h4>Who to remember</h4>{beats.active_characters_threads.map((line,i)=><p key={i}>{line}</p>)}</div>
+      <div><h4>What to remember</h4>{beats.things_to_remember.map((line,i)=><p key={i}>{line}</p>)}</div>
     </div>
   </div>;
 }
@@ -88,44 +88,44 @@ function Panel({section,defaultOpen}:{section:Section;defaultOpen:boolean}){
       </span>
       <span className="part-title">
         <strong>{name}</strong>
-        <small>{title.year && title.year+" · "}Full spoilers</small>
+        <small>{title.media_type==="tv"?title.last_watched_episode+" episodes · ":title.year && title.year+" · "}Full spoilers</small>
       </span>
       <span className="button secondary reveal">{open?<EyeSlash/>:<Eye/>}{open?"Hide recap":"Reveal recap"}</span>
     </button>
     {open && <Story section={section}/>}
   </article>;
 }
+let noteIndex:Promise<string[]>|undefined;
+async function readNote(key:string){
+  if(!/^[1-9]\d*-[1-9]\d*$/.test(key))return;
+  noteIndex??=fetch(asset("recaps/notes.json")).then(async r=>{
+    if(!r.ok)throw Error();
+    return r.json() as Promise<string[]>;
+  }).catch(()=>{noteIndex=undefined;return [];});
+  if(!(await noteIndex).includes(key))return;
+  const result=await fetch(asset("recaps/notes/"+key+".json"));
+  if(result.ok)return result.json();
+}
+
 function EpisodeCard({active}:{active:Title}){
   const [open,setOpen]=useState(false);
-  const [data,setData]=useState<ReturnType<typeof synopsis>>();
+  const [data,setData]=useState<Summary>();
   const [failed,setFailed]=useState(false);
+  const [broken,setBroken]=useState(false);
+  const [version,setVersion]=useState(0);
   const episode=lastEpisode(active);
   const source=JSON.stringify(episode);
   useEffect(()=>{
-    if(!open || !source)return;
+    if(!open||!source)return;
     const controller=new AbortController();
-    const request=JSON.parse(source);
-    fetch(request.url,{signal:AbortSignal.any([controller.signal,AbortSignal.timeout(12000)])})
-      .then(async res=>{
-        if(!res.ok)throw Error();
-        const result=synopsis(request,await res.json());
-        if(!result)throw Error();
-        if(!controller.signal.aborted)setData(result);
-      }).catch(()=>{if(!controller.signal.aborted)setFailed(true);});
+    resolveEpisode(JSON.parse(source),controller.signal,readNote).then(result=>{
+      if(controller.signal.aborted)return;
+      if(result?.text)setData(result);
+      else setFailed(true);
+    }).catch(()=>{if(!controller.signal.aborted)setFailed(true);});
     return ()=>controller.abort();
-  },[source,open]);
-  if(!episode){
-    if(!active.last_watched_episode)return null;
-    if(!active.episode_url || active.episode_number!==active.last_watched_episode)return <p className="note">No episode guide is linked. Add the TVmaze show ID in Import &amp; settings.</p>;
-    return <a className="part part-head episode-guide" target="_blank" rel="noreferrer" href={active.episode_url}>
-      <span className="part-title"><strong>Last watched · Episode {active.last_watched_episode}</strong><small>Spoilers for this episode</small></span>
-      <span className="button secondary reveal">Episode guide <ArrowUpRight/></span>
-    </a>;
-  }
-  if(episode.provider==="MyAnimeList")return <a className="part part-head episode-guide" target="_blank" rel="noreferrer" href={episode.fallback}>
-    <span className="part-title"><strong>Last watched · Episode {episode.number}</strong><small>Spoilers · Opens on MyAnimeList</small></span>
-    <span className="button secondary reveal">Episode guide <ArrowUpRight/></span>
-  </a>;
+  },[open,source,version]);
+  if(!episode)return null;
   return <article className="part episode-card">
     <button className="part-head" onClick={()=>{setOpen(!open);setFailed(false);}} aria-expanded={open}>
       <span className="part-title"><strong>Last watched · Episode {episode.number}</strong>
@@ -133,9 +133,15 @@ function EpisodeCard({active}:{active:Title}){
       <span className="button secondary reveal">{open?<EyeSlash/>:<Eye/>}{open?"Hide synopsis":"Show synopsis"}</span>
     </button>
     {open&&<div className="synopsis">
-      <p role="status">{data?.text || (failed||data?"No synopsis was available here. Try the episode guide.":"Loading synopsis…")}</p>
-      <a rel="noreferrer" target="_blank" href={data?.url??episode.fallback}>{episode.provider} episode guide <ArrowUpRight/></a>
-      {!!data?.text && <small>Text from TVmaze · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></small>}
+      {data?.image&&!broken&&<img src={data.image} alt="" referrerPolicy="no-referrer" onError={()=>setBroken(true)}/>}
+      <div>
+        {data?.title&&<h3>{data.title}</h3>}
+        {failed?<p role="status">There’s no verified synopsis for this episode yet.
+          {finished(active)&&!!active.recap_paths.length&&" The season recap below covers the ending."}
+          {" "}<button className="underline" onClick={()=>{setFailed(false);setVersion(version+1);}}>Try again</button>
+        </p>:<p role="status">{data?.text??"Loading synopsis…"}</p>}
+        {data&&<small>{data.provider}{data.provider==="TVmaze"&&<> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></>}</small>}
+      </div>
     </div>}
   </article>;
 }
@@ -143,23 +149,16 @@ function Reader({active,journal,startOpen,work}:{active:Title;journal:Journal;st
   const movie=isFilm(active);
   const key=entryKey(active);
   const plan=planRecap(journal.titles,active,accessibleCount(active),true);
-  const guides=[...work.guides??[],...work.guide?[work.guide]:[]];
   const unknown=work.seen && !work.watched && !work.parts.some(p=>journal.affected.some(i=>entryKey(i)===entryKey(p)));
-  const availableGuides=guides.filter(g=>g.season===active.season_number ? finished(active)||unknown :
-    g.season===active.season_number-1 && work.parts.some(p=>p.season_number===g.season && finished(p)));
   const request=journal.changes.requests.includes(key);
   const noRecap=!active.recap_paths.length;
   return <>
     {!movie&&!active.last_watched_episode&&<p className="note">{unknown?
       "Queue marks this series as watched without an episode number. Choose the last episode you finished for its synopsis.":
       "Set the number of episodes you’ve finished to see your last episode’s synopsis."}</p>}
-    {availableGuides.map(guide=><a key={guide.season} className="part part-head episode-guide" href={guide.url} rel="noreferrer" target="_blank">
-      <span className="part-title"><strong>Season {guide.season} recap</strong><small>Full spoilers · Opens on {guide.provider}</small></span>
-      <span className="button secondary reveal">Read recap <ArrowUpRight/></span>
-    </a>)}
     {!movie && <EpisodeCard active={active}/>}
     {!!plan.length&&<p className="warning"><EyeSlash/> Recaps include the ending. Reveal only the parts you’ve finished.</p>}
-    {plan.map((section,i)=><Panel key={entryKey(section.title)} section={section} defaultOpen={startOpen&&i===plan.length-1}/>)}
+    {plan.toReversed().map((section,i)=><Panel key={entryKey(section.title)} section={section} defaultOpen={startOpen&&i===0}/>)}
     {movie&&noRecap&&<div className="note">
       {finished(active)?<>
         <p>{request?"Saved in your local request list. Download requests.json from Import & settings.":"Film recaps are available on request."}</p>
@@ -178,13 +177,15 @@ export function Details({journal,work,startOpen}:{journal:Journal;work:Work;star
   const [choice,setChoice]=useState(entryKey(work.active));
   const parts=journal.titles.filter(t=>groupKey(t)===groupKey(work.active)).sort(compareEntries);
   const active=parts.find(t=>entryKey(t)===choice)??work.active;
-  const picture=active.backdrop??active.poster;
+  const picture=active.backdrop??active.poster?.replace(/\/r\/\d+x\d+\//,"/").split("?s=")[0];
   const focus=journal.works.find(w=>w.parts.some(p=>entryKey(p)===choice))??work;
   const release=focus.upcoming??focus.recent;
   const label=movie?active.title:work.name;
   return <>
     <div className="detail-intro">
-      <div className="backdrop">{picture && <img src={asset(picture)} alt=""/>}</div>
+      <div className="backdrop">{picture && <img src={asset(picture)} alt="" onError={e=>{
+        if(active.poster && !e.currentTarget.src.endsWith(active.poster))e.currentTarget.src=asset(active.poster);
+      }}/>}</div>
       <div className="wrap">
         <a className="back" href="#home"><ArrowLeft weight="bold"/>Library</a>
         <h1>{label}</h1>

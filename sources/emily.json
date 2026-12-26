@@ -1,0 +1,80 @@
+{
+  "plot": "https://www.netflix.com/tudum/articles/emily-in-paris-full-recap-five-seasons",
+  "season5": "https://www.netflix.com/tudum/articles/emily-in-paris-season-5-ending-explained-recap",
+  "credit": "Emily in Paris, Netflix. Episode stills via TVmaze.",
+  "/stills/emily/s1-1.webp": {
+    "episode": 1,
+    "page": "https://www.tvmaze.com/episodes/1922969/emily-in-paris-1x01-emily-in-paris",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/276/690387.jpg"
+  },
+  "/stills/emily/s1-2.webp": {
+    "episode": 4,
+    "page": "https://www.tvmaze.com/episodes/1922972/emily-in-paris-1x04-a-kiss-is-just-a-kiss",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/276/690390.jpg"
+  },
+  "/stills/emily/s1-3.webp": {
+    "episode": 10,
+    "page": "https://www.tvmaze.com/episodes/1933303/emily-in-paris-1x10-cancel-couture",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/276/690396.jpg"
+  },
+  "/stills/emily/s2-1.webp": {
+    "episode": 3,
+    "page": "https://www.tvmaze.com/episodes/2188235/emily-in-paris-2x03-bon-anniversaire",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/385/964056.jpg"
+  },
+  "/stills/emily/s2-2.webp": {
+    "episode": 7,
+    "page": "https://www.tvmaze.com/episodes/2188239/emily-in-paris-2x07-the-cook-the-thief-her-ghost-and-his-lover",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/385/964060.jpg"
+  },
+  "/stills/emily/s2-3.webp": {
+    "episode": 10,
+    "page": "https://www.tvmaze.com/episodes/2188242/emily-in-paris-2x10-french-revolution",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/385/964063.jpg"
+  },
+  "/stills/emily/s3-1.webp": {
+    "episode": 1,
+    "page": "https://www.tvmaze.com/episodes/2399653/emily-in-paris-3x01-i-have-two-lovers",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/436/1090464.jpg"
+  },
+  "/stills/emily/s3-2.webp": {
+    "episode": 9,
+    "page": "https://www.tvmaze.com/episodes/2399790/emily-in-paris-3x09-love-is-in-the-air",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/436/1090472.jpg"
+  },
+  "/stills/emily/s3-3.webp": {
+    "episode": 10,
+    "page": "https://www.tvmaze.com/episodes/2399791/emily-in-paris-3x10-charade",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/436/1090473.jpg"
+  },
+  "/stills/emily/s4-1.webp": {
+    "episode": 3,
+    "page": "https://www.tvmaze.com/episodes/2847730/emily-in-paris-4x03-masquerade",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/531/1328752.jpg"
+  },
+  "/stills/emily/s4-2.webp": {
+    "episode": 6,
+    "page": "https://www.tvmaze.com/episodes/2847733/emily-in-paris-4x06-last-christmas",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/535/1337988.jpg"
+  },
+  "/stills/emily/s4-3.webp": {
+    "episode": 9,
+    "page": "https://www.tvmaze.com/episodes/2847736/emily-in-paris-4x09-roman-holiday",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/535/1337991.jpg"
+  },
+  "/stills/emily/s5-1.webp": {
+    "episode": 1,
+    "page": "https://www.tvmaze.com/episodes/3337297/emily-in-paris-5x01-la-dolce-emily",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/604/1510326.jpg"
+  },
+  "/stills/emily/s5-2.webp": {
+    "episode": 8,
+    "page": "https://www.tvmaze.com/episodes/3479434/emily-in-paris-5x08-fashion-statement",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/604/1510333.jpg"
+  },
+  "/stills/emily/s5-3.webp": {
+    "episode": 10,
+    "page": "https://www.tvmaze.com/episodes/3479436/emily-in-paris-5x10-veni-vidi-venezia",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/604/1510335.jpg"
+  }
+}

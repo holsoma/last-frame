@@ -1,0 +1,123 @@
+{
+  "credit": "Episode stills via TVmaze. Artwork belongs to its respective rights holders.",
+  "attribution": "https://www.tvmaze.com/api#licensing",
+  "series": {
+    "216": {
+      "name": "Rick and Morty",
+      "season": 9,
+      "guides": [
+        "https://www.tvinsider.com/1265141/rick-and-morty-season-9-premiere-evil-morty-explained-omega-device/",
+        "https://www.tvinsider.com/1278150/rick-and-morty-season-9-episode-10-field-of-dreams-recapending-explained/",
+        "https://en.wikipedia.org/wiki/Rick_and_Morty_season_9"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/3570414/rick-and-morty-9x01-theres-something-about-morty",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/626/1566166.jpg",
+          "path": "/stills/returning/216-s9-1.webp"
+        },
+        {
+          "episode": 6,
+          "page": "https://www.tvmaze.com/episodes/3596680/rick-and-morty-9x06-erickerhead",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/630/1576147.jpg",
+          "path": "/stills/returning/216-s9-2.webp"
+        },
+        {
+          "episode": 10,
+          "page": "https://www.tvmaze.com/episodes/3596684/rick-and-morty-9x10-field-of-dreams",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/635/1588131.jpg",
+          "path": "/stills/returning/216-s9-3.webp"
+        }
+      ]
+    },
+    "568": {
+      "name": "Malcolm in the Middle",
+      "season": 6,
+      "guides": [
+        "https://www.thetvdb.com/series/malcolm-in-the-middle/episodes/130303",
+        "https://en.wikipedia.org/wiki/Malcolm_in_the_Middle_season_6",
+        "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s06e22&tv-show=malcolm-in-the-middle"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/53391/malcolm-in-the-middle-6x01-reese-comes-home",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/315/787893.jpg",
+          "path": "/stills/returning/568-s6-1.webp"
+        },
+        {
+          "episode": 14,
+          "page": "https://www.tvmaze.com/episodes/53404/malcolm-in-the-middle-6x14-ida-loses-a-leg",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/197/493821.jpg",
+          "path": "/stills/returning/568-s6-2.webp"
+        },
+        {
+          "episode": 22,
+          "page": "https://www.tvmaze.com/episodes/53412/malcolm-in-the-middle-6x22-mrs-tri-county",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/197/493842.jpg",
+          "path": "/stills/returning/568-s6-3.webp"
+        }
+      ]
+    },
+    "1871": {
+      "name": "Mr. Robot",
+      "season": 1,
+      "guides": [
+        "https://www.tvline.com/interviews/mr-robot-finale-post-mortem-elliot-realizes-psychotic-break-638960/",
+        "https://bleedingcool.com/tv/mrrobot-season-1-recap/",
+        "https://www.youtube.com/watch?v=PNBGyrDorEg"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/157154/mr-robot-1x01-eps10hellofriendmov",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/106/266370.jpg",
+          "path": "/stills/returning/1871-s1-1.webp"
+        },
+        {
+          "episode": 9,
+          "page": "https://www.tvmaze.com/episodes/167386/mr-robot-1x09-eps18m1rr0r1ngqt",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/107/267502.jpg",
+          "path": "/stills/returning/1871-s1-2.webp"
+        },
+        {
+          "episode": 10,
+          "page": "https://www.tvmaze.com/episodes/167387/mr-robot-1x10-eps19zer0-dayavi",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/107/267554.jpg",
+          "path": "/stills/returning/1871-s1-3.webp"
+        }
+      ]
+    },
+    "59344": {
+      "name": "Tulsa King",
+      "season": 1,
+      "guides": [
+        "https://www.tvline.com/news/tulsa-king-recap-season-1-finale-episode-9-stacy-betrayal-dwight-1234911652/",
+        "https://www.cinemablend.com/interviews/tulsa-kings-andrea-savage-explains-why-stacy-did-what-she-did-in-the-season-finale",
+        "https://www.nerdsandbeyond.com/2023/01/08/tulsa-king-recap-season-1-episode-9-happy-trails/",
+        "https://www.nerdsandbeyond.com/2022/12/18/tulsa-king-recap-season-1-episode-6-stable/"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/2330213/tulsa-king-1x01-go-west-old-man",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/430/1076355.jpg",
+          "path": "/stills/returning/59344-s1-1.webp"
+        },
+        {
+          "episode": 5,
+          "page": "https://www.tvmaze.com/episodes/2435391/tulsa-king-1x05-token-joe",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/434/1085975.jpg",
+          "path": "/stills/returning/59344-s1-2.webp"
+        },
+        {
+          "episode": 9,
+          "page": "https://www.tvmaze.com/episodes/2435395/tulsa-king-1x09-happy-trails",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/440/1101372.jpg",
+          "path": "/stills/returning/59344-s1-3.webp"
+        }
+      ]
+    }
+  }
+}

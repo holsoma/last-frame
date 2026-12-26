@@ -2,13 +2,13 @@
 
 [Read Amos’s journal](https://holsoma.github.io/last-frame/) · [Use this template](https://github.com/holsoma/last-frame/generate) · [Set up automatic updates](SETUP.md)
 
-Last Frame is a personal watch journal for **Anime** and **Western** series. Select a season or part and set the number of episodes you finished. TVmaze shows a synopsis on demand. MyAnimeList links open the matching episode page. Full recaps have separate spoiler controls.
+Last Frame is a personal watch journal for **Anime** and **Western** series. Select a season or part and set the number of episodes you finished. Open **Show synopsis** for the last episode. Episode text and available stills appear in the journal. Full recaps have separate spoiler controls.
 
 The default view shows returning series, selected new releases, titles in progress and requested films. **Show older titles** brings the archive to the front. Search and bookmarks always include it. Films stay in their respective categories. The Western tab also holds international Queue titles outside anime.
 
-This edition uses [my public MAL list](https://myanimelist.net/animelist/holsoma) and [Queue](https://www.queue.co/users/holsoma). As of 27 December 2026 the journal covers 322 MAL entries with progress and 480 Queue titles. Four anime films appear on both lists and have a single card each. MAL entries are individual seasons, parts, specials or films. Five Rx entries and records without progress were left out of the MAL archive. Queue marks entire series as watched or queued and gives no episode number. Those counts remain unset until you record them.
+This edition uses [my public MAL list](https://myanimelist.net/animelist/holsoma) and [Queue](https://www.queue.co/users/holsoma). As of 27 December 2026 the journal covers 322 MAL entries with progress and 480 Queue titles. Four anime films appear on both lists and have a single card each. MAL entries are individual seasons, parts, specials or films. Five Rx entries and records without progress were left out of the MAL archive. The public Queue feed lists series without episode counts. Confirmed season counts are stored separately.
 
-The site contains 28 illustrated anime season or part recaps and eight film recaps. For Emily in Paris, Ginny & Georgia and The Rookie the previous season’s recap opens on an external site with a spoiler warning. The archive stores titles, counts and poster links. A title in the archive does not automatically receive a written recap.
+The 27 December edition has 28 illustrated anime recaps, 20 illustrated Western season recaps and eight film recaps. The Emily in Paris banner opens Season 5 within Last Frame. The edition includes 92 short notes for individual anime episodes or specials. Other episodes use on-demand lookups.
 
 ## Start your own journal
 
@@ -36,15 +36,20 @@ For **another static host**, run `npm run build` and publish `out/`. Set `NEXT_P
 
 ## How spoilers and updates work
 
-- The [reader](src/lib/recap/assembler.ts) checks viewing progress before requesting a file. Marking a season or film unfinished hides its ending. Episode lookups request just the last recorded episode after the viewer chooses to see it. If a synopsis is unavailable, use the episode guide.
+- The [reader](src/lib/recap/assembler.ts) checks viewing progress before requesting a file. Marking a season or film unfinished hides its ending. Episode lookups request just the last recorded episode after the viewer chooses to see it. The reader uses TVmaze, Kitsu, Jikan and exact episode notes. An unavailable episode never falls back to a later episode or an entire season.
 - [Series mappings](data/series.json) group MAL IDs. [TV records](data/queue-series.json) map Queue links to TVmaze broadcast seasons. [Release notes](data/releases.json) include the announcement or release source. Review them as new seasons arrive.
 - A daily workflow at 02:23 UTC or a manual run compares tracker counts and status with saved progress. An episode count change requires no new artwork, model call or story file. Generation is limited to completed seasons and [requested films](data/requests.json). Public archives are separate snapshots. Refresh those with the [setup instructions](SETUP.md).
 - Changes are tested and built before the workflow publishes them. The static export contains only eligible recap files. Older versions remain in the Git history.
 - [TrackerAdapter](src/lib/trackers/types.ts) separates list sources from [MetadataProvider](src/lib/metadata/types.ts). A self-hosted integration can replace [JsonRecapStore](scripts/recap-store.mjs) with a SQLite or Drizzle implementation of `snapshot`, `readRecap` and `commit`. Materialise a JSON snapshot for a static build.
 
+### Maintaining the catalogue
+
+Use `npm run catalogue` to check season counts, missing mappings and illustrated guides. The [update instructions](SETUP.md#refresh-recorded-progress) explain how to preview signed-in Queue counts, preserve owner corrections, add a new season and supply a missing synopsis. Keep credentials out of the repository.
+
 ### Checks
 
 ```sh
+npm run catalogue
 npm run typecheck
 npm run lint
 npm test

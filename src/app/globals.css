@@ -502,3 +502,11 @@ footer p a { text-decoration: underline; text-underline-offset: 3px; }
   .section-head h2 {font-size:20px}
   .episode-guide.part-head,.episode-card .part-head {grid-template-columns:1fr}
 }
+.synopsis {display:flex;gap:22px;align-items:flex-start}
+.synopsis img {width:min(36%,380px);aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.synopsis h3 {font-size:18px;margin:0 0 8px}
+.synopsis p {line-height:1.65}
+@media (max-width:700px){
+  .synopsis {flex-direction:column;gap:14px}
+  .synopsis img {width:100%}
+}

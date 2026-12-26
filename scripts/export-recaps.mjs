@@ -1,19 +1,57 @@
 import { mkdir, readFile, writeFile, rm, readdir } from "node:fs/promises";
 import { join } from "node:path";
-import { indexSchema } from "../src/lib/recap/schema.ts";
+import { z } from "zod";
+import { broadcastSeasons, progressSchema } from "../src/lib/trackers/watch.ts";
+import { indexSchema,entryKey } from "../src/lib/recap/schema.ts";
 import { verifyRecap } from "../src/lib/recap/assembler.ts";
 import { eligiblePaths } from "../src/lib/recap/filter.ts";
 
 const dev = process.argv.includes("--dev");
 const target = dev ? "public/recaps" : "out/recaps";
-const { titles } = indexSchema.parse(JSON.parse(await readFile("data/index.json", "utf8")));
-const files = new Map();
-for (const title of titles) {
-  for (const path of eligiblePaths(title)) {
-    const record = verifyRecap(title, path, JSON.parse(await readFile(join("data/recaps", path), "utf8")));
-    files.set(path, JSON.stringify(record));
+const load=async name=>JSON.parse(await readFile(join("data",name+".json"),"utf8"));
+const { titles } = indexSchema.parse(await load("index"));
+const progress=progressSchema.parse(await load("queue-progress"));
+const published=new Map(titles.map(t=>[entryKey(t),t]));
+const files=new Map();
+const notes=new Set();
+let guides=0;
+
+// A guide can remain in the repository after a rewind, but it must leave the website.
+for(const show of await load("archive-queue")){
+  if(show.film || !progress[show.id])continue;
+  for(const season of broadcastSeasons(show,progress)){
+    const path=eligiblePaths(season)[0];
+    if(!path)continue;
+    const current=published.get(entryKey(season));
+    if(current && (current.status!=="completed" || current.last_watched_episode!==season.last_watched_episode))continue;
+    const record=verifyRecap(season,path,{
+      ...await load("guides/"+season.external_id),level:"season",media_type:"tv",status:"completed",
+      external_id:season.external_id,season_number:season.season_number,episode_number:0,last_synced_hash:season.last_synced_hash
+    });
+    files.set(path,JSON.stringify(record));
+    guides++;
   }
 }
+for(const title of titles){
+  for(const path of eligiblePaths(title)){
+    if(files.has(path))continue;
+    const data=JSON.parse(await readFile(join("data/recaps",path),"utf8"));
+    files.set(path,JSON.stringify(verifyRecap(title,path,data)));
+  }
+}
+const count=new Map((await load("archive-anime")).map(item=>[item.id,item.watched]));
+for(const item of titles.filter(t=>t.media_type==="anime"))count.set(item.external_id,item.status==="planned"?0:item.last_watched_episode);
+const noteSchema=z.strictObject({text:z.string().trim().min(1).max(1800),source:z.url({protocol:/^https$/}),image:z.url({protocol:/^https$/}).optional()});
+for(const filename of (await readdir("data")).filter(n=>/^episode-(notes|endings|specials)\.json$/.test(n))){
+  for(const [key,value] of Object.entries(await load(filename.slice(0,-5)))){
+    if(!/^[1-9]\d*-[1-9]\d*$/.test(key)||notes.has(key))throw Error("Invalid or duplicate episode note "+key);
+    const [id,n]=key.split("-");
+    if(Number(n)>(count.get(id)??0))continue;
+    files.set("notes/"+key+".json",JSON.stringify(noteSchema.parse(value)));
+    notes.add(key);
+  }
+}
+files.set("notes.json",JSON.stringify([...notes].sort()));
 // Replace only the generated directory. Refuse to touch an unrelated directory.
 const entries = await readdir(target).catch(e => e.code === "ENOENT" ? [] : Promise.reject(e));
 if (entries.length && !entries.includes("generated.txt")) throw Error("Move non-generated files out of " + target);
@@ -25,4 +63,4 @@ for (const [path, json] of files) {
   await writeFile(join(target, path), json);
 }
 if (!dev) await writeFile("out/.nojekyll", "");
-console.log("Published " + files.size + " verified recap files.");
+console.log("Published "+(files.size-notes.size-1)+" recaps, including "+guides+" illustrated TV guides, and "+notes.size+" exact episode notes.");

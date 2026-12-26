@@ -18,6 +18,42 @@ The first command writes the MAL archive and source notes. The second fetches th
 
 Review [the show mappings](data/queue-series.json) for new shows. Each Queue URL can have a TVmaze ID, a stable series ID and the number of episodes in each broadcast season. Zero means the total is unknown. Netflix sometimes numbers seasons differently from the broadcaster. The imported Queue watch flag never completes a season. Use TVmaze season numbers to match the episode guide. Add dates and links to [the release list](data/releases.json) only when announced. Check the [source notes](sources/) before publishing a refreshed snapshot.
 
+## Refresh recorded progress
+
+1. Open [My Queue](https://www.queue.co/my-queue) and sign in with the Queue app. Check both **Watching** and **Watched**. The Watching tile shows the next episode. Open **Seasons & Episodes** to read each season’s watched count and total. Leave Queue itself unchanged.
+2. Match the show’s Queue URL to [data/queue-series.json](data/queue-series.json). Confirm the series, season order and totals. When a service bundles two seasons together, reconcile the episode order first. For example, Lupin and Money Heist use different groupings in Queue and TVmaze. Do not use ratings or the date a show was marked watched to infer progress.
+3. Record only changed series in an ignored local file such as `.work/progress.json`. The first array position means Season 1. Use `null` for unknown progress. Use `watching` when the show is in Queue’s Watching list, including between seasons. This example illustrates the format.
+
+```json
+{
+  "tvmaze-41632": {
+    "counts": [10, 10, 10, 10, 10, null],
+    "totals": [10, 10, 10, 10, 10, 10],
+    "watching": false
+  }
+}
+```
+
+4. Preview the differences. Save them after checking the numbers. The final command checks the catalogue without changing it.
+
+```sh
+npm run catalogue -- --progress .work/progress.json
+npm run catalogue -- --progress .work/progress.json --apply
+npm run catalogue
+```
+
+The importer rejects mismatched totals and preserves existing counts when new rows are empty, zero or lower. To correct a genuine rewind, edit that season’s count directly in [data/queue-progress.json](data/queue-progress.json). Keep the matching guide listed so it becomes available again on completion. Browser overrides apply only on that device. Check `data/imports/manual.json` for overrides if the site shows an older value.
+
+**Privacy.** The signed-in list is a manual source. Do not put a login, QR code, cookies, raw account export, scores or reviews in GitHub. Publish only counts the owner has chosen to share. The scheduled workflow reads configured imports and trackers. It cannot sign in to the Queue website. Public refreshes do not replace the signed-in counts.
+
+## Add a guide or repair an episode
+
+1. Add newly aired season totals to `data/queue-series.json` and rebuild the Queue archive from the public list. Keep IDs stable. For anime, map each MAL ID to its parent show in `data/series.json`. Check broadcast dates before adding a TVmaze mapping. Use `data/episode-map.json` for the main titles or `data/episode-map-archive.json` for archive titles. The offset is added to the part’s own episode number. An array with `from` values supports a part spanning two broadcast seasons.
+2. After a MAL import, run `node scripts/match-kitsu.mjs` to update [Kitsu IDs](https://github.com/Fribb/anime-lists). The command downloads the public identifier list and keeps unique matches only. The browser checks the exact episode on TVmaze, then Kitsu and Jikan. A verified note takes precedence over provider text. No synopsis or still appears before reveal.
+3. For a missing episode, add a short original summary in `data/episode-notes.json` under `MALID-EPISODE` with `text`, an HTTPS `source` and an optional HTTPS `image`. Check the image against that episode. The export excludes entries above the published count. There is no need to write a file for every episode.
+4. For a finished Western season, follow [this illustrated guide](data/guides/tvmaze-41632-s5.json). Name the file `data/guides/tvmaze-SHOWID-sSEASON.json`. Give each key event a matching still under `public/stills/` and record the episode, image credit and source in `sources/`. Add the season number to `guides` in its progress record. A guide is eligible only after the full episode count is recorded. The reader opens it within Last Frame.
+5. Update the announcement and featured order in `data/releases.json` when a premiere moves or airs. Review `npm run catalogue`, `npm run typecheck`, `npm run lint`, `npm test` and `npm run build`. Inspect a recent episode and a split season, then review the changed files before publishing.
+
 ## MyAnimeList
 
 1. [Register an API client](https://myanimelist.net/apiconfig). Set its redirect URI to `http://localhost:8787/callback`. For a different loopback port, set the matching `MAL_REDIRECT_URI` in `.env.local`.
@@ -29,7 +65,7 @@ Review [the show mappings](data/queue-series.json) for new shows. Each Queue URL
 
 Locally, `MAL_REFRESH_TOKEN_FILE` can point to an unused absolute filename outside the repository in an existing private directory. Copy any replacement into `.env.local` before the next run. The command will not overwrite a previous token file.
 
-MAL often assigns separate IDs to split seasons. Group new parts in [`data/series.json`](data/series.json) with a common `series_id` and distinct season and part numbers before their first sync. The reader links to the matching MAL episode. For completed seasons the sync can use [Jikan](https://docs.api.jikan.moe/) and [AniList](https://anilist.gitbook.io/anilist-apiv2-docs/docs/reference/query).
+MAL often assigns separate IDs to split seasons. Group new parts in [`data/series.json`](data/series.json) with a common `series_id` and distinct season and part numbers before their first sync. The reader uses the MAL ID and its part number to retrieve one episode inside Last Frame. For completed seasons the sync can use [Jikan](https://docs.api.jikan.moe/) and [AniList](https://anilist.gitbook.io/anilist-apiv2-docs/docs/reference/query).
 
 ## Queue and TMDB
 

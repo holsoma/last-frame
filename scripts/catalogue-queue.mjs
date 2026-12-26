@@ -46,6 +46,9 @@ if(process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url
   const {items}=read(".work/queue.json");
   const data=catalogue(items,read("data/queue-series.json"),read("data/archive-anime.json"),read("data/index.json"));
   if(!data.length) throw Error("Empty Queue export");
+  for(const key of Object.keys(read("data/queue-progress.json"))){
+    if(!data.some(t=>!t.film && t.id===key))throw Error("Missing tracked series "+key+". Review the mapping before replacing the archive.");
+  }
   writeFileSync(new URL("../data/archive-queue.json",import.meta.url),"[\n"+data.map(i=>"  "+JSON.stringify(i)).join(",\n")+"\n]\n");
   console.log(data.length+" Queue records after matching anime films.");
 }

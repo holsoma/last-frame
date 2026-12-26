@@ -1,0 +1,223 @@
+{
+  "show": "https://www.tvmaze.com/shows/32938/the-rookie",
+  "credit": "The Rookie, ABC. Episode stills via TVmaze. Artwork belongs to its respective rights holders.",
+  "attribution": "https://www.tvmaze.com/api#licensing",
+  "seasons": {
+    "1": {
+      "guides": [
+        "https://www.tvline.com/news/the-rookie-recap-season-1-episode-20-finale-1050964/",
+        "https://readysteadycut.com/2019/03/20/recap-the-rookie-greenlight-episode-16/"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/1465276/the-rookie-1x01-pilot",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/172/430816.jpg",
+          "path": "/stills/rookie/s1-1.webp"
+        },
+        {
+          "episode": 16,
+          "page": "https://www.tvmaze.com/episodes/1612428/the-rookie-1x16-greenlight",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/188/472142.jpg",
+          "path": "/stills/rookie/s1-2.webp"
+        },
+        {
+          "episode": 20,
+          "page": "https://www.tvmaze.com/episodes/1627082/the-rookie-1x20-free-fall",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/191/479998.jpg",
+          "path": "/stills/rookie/s1-3.webp"
+        }
+      ]
+    },
+    "2": {
+      "guides": [
+        "https://www.imdb.com/title/tt10525818/plotsummary/",
+        "https://www.tvline.com/news/the-rookie-recap-season-2-finale-episode-20-the-hunt-1194521/"
+      ],
+      "images": [
+        {
+          "episode": 4,
+          "page": "https://www.tvmaze.com/episodes/1722459/the-rookie-2x04-warriors-and-guardians",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/216/542317.jpg",
+          "path": "/stills/rookie/s2-1.webp"
+        },
+        {
+          "episode": 11,
+          "page": "https://www.tvmaze.com/episodes/1760435/the-rookie-2x11-day-of-death",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/243/607905.jpg",
+          "path": "/stills/rookie/s2-2.webp"
+        },
+        {
+          "episode": 20,
+          "page": "https://www.tvmaze.com/episodes/1847629/the-rookie-2x20-the-hunt",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/256/640515.jpg",
+          "path": "/stills/rookie/s2-3.webp"
+        }
+      ]
+    },
+    "3": {
+      "guides": [
+        "https://www.tvline.com/news/the-rookie-recap-season-3-premiere-nolan-arrested-diaz-pregnant-1234625111/",
+        "https://www.tvline.com/interviews/the-rookie-recap-season-3-episode-5-west-stanton-faceoff-1234640068/",
+        "https://www.tvline.com/news/the-rookie-recap-season-3-finale-lopez-wedding-chenford-dance-1234672938/"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/1972598/the-rookie-3x01-consequences",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/291/729650.jpg",
+          "path": "/stills/rookie/s3-1.webp"
+        },
+        {
+          "episode": 5,
+          "page": "https://www.tvmaze.com/episodes/2011916/the-rookie-3x05-lockdown",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/296/741988.jpg",
+          "path": "/stills/rookie/s3-2.webp"
+        },
+        {
+          "episode": 14,
+          "page": "https://www.tvmaze.com/episodes/2077646/the-rookie-3x14-threshold",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/317/794661.jpg",
+          "path": "/stills/rookie/s3-3.webp"
+        }
+      ]
+    },
+    "4": {
+      "guides": [
+        "https://www.tvline.com/casting-news/the-rookie-recap-jackson-dies-titus-makin-leaving-season-4-premiere-1234724793/",
+        "https://www.tvinsider.com/1044670/the-rookie-season-4-finale-lucy-chen-tim-bradford-kiss-chenford/",
+        "https://www.tvacute.com/the-rookie-season-4-episode-22-recap/"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/2131595/the-rookie-4x01-life-and-death",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/360/902166.jpg",
+          "path": "/stills/rookie/s4-1.webp"
+        },
+        {
+          "episode": 11,
+          "page": "https://www.tvmaze.com/episodes/2238886/the-rookie-4x11-end-game",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/388/972148.jpg",
+          "path": "/stills/rookie/s4-2.webp"
+        },
+        {
+          "episode": 22,
+          "page": "https://www.tvmaze.com/episodes/2312331/the-rookie-4x22-day-in-the-hole",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/409/1022505.jpg",
+          "path": "/stills/rookie/s4-3.webp"
+        }
+      ]
+    },
+    "5": {
+      "guides": [
+        "https://www.nerdsandbeyond.com/2022/09/27/the-rookie-recap-season-5-episode-1-double-down/",
+        "https://www.nerdsandbeyond.com/2022/10/19/the-rookie-recap-season-5-episode-4-the-choice/",
+        "https://www.tvline.com/news/the-rookie-recap-season-5-finale-thorsen-shot-lives-dies-1234981560/"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/2347974/the-rookie-5x01-double-down",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/423/1058617.jpg",
+          "path": "/stills/rookie/s5-1.webp"
+        },
+        {
+          "episode": 4,
+          "page": "https://www.tvmaze.com/episodes/2404799/the-rookie-5x04-the-choice",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/426/1067213.jpg",
+          "path": "/stills/rookie/s5-2.webp"
+        },
+        {
+          "episode": 22,
+          "page": "https://www.tvmaze.com/episodes/2510657/the-rookie-5x22-under-siege",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/458/1146942.jpg",
+          "path": "/stills/rookie/s5-3.webp"
+        }
+      ]
+    },
+    "6": {
+      "guides": [
+        "https://www.thereviewgeek.com/therookie-s6e2review/",
+        "https://www.thewrap.com/the-rookie-season-6-ending-explained-alexi-hawley/",
+        "https://www.tvinsider.com/1136884/the-rookie-season-6-finale-recap-oscar-jason-escape-prison-chenford/"
+      ],
+      "images": [
+        {
+          "episode": 2,
+          "page": "https://www.tvmaze.com/episodes/2749781/the-rookie-6x02-the-hammer",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/506/1266056.jpg",
+          "path": "/stills/rookie/s6-1.webp"
+        },
+        {
+          "episode": 9,
+          "page": "https://www.tvmaze.com/episodes/2822484/the-rookie-6x09-the-squeeze",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/519/1298364.jpg",
+          "path": "/stills/rookie/s6-2.webp"
+        },
+        {
+          "episode": 10,
+          "page": "https://www.tvmaze.com/episodes/2822485/the-rookie-6x10-escape-plan",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/520/1300964.jpg",
+          "path": "/stills/rookie/s6-3.webp"
+        }
+      ]
+    },
+    "7": {
+      "guides": [
+        "https://parade.com/tv/the-rookie-season-7-did-john-and-bailey-reunite-tonight",
+        "https://www.tvinsider.com/1189159/the-rookie-season-7-episode-16-recap-seth-leg-amputated/",
+        "https://www.thewrap.com/the-rookie-season-7-ending-explained-alexi-hawley/",
+        "https://www.tvline.com/interviews/the-rookie-tim-lucy-living-together-question-season-7-finale-1235449026/"
+      ],
+      "images": [
+        {
+          "episode": 5,
+          "page": "https://www.tvmaze.com/episodes/3099494/the-rookie-7x05-til-death",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/554/1386870.jpg",
+          "path": "/stills/rookie/s7-1.webp"
+        },
+        {
+          "episode": 16,
+          "page": "https://www.tvmaze.com/episodes/3199842/the-rookie-7x16-the-return",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/566/1416064.jpg",
+          "path": "/stills/rookie/s7-2.webp"
+        },
+        {
+          "episode": 18,
+          "page": "https://www.tvmaze.com/episodes/3199844/the-rookie-7x18-the-good-the-bad-and-the-oscar",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/568/1421299.jpg",
+          "path": "/stills/rookie/s7-3.webp"
+        }
+      ]
+    },
+    "8": {
+      "guides": [
+        "https://www.tvline.com/2069645/the-rookie-season-8-premiere-recap-lucy-tim-together-chenford/",
+        "https://www.tvinsider.com/1252254/the-rookie-liam-glasser-free-novak-murders-lucy-tim-return-work/",
+        "https://www.tvinsider.com/1261537/the-rookie-why-monica-died-alexi-hawley/",
+        "https://www.tvinsider.com/1261953/the-rookie-season-8-finale-tim-lucy-engaged-kidnapped-everett/"
+      ],
+      "images": [
+        {
+          "episode": 1,
+          "page": "https://www.tvmaze.com/episodes/3424808/the-rookie-8x01-czech-mate",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/607/1517839.jpg",
+          "path": "/stills/rookie/s8-1.webp"
+        },
+        {
+          "episode": 11,
+          "page": "https://www.tvmaze.com/episodes/3524623/the-rookie-8x11-aftermath",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/618/1545489.jpg",
+          "path": "/stills/rookie/s8-2.webp"
+        },
+        {
+          "episode": 18,
+          "page": "https://www.tvmaze.com/episodes/3524645/the-rookie-8x18-the-bandit",
+          "source": "https://static.tvmaze.com/uploads/images/original_untouched/624/1560077.jpg",
+          "path": "/stills/rookie/s8-3.webp"
+        }
+      ]
+    }
+  }
+}

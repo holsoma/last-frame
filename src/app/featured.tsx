@@ -19,7 +19,7 @@ export function Featured({journal}:{journal:Journal}){
   const useLogo=!movie && order.includes(slug);
   const tv=work.type==="tv";
   const release=work.recent ?? work.upcoming;
-  const guide=tv && work.guide && !work.watched && !journal.affected.some(p=>p.series_id===slug) ? work.guide : null;
+  const guide=tv && active.recap_paths.length && active.status==="completed" ? active : null;
   const picture=active.backdrop || active.poster;
   return <section className="featured" aria-label="Featured recaps" aria-roledescription="carousel"
     onTouchStart={e=>{touch.current=[e.touches[0].clientX,e.touches[0].clientY];}}
@@ -45,7 +45,7 @@ export function Featured({journal}:{journal:Journal}){
         </div>
         {active.premise && <p>{active.premise}</p>}
         <div className="actions">
-          <a className="button primary" href={(tv?"#title/":"#recap/")+work.id}><Play weight="fill"/>{guide?"Season "+guide.season+" recap":tv?"View episodes":"Read recap"}</a>
+          <a className="button primary" href={(tv&&!guide?"#title/":"#recap/")+work.id}><Play weight="fill"/>{guide?"Season "+guide.season_number+" recap":tv?"View episodes":"Read recap"}</a>
           <Bookmark work={work} journal={journal}/>
         </div>
       </div>

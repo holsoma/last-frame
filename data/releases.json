@@ -1,4 +1,12 @@
 {
+  "47790": {
+    "aliases": [],
+    "upcoming": {
+      "name": "Season 2",
+      "date": "January 2027",
+      "source": "https://ansatsu-kizoku.jp/"
+    }
+  },
   "52211": {
     "aliases": [],
     "upcoming": {
@@ -182,11 +190,6 @@
       "name": "Season 9",
       "date": "6 January 2027",
       "source": "https://abc.com/video/82b63784-023d-4e21-9e41-06759fb957ae/playlist/pl557769560"
-    },
-    "guide": {
-      "season": 8,
-      "provider": "Hidden Remote",
-      "url": "https://hiddenremote.com/the-rookie-season-8-episode-18-recap"
     }
   },
   "tvmaze-61324": {
@@ -205,29 +208,7 @@
       "name": "Season 6",
       "date": "24 December 2026",
       "source": "https://media.netflix.com/en/only-on-netflix/81037371"
-    },
-    "guide": {
-      "season": 5,
-      "provider": "Netflix",
-      "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-5-ending-explained-recap"
-    },
-    "guides": [
-      {
-        "season": 3,
-        "provider": "Netflix",
-        "url": "https://www.netflix.com/tudum/articles/lucas-bravo-emily-in-paris-season-3-finale"
-      },
-      {
-        "season": 4,
-        "provider": "Netflix",
-        "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-4-ending-explained"
-      },
-      {
-        "season": 6,
-        "provider": "Netflix",
-        "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-ending-explained"
-      }
-    ]
+    }
   },
   "tvmaze-53647": {
     "aliases": [],
@@ -236,11 +217,6 @@
       "name": "Season 3",
       "date": "Date to be announced",
       "source": "https://www.netflix.com/tudum/articles/wednesday-season-3-release-date"
-    },
-    "guide": {
-      "season": 2,
-      "provider": "Netflix",
-      "url": "https://www.netflix.com/tudum/articles/wednesday-season-2-episode-8-ending-explained"
     }
   },
   "tvmaze-63949": {
@@ -250,14 +226,7 @@
       "name": "Season 3",
       "date": "2027",
       "source": "https://www.netflix.com/tudum/articles/a-good-girls-guide-to-murder-season-3-cast-release-date-news"
-    },
-    "guides": [
-      {
-        "season": 1,
-        "provider": "Netflix",
-        "url": "https://www.netflix.com/tudum/articles/a-good-girls-guide-to-murder-ending-explained"
-      }
-    ]
+    }
   },
   "ginny": {
     "aliases": [
@@ -268,19 +237,7 @@
       "name": "Season 4",
       "date": "21 January 2027",
       "source": "https://media.netflix.com/en/only-on-netflix/81025696"
-    },
-    "guide": {
-      "season": 3,
-      "provider": "Netflix",
-      "url": "https://www.netflix.com/tudum/articles/ginny-and-georgia-season-3-ending-explained"
-    },
-    "guides": [
-      {
-        "season": 2,
-        "provider": "Netflix",
-        "url": "https://www.netflix.com/tudum/articles/ginny-and-georgia-season-2-ending-explained"
-      }
-    ]
+    }
   },
   "tvmaze-79390": {
     "aliases": [],
@@ -316,14 +273,7 @@
       "name": "Season 4",
       "date": "Date to be announced",
       "source": "https://www.netflix.com/tudum/articles/nobody-wants-this-season-4-release-date-plot-news"
-    },
-    "guides": [
-      {
-        "season": 3,
-        "provider": "Netflix",
-        "url": "https://www.netflix.com/tudum/articles/nobody-wants-this-season-3-ending-noah-joanne-married"
-      }
-    ]
+    }
   },
   "jumanji": {
     "aliases": [
@@ -357,14 +307,6 @@
       "name": "Season 4 · Part 3",
       "date": "July 2027",
       "source": "https://www.ten-sura.com/news/anime/tensura/news/post/12167"
-    }
-  },
-  "mal-38000": {
-    "aliases": [],
-    "upcoming": {
-      "name": "Season 2",
-      "date": "January 2027",
-      "source": "https://ansatsu-kizoku.jp/"
     }
   },
   "mal-52347": {
